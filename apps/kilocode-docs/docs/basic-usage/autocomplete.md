@@ -5,7 +5,7 @@ sidebar_position: 4
 
 # Autocomplete
 
-Kilo Code's autocomplete feature provides intelligent code suggestions and completions while you're typing, helping you write code faster and more efficiently. It offers both automatic and manual triggering options.
+JAC Copilot's autocomplete feature provides intelligent code suggestions and completions while you're typing, helping you write code faster and more efficiently. It offers both automatic and manual triggering options.
 
 ## How Autocomplete Works
 
@@ -20,7 +20,7 @@ Autocomplete analyzes your code context and provides:
 
 ### Pause to Complete
 
-When enabled, Kilo Code automatically triggers autocomplete when you pause typing. This provides a seamless coding experience where suggestions appear naturally as you work.
+When enabled, JAC Copilot automatically triggers autocomplete when you pause typing. This provides a seamless coding experience where suggestions appear naturally as you work.
 
 - **Auto Trigger Delay**: Configure the delay (in seconds) before autocomplete triggers after you stop typing
 - Default is 3 seconds, but this can be adjusted up or down
@@ -32,7 +32,7 @@ For more control over when suggestions appear:
 
 1. Position your cursor where you need assistance
 2. Press `Cmd+L` (Mac) or `Ctrl+L` (Windows/Linux)
-3. Kilo Code analyzes the surrounding context
+3. JAC Copilot analyzes the surrounding context
 4. Receive immediate improvements or completions
 
 This is ideal for:
@@ -50,10 +50,10 @@ Autocomplete currently uses **Codestral** (by Mistral AI) as the underlying mode
 
 ### How the Provider is Chosen
 
-Kilo Code automatically selects a provider for autocomplete in the following priority order:
+JAC Copilot automatically selects a provider for autocomplete in the following priority order:
 
 - **Mistral** (using `codestral-latest`)
-- **Kilo Code** (using `mistralai/codestral-2508`)
+- **JAC Copilot** (using `mistralai/codestral-2508`)
 - **OpenRouter** (using `mistralai/codestral-2508`)
 - **Requesty** (using `mistral/codestral-latest`)
 - **Bedrock** (using `mistral.codestral-2508-v1:0`)
@@ -68,7 +68,7 @@ Kilo Code automatically selects a provider for autocomplete in the following pri
 
 ## Disable Rival Autocomplete
 
-We recommend disabling rival autocompletes to optimize your experience with Kilo Code. To disable GitHub Copilot autocomplete in VSCode, go to **Settings** and navigate to **GitHub** > **Copilot: Advanced** (or search for 'copilot').
+We recommend disabling rival autocompletes to optimize your experience with JAC Copilot. To disable GitHub Copilot autocomplete in VSCode, go to **Settings** and navigate to **GitHub** > **Copilot: Advanced** (or search for 'copilot').
 
 Then, toggle to 'disabled':
 

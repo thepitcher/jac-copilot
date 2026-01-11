@@ -1,5 +1,5 @@
 {
-	"greeting": "Що Kilo Code може зробити для тебе?",
+	"greeting": "Що JAC Copilot може зробити для тебе?",
 	"task": {
 		"title": "Завдання",
 		"seeMore": "Дивитися більше",
@@ -19,13 +19,13 @@
 		"sharePublicly": "Поділитися публічно",
 		"sharePubliclyDescription": "Будь-хто з посиланням має доступ",
 		"connectToCloud": "Підключитися до Cloud",
-		"connectToCloudDescription": "Увійдіть до Kilo Code Cloud для обміну завданнями",
+		"connectToCloudDescription": "Увійдіть до JAC Copilot Cloud для обміну завданнями",
 		"sharingDisabledByOrganization": "Обмін вимкнено організацією",
 		"shareSuccessOrganization": "Посилання організації скопійовано до буфера обміну",
 		"shareSuccessPublic": "Публічне посилання скопійовано до буфера обміну",
 		"expand": "Розгорнути завдання",
 		"collapse": "Згорнути завдання",
-		"openInCloud": "Відкрити завдання в Roo Code Cloud",
+		"openInCloud": "Відкрити завдання в JAC Cloud",
 		"openInCloudIntro": "Продовжуй моніторинг або взаємодію з Roo звідусіль. Скануй, клікай або копіюй, щоб відкрити",
 		"openApiHistory": "Відкрити історію API",
 		"openUiHistory": "Відкрити історію UI"
@@ -126,7 +126,7 @@
 		},
 		"modelAgnostic": {
 			"title": "Використовуй власну модель без націноки чи прив'язки",
-			"description": "Використовуй ключ свого провайдера або навіть запускай локальний інференс — Kilo за це не стягує плату"
+			"description": "Використовуй ключ свого провайдера або навіть запускай локальний інференс — JAC за це не стягує плату"
 		}
 	},
 	"selectMode": "Вибери режим для взаємодії",
@@ -138,7 +138,7 @@
 		"title": "Режими",
 		"marketplace": "Ринок режимів",
 		"settings": "Налаштування режимів",
-		"description": "Спеціалізовані персони, які налаштовують поведінку Kilo Code.",
+		"description": "Спеціалізовані персони, які налаштовують поведінку JAC Copilot.",
 		"searchPlaceholder": "Пошук режимів...",
 		"noResults": "Результатів не знайдено",
 		"organizationModes": "Режими організації"
@@ -224,52 +224,52 @@
 		"tokens": "токени"
 	},
 	"instructions": {
-		"wantsToFetch": "Kilo Code хоче отримати детальні інструкції для допомоги з поточним завданням"
+		"wantsToFetch": "JAC Copilot хоче отримати детальні інструкції для допомоги з поточним завданням"
 	},
 	"fileOperations": {
-		"wantsToRead": "Kilo Code хоче прочитати цей файл:",
-		"wantsToReadMultiple": "Kilo Code хоче прочитати кілька файлів:",
-		"wantsToReadAndXMore": "Kilo Code хоче прочитати цей файл і ще {{count}}:",
-		"wantsToReadOutsideWorkspace": "Kilo Code хоче прочитати цей файл за межами робочого простору:",
-		"didRead": "Kilo Code прочитав цей файл:",
-		"wantsToEdit": "Kilo Code хоче редагувати цей файл:",
-		"wantsToEditOutsideWorkspace": "Kilo Code хоче редагувати цей файл за межами робочого простору:",
-		"wantsToEditProtected": "Kilo Code хоче редагувати захищений файл конфігурації:",
-		"wantsToApplyBatchChanges": "Kilo Code хоче застосувати зміни до кількох файлів:",
-		"wantsToGenerateImage": "Kilo Code хоче згенерувати зображення:",
-		"wantsToGenerateImageOutsideWorkspace": "Kilo Code хоче згенерувати зображення поза робочою областю:",
-		"wantsToGenerateImageProtected": "Kilo Code хоче згенерувати зображення у захищеному місці:",
-		"didGenerateImage": "Kilo Code згенерував зображення:",
-		"wantsToCreate": "Kilo Code хоче створити новий файл:",
-		"wantsToSearchReplace": "Kilo Code хоче шукати та замінити в цьому файлі:",
-		"didSearchReplace": "Kilo Code виконав пошук і заміну в цьому файлі:",
-		"wantsToInsert": "Kilo Code хоче вставити вміст у цей файл:",
-		"wantsToInsertWithLineNumber": "Kilo Code хоче вставити вміст у цей файл на рядку {{lineNumber}}:",
-		"wantsToInsertAtEnd": "Kilo Code хоче додати вміст в кінець цього файлу:",
-		"wantsToDelete": "Kilo Code хоче видалити цей файл",
-		"wantsToDeleteDirectory": "Kilo Code хоче видалити цю директорію"
+		"wantsToRead": "JAC Copilot хоче прочитати цей файл:",
+		"wantsToReadMultiple": "JAC Copilot хоче прочитати кілька файлів:",
+		"wantsToReadAndXMore": "JAC Copilot хоче прочитати цей файл і ще {{count}}:",
+		"wantsToReadOutsideWorkspace": "JAC Copilot хоче прочитати цей файл за межами робочого простору:",
+		"didRead": "JAC Copilot прочитав цей файл:",
+		"wantsToEdit": "JAC Copilot хоче редагувати цей файл:",
+		"wantsToEditOutsideWorkspace": "JAC Copilot хоче редагувати цей файл за межами робочого простору:",
+		"wantsToEditProtected": "JAC Copilot хоче редагувати захищений файл конфігурації:",
+		"wantsToApplyBatchChanges": "JAC Copilot хоче застосувати зміни до кількох файлів:",
+		"wantsToGenerateImage": "JAC Copilot хоче згенерувати зображення:",
+		"wantsToGenerateImageOutsideWorkspace": "JAC Copilot хоче згенерувати зображення поза робочою областю:",
+		"wantsToGenerateImageProtected": "JAC Copilot хоче згенерувати зображення у захищеному місці:",
+		"didGenerateImage": "JAC Copilot згенерував зображення:",
+		"wantsToCreate": "JAC Copilot хоче створити новий файл:",
+		"wantsToSearchReplace": "JAC Copilot хоче шукати та замінити в цьому файлі:",
+		"didSearchReplace": "JAC Copilot виконав пошук і заміну в цьому файлі:",
+		"wantsToInsert": "JAC Copilot хоче вставити вміст у цей файл:",
+		"wantsToInsertWithLineNumber": "JAC Copilot хоче вставити вміст у цей файл на рядку {{lineNumber}}:",
+		"wantsToInsertAtEnd": "JAC Copilot хоче додати вміст в кінець цього файлу:",
+		"wantsToDelete": "JAC Copilot хоче видалити цей файл",
+		"wantsToDeleteDirectory": "JAC Copilot хоче видалити цю директорію"
 	},
 	"directoryOperations": {
-		"wantsToViewTopLevel": "Kilo Code хоче переглянути файли верхнього рівня в цій директорії:",
-		"didViewTopLevel": "Kilo Code переглянув файли верхнього рівня в цій директорії:",
-		"wantsToViewTopLevelOutsideWorkspace": "Kilo Code хоче переглянути файли верхнього рівня в цій директорії (за межами робочого простору):",
-		"didViewTopLevelOutsideWorkspace": "Kilo Code переглянув файли верхнього рівня в цій директорії (за межами робочого простору):",
-		"wantsToViewRecursive": "Kilo Code хоче рекурсивно переглянути всі файли в цій директорії:",
-		"didViewRecursive": "Kilo Code рекурсивно переглянув всі файли в цій директорії:",
-		"wantsToViewRecursiveOutsideWorkspace": "Kilo Code хоче рекурсивно переглянути всі файли в цій директорії (за межами робочого простору):",
-		"didViewRecursiveOutsideWorkspace": "Kilo Code рекурсивно переглянув всі файли в цій директорії (за межами робочого простору):",
-		"wantsToViewDefinitions": "Kilo Code хоче переглянути назви визначень вихідного коду, що використовуються в цій директорії:",
-		"didViewDefinitions": "Kilo Code переглянув назви визначень вихідного коду, що використовуються в цій директорії:",
-		"wantsToViewDefinitionsOutsideWorkspace": "Kilo Code хоче переглянути назви визначень вихідного коду, що використовуються в цій директорії (за межами робочого простору):",
-		"didViewDefinitionsOutsideWorkspace": "Kilo Code переглянув назви визначень вихідного коду, що використовуються в цій директорії (за межами робочого простору):",
-		"wantsToSearch": "Kilo Code хоче шукати в цій директорії <code>{{regex}}</code>:",
-		"didSearch": "Kilo Code шукав у цій директорії <code>{{regex}}</code>:",
-		"wantsToSearchOutsideWorkspace": "Kilo Code хоче шукати в цій директорії (за межами робочого простору) <code>{{regex}}</code>:",
-		"didSearchOutsideWorkspace": "Kilo Code шукав у цій директорії (за межами робочого простору) <code>{{regex}}</code>:"
+		"wantsToViewTopLevel": "JAC Copilot хоче переглянути файли верхнього рівня в цій директорії:",
+		"didViewTopLevel": "JAC Copilot переглянув файли верхнього рівня в цій директорії:",
+		"wantsToViewTopLevelOutsideWorkspace": "JAC Copilot хоче переглянути файли верхнього рівня в цій директорії (за межами робочого простору):",
+		"didViewTopLevelOutsideWorkspace": "JAC Copilot переглянув файли верхнього рівня в цій директорії (за межами робочого простору):",
+		"wantsToViewRecursive": "JAC Copilot хоче рекурсивно переглянути всі файли в цій директорії:",
+		"didViewRecursive": "JAC Copilot рекурсивно переглянув всі файли в цій директорії:",
+		"wantsToViewRecursiveOutsideWorkspace": "JAC Copilot хоче рекурсивно переглянути всі файли в цій директорії (за межами робочого простору):",
+		"didViewRecursiveOutsideWorkspace": "JAC Copilot рекурсивно переглянув всі файли в цій директорії (за межами робочого простору):",
+		"wantsToViewDefinitions": "JAC Copilot хоче переглянути назви визначень вихідного коду, що використовуються в цій директорії:",
+		"didViewDefinitions": "JAC Copilot переглянув назви визначень вихідного коду, що використовуються в цій директорії:",
+		"wantsToViewDefinitionsOutsideWorkspace": "JAC Copilot хоче переглянути назви визначень вихідного коду, що використовуються в цій директорії (за межами робочого простору):",
+		"didViewDefinitionsOutsideWorkspace": "JAC Copilot переглянув назви визначень вихідного коду, що використовуються в цій директорії (за межами робочого простору):",
+		"wantsToSearch": "JAC Copilot хоче шукати в цій директорії <code>{{regex}}</code>:",
+		"didSearch": "JAC Copilot шукав у цій директорії <code>{{regex}}</code>:",
+		"wantsToSearchOutsideWorkspace": "JAC Copilot хоче шукати в цій директорії (за межами робочого простору) <code>{{regex}}</code>:",
+		"didSearchOutsideWorkspace": "JAC Copilot шукав у цій директорії (за межами робочого простору) <code>{{regex}}</code>:"
 	},
 	"codebaseSearch": {
-		"wantsToSearch": "Kilo Code хоче шукати в кодовій базі <code>{{query}}</code>:",
-		"wantsToSearchWithPath": "Kilo Code хоче шукати в кодовій базі <code>{{query}}</code> в <code>{{path}}</code>:",
+		"wantsToSearch": "JAC Copilot хоче шукати в кодовій базі <code>{{query}}</code>:",
+		"wantsToSearchWithPath": "JAC Copilot хоче шукати в кодовій базі <code>{{query}}</code> в <code>{{path}}</code>:",
 		"didSearch_one": "Знайдено 1 результат",
 		"didSearch_other": "Знайдено {{count}} результатів",
 		"resultTooltip": "Оцінка схожості: {{score}} (клікни для відкриття файлу)"
@@ -302,18 +302,18 @@
 		"youSaid": "Ти сказав"
 	},
 	"mcp": {
-		"wantsToUseTool": "Kilo Code хоче використати інструмент на сервері MCP {{serverName}}:",
-		"wantsToAccessResource": "Kilo Code хоче отримати доступ до ресурсу на сервері MCP {{serverName}}:"
+		"wantsToUseTool": "JAC Copilot хоче використати інструмент на сервері MCP {{serverName}}:",
+		"wantsToAccessResource": "JAC Copilot хоче отримати доступ до ресурсу на сервері MCP {{serverName}}:"
 	},
 	"modes": {
-		"wantsToSwitch": "Kilo Code хоче перейти в режим {{mode}}",
-		"wantsToSwitchWithReason": "Kilo Code хоче перейти в режим {{mode}}, тому що: {{reason}}",
-		"didSwitch": "Kilo Code перейшов у режим {{mode}}",
-		"didSwitchWithReason": "Kilo Code перейшов у режим {{mode}}, тому що: {{reason}}"
+		"wantsToSwitch": "JAC Copilot хоче перейти в режим {{mode}}",
+		"wantsToSwitchWithReason": "JAC Copilot хоче перейти в режим {{mode}}, тому що: {{reason}}",
+		"didSwitch": "JAC Copilot перейшов у режим {{mode}}",
+		"didSwitchWithReason": "JAC Copilot перейшов у режим {{mode}}, тому що: {{reason}}"
 	},
 	"subtasks": {
-		"wantsToCreate": "Kilo Code хоче створити нове підзавдання в режимі {{mode}}:",
-		"wantsToFinish": "Kilo Code хоче завершити це підзавдання",
+		"wantsToCreate": "JAC Copilot хоче створити нове підзавдання в режимі {{mode}}:",
+		"wantsToFinish": "JAC Copilot хоче завершити це підзавдання",
 		"newTaskContent": "Інструкції підзавдання",
 		"completionContent": "Підзавдання завершено",
 		"resultContent": "Результати підзавдання",
@@ -321,7 +321,7 @@
 		"completionInstructions": "Підзавдання завершено! Ти можеш переглянути результати та запропонувати будь-які виправлення або наступні кроки. Якщо все виглядає добре, підтверди, щоб повернути результат до батьківського завдання."
 	},
 	"questions": {
-		"hasQuestion": "Kilo Code має питання:"
+		"hasQuestion": "JAC Copilot має питання:"
 	},
 	"taskCompleted": "Завдання виконано",
 	"error": "Помилка",
@@ -333,14 +333,14 @@
 	"diffError": {
 		"title": "Редагування не вдалося"
 	},
-	"troubleMessage": "Kilo Code має проблеми...",
+	"troubleMessage": "JAC Copilot має проблеми...",
 	"powershell": {
 		"issues": "Схоже, у тебе проблеми з Windows PowerShell, будь ласка, подивись це"
 	},
 	"autoApprove": {
 		"title": "Автосхвалення:",
 		"none": "Немає",
-		"description": "Автосхвалення дозволяє Kilo Code виконувати дії без запиту дозволу. Увімкни лише для дій, яким ти повністю довіряєш. Більш детальна конфігурація доступна в <settingsLink>Налаштуваннях</settingsLink>.",
+		"description": "Автосхвалення дозволяє JAC Copilot виконувати дії без запиту дозволу. Увімкни лише для дій, яким ти повністю довіряєш. Більш детальна конфігурація доступна в <settingsLink>Налаштуваннях</settingsLink>.",
 		"selectOptionsFirst": "Спочатку вибери принаймні один варіант нижче, щоб увімкнути автосхвалення",
 		"toggleAriaLabel": "Перемкнути автосхвалення",
 		"disabledAriaLabel": "Автосхвалення вимкнено - спочатку вибери варіанти",
@@ -359,21 +359,21 @@
 		"support": "Будь ласка, підтримай Roo Code, поставивши нам зірку на <githubLink>GitHub</githubLink>",
 		"title": "🎉 Випущено Roo Code {{version}}",
 		"stealthModel": {
-			"feature": "<bold>Обмежена в часі БЕЗКОШТОВНА прихована модель</bold> - Code Supernova: Тепер оновлена з <bold>контекстним вікном 1M токенів</bold>! Універсальна агентна модель кодування, яка підтримує введення зображень, доступна через Roo Code Cloud.",
+			"feature": "<bold>Обмежена в часі БЕЗКОШТОВНА прихована модель</bold> - Code Supernova: Тепер оновлена з <bold>контекстним вікном 1M токенів</bold>! Універсальна агентна модель кодування, яка підтримує введення зображень, доступна через JAC Cloud.",
 			"note": "(Примітка: запити та завершення записуються створювачем моделі та використовуються для покращення моделі)",
-			"connectButton": "Підключитися до Roo Code Cloud",
-			"selectModel": "Вибери <code>roo/code-supernova</code> від провайдера Roo Code Cloud в Налаштуваннях, щоб почати.",
+			"connectButton": "Підключитися до JAC Cloud",
+			"selectModel": "Вибери <code>roo/code-supernova</code> від провайдера JAC Cloud в Налаштуваннях, щоб почати.",
 			"goToSettingsButton": "Перейти до Налаштувань"
 		},
 		"release": {
 			"heading": "Нове в розширенні:",
 			"contextRewind": "Покращене стиснення контексту тепер дозволяє відновити повний попередній контекст при поверненні до контрольної точки",
-			"rooProvider": "Провайдер Roo Code Cloud тепер зберігає вміст міркувань і за замовчуванням використовує нативні інструменти для кращої продуктивності",
+			"rooProvider": "Провайдер JAC Cloud тепер зберігає вміст міркувань і за замовчуванням використовує нативні інструменти для кращої продуктивності",
 			"openRouterEmbeddings": "Підтримка моделей вбудовування OpenRouter",
 			"chutesDynamic": "Chutes тепер динамічно завантажує найновіші моделі",
 			"queuedMessagesFix": "Виправлення для повідомлень у черзі, які втрачалися",
 			"browserUse": "Browser Use 2.0 покращує досвід перегляду в чаті з постійними сесіями, чіткішим зворотним зв'язком, спеціальною панеллю браузера та природнішими описами дій",
-			"cloudPaid": "Провайдер Roo Code Cloud тепер пропонує платні моделі: купуй кредити та використовуй їх як для хмарних агентів, так і для інференсу"
+			"cloudPaid": "Провайдер JAC Cloud тепер пропонує платні моделі: купуй кредити та використовуй їх як для хмарних агентів, так і для інференсу"
 		},
 		"cloudAgents": {
 			"heading": "Нове в Cloud:",
@@ -399,7 +399,7 @@
 	},
 	"browser": {
 		"session": "Сесія браузера",
-		"rooWantsToUse": "Kilo Code хоче використати браузер:",
+		"rooWantsToUse": "JAC Copilot хоче використати браузер:",
 		"consoleLogs": "Логи консолі",
 		"noNewLogs": "(Немає нових логів)",
 		"screenshot": "Знімок екрана браузера",
@@ -453,7 +453,7 @@
 	"browserActionPressDesc": "Натиснути {{key}}",
 	"browserActionHover": "Навести курсор",
 	"browserActionHoverDesc": "Навести курсор ({{coordinate}})",
-	"rooCloudAnnouncement": "🚀 Провайдер Roo Code Cloud тепер пропонує платні моделі: купуй кредити та використовуй їх як для хмарних агентів, так і для інференсу",
+	"rooCloudAnnouncement": "🚀 Провайдер JAC Cloud тепер пропонує платні моделі: купуй кредити та використовуй їх як для хмарних агентів, так і для інференсу",
 	"codeblock": {
 		"tooltips": {
 			"expand": "Розгорнути блок коду",
@@ -467,18 +467,18 @@
 	"profileViolationWarning": "Поточний профіль несумісний з налаштуваннями твоєї організації",
 	"shellIntegration": {
 		"title": "Попередження про виконання команди",
-		"description": "Твоя команда виконується без інтеграції оболонки терміналу VSCode. Щоб прибрати це попередження, ти можеш вимкнути інтеграцію оболонки в розділі <strong>Terminal</strong> <settingsLink>налаштувань Kilo Code</settingsLink> або усунути проблеми з інтеграцією терміналу VSCode, використовуючи посилання нижче.",
+		"description": "Твоя команда виконується без інтеграції оболонки терміналу VSCode. Щоб прибрати це попередження, ти можеш вимкнути інтеграцію оболонки в розділі <strong>Terminal</strong> <settingsLink>налаштувань JAC Copilot</settingsLink> або усунути проблеми з інтеграцією терміналу VSCode, використовуючи посилання нижче.",
 		"troubleshooting": "Натисни тут для документації з інтеграції оболонки."
 	},
 	"ask": {
 		"autoApprovedRequestLimitReached": {
 			"title": "Досягнуто ліміт автосхвалених запитів",
-			"description": "Kilo Code досяг автосхваленого ліміту {{count}} API запит(ів). Хочеш скинути лічильник і продовжити завдання?",
+			"description": "JAC Copilot досяг автосхваленого ліміту {{count}} API запит(ів). Хочеш скинути лічильник і продовжити завдання?",
 			"button": "Скинути і продовжити"
 		},
 		"autoApprovedCostLimitReached": {
 			"title": "Досягнуто ліміт автоматично схвалених витрат",
-			"description": "Kilo Code досяг ліміту автоматично схвалених витрат ${{count}}. Хочете скинути витрати і продовжити завдання?",
+			"description": "JAC Copilot досяг ліміту автоматично схвалених витрат ${{count}}. Хочете скинути витрати і продовжити завдання?",
 			"button": "Скинути і продовжити"
 		}
 	},
@@ -493,7 +493,7 @@
 		"ariaLabel": "Версія {{version}} - Клікни для перегляду приміток до випуску"
 	},
 	"rooCloudCTA": {
-		"title": "Roo Code Cloud скоро з'явиться!",
+		"title": "JAC Cloud скоро з'явиться!",
 		"description": "Запускай віддалених агентів у хмарі, отримуй доступ до своїх завдань звідусіль, співпрацюй з іншими та багато іншого.",
 		"joinWaitlist": "Приєднуйся до списку очікування, щоб отримати ранній доступ."
 	},
@@ -526,8 +526,8 @@
 	},
 	"generateCommitMessage": "Згенерувати повідомлення коміту",
 	"slashCommand": {
-		"wantsToRun": "Kilo Code хоче виконати slash команду:",
-		"didRun": "Kilo Code виконав slash команду:"
+		"wantsToRun": "JAC Copilot хоче виконати slash команду:",
+		"didRun": "JAC Copilot виконав slash команду:"
 	},
 	"contextMenu": {
 		"noResults": "Результатів немає",

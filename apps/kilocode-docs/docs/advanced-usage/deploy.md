@@ -5,9 +5,9 @@ sidebar_label: Deploy
 
 # Deploy
 
-Kilo Deploy lets you ship **Next.js** applications directly from Kilo Code, with:
+Kilo Deploy lets you ship **Next.js** applications directly from JAC Copilot, with:
 
-- **One-click deployment** from the Kilo Code dashboard
+- **One-click deployment** from the JAC Copilot dashboard
 - **No manual configuration** — deployment settings are generated for you
 - **Deployment history** with logs and build details
 - **Automatic rebuilds** on every GitHub push
@@ -19,9 +19,9 @@ Kilo Deploy lets you ship **Next.js** applications directly from Kilo Code, with
 - Your project must use **Next.js 15** (all minor/patch versions) or the **latest minor of Next.js 14**
 - You must enable the **GitHub Integration**
     - Go to **Integrations → GitHub**
-    - Click **Configure** and follow the prompts to connect GitHub to Kilo Code
+    - Click **Configure** and follow the prompts to connect GitHub to JAC Copilot
 
-Deploy supports all major package managers: **npm, pnpm, yarn, bun**. Kilo Code automatically detects which one your project uses and runs the correct build command.
+Deploy supports all major package managers: **npm, pnpm, yarn, bun**. JAC Copilot automatically detects which one your project uses and runs the correct build command.
 
 ---
 
@@ -29,7 +29,7 @@ Deploy supports all major package managers: **npm, pnpm, yarn, bun**. Kilo Code 
 
 ### 1. Open the Deploy Tab
 
-- Navigate to your [Organization dashboard](https://app.kilo.ai/organizations) or [Profile](https://app.kilo.ai/profile)
+- Navigate to your [Organization dashboard](https://app.jaccopilot.ai/organizations) or [Profile](https://app.jaccopilot.ai/profile)
 - Select the **Deploy** tab
 
 ### 2. Select Your Project
@@ -42,7 +42,7 @@ Deploy supports all major package managers: **npm, pnpm, yarn, bun**. Kilo Code 
 
 ### 3. Click **Deploy**
 
-Kilo Code will:
+JAC Copilot will:
 
 - Build your project
 - Upload artifacts

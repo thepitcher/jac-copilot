@@ -1,6 +1,6 @@
 # Documentation Tasks
 
-This file documents common repetitive tasks and workflows for maintaining the Kilo Code documentation site.
+This file documents common repetitive tasks and workflows for maintaining the JAC Copilot documentation site.
 
 ## Add New Provider Documentation
 
@@ -18,7 +18,7 @@ This file documents common repetitive tasks and workflows for maintaining the Ki
     - Introduction and website link
     - Getting an API Key section
     - Supported Models section
-    - Configuration in Kilo Code section
+    - Configuration in JAC Copilot section
     - Tips and Notes section
 3. Add provider to the Model Providers section in `sidebars.ts`
 4. Update constants file if new URLs are needed
@@ -32,7 +32,7 @@ This file documents common repetitive tasks and workflows for maintaining the Ki
 sidebar_label: Provider Name
 ---
 
-# Using [Provider Name] With Kilo Code
+# Using [Provider Name] With JAC Copilot
 
 Brief description of the provider and their strengths.
 
@@ -46,7 +46,7 @@ Brief description of the provider and their strengths.
 
 [List of supported models]
 
-## Configuration in Kilo Code
+## Configuration in JAC Copilot
 
 [Setup instructions]
 

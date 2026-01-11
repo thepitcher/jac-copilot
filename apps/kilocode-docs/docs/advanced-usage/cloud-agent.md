@@ -5,13 +5,13 @@ sidebar_label: Cloud Agents
 
 # Cloud Agents
 
-Cloud Agents let you run Kilo Code in the cloud from any device, without relying on your local machine. They provide a remote development environment that can read and modify your GitHub repositories, run commands, and auto-commit changes as work progresses.
+Cloud Agents let you run JAC Copilot in the cloud from any device, without relying on your local machine. They provide a remote development environment that can read and modify your GitHub repositories, run commands, and auto-commit changes as work progresses.
 
 ---
 
 ## What Cloud Agents Enable
 
-- Run Kilo Code remotely from a browser
+- Run JAC Copilot remotely from a browser
 - Auto-create branches and push work continuously
 - Use env vars + startup commands to shape the workspace
 - Work from anywhere while keeping your repo in sync
@@ -23,7 +23,7 @@ Cloud Agents let you run Kilo Code in the cloud from any device, without relying
 Before using Cloud Agents:
 
 - **GitHub Integration must be configured**  
-  Connect your account via the [Integrations tab](https://app.kilo.ai/integrations) so that Cloud Agents can access your repositories.
+  Connect your account via the [Integrations tab](https://app.jaccopilot.ai/integrations) so that Cloud Agents can access your repositories.
 
 ---
 
@@ -32,16 +32,16 @@ Before using Cloud Agents:
 - **Compute is free during limited beta**
     - Please provide any feedback in our Cloud Agents beta Discord channel:
         - [Kilo Discord](https://discord.gg/D2ExdEcq)
-- **Kilo Code credits are still used** when the agent performs work (model usage, operations, etc.).
+- **JAC Copilot credits are still used** when the agent performs work (model usage, operations, etc.).
 
 ---
 
 ## How to Use
 
-1. **Connect your GitHub account** in the [Integrations](https://app.kilo.ai/integrations) tab of your personal or organization dashboard.
+1. **Connect your GitHub account** in the [Integrations](https://app.jaccopilot.ai/integrations) tab of your personal or organization dashboard.
 2. **Select a repository** to use as your workspace.
 3. **Add environment variables** (secrets supported) and set optional startup commands.
-4. **Start chatting with Kilo Code.**
+4. **Start chatting with JAC Copilot.**
 
 Your work is always pushed to GitHub, ensuring nothing is lost.
 
@@ -105,10 +105,10 @@ Global skills (`~/.kilocode/skills/`) are not available in Cloud Agents since th
 
 Cloud Agents are great for:
 
-- **Remote debugging** using Kilo Code debug mode
+- **Remote debugging** using JAC Copilot debug mode
 - **Exploration of unfamiliar codebases** without touching your local machine
 - **Architect-mode brainstorming** while on the go
-- **Automated refactors or tech debt cleanup** driven by Kilo Code
+- **Automated refactors or tech debt cleanup** driven by JAC Copilot
 - **Offloading CI-like tasks**, experiments, or batch updates
 
 ---
@@ -118,7 +118,7 @@ Cloud Agents are great for:
 - Each message can run for **up to 15 minutes**.
   Break large tasks into smaller steps; use a `plan.md` or `todo.md` file to keep scope clear.
 - **Context is persistent across messages.**
-  Kilo Code remembers previous turns within the same session.
+  JAC Copilot remembers previous turns within the same session.
 - **Auto/YOLO mode is always on.**
   The agent will modify code without prompting for confirmation.
 - **Sessions are restorable locally** and local sessions can be resumed in Cloud Agent.

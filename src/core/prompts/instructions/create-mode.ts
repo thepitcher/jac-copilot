@@ -4,12 +4,12 @@ import { GlobalFileNames } from "../../../shared/globalFileNames"
 import { getSettingsDirectoryPath } from "../../../utils/storage"
 
 export async function createModeInstructions(context: vscode.ExtensionContext | undefined): Promise<string> {
-	if (!context) throw new Error("Missing VSCode Extension Context")
+  if (!context) throw new Error("Missing VSCode Extension Context")
 
-	const settingsDir = await getSettingsDirectoryPath(context.globalStorageUri.fsPath)
-	const customModesPath = path.join(settingsDir, GlobalFileNames.customModes)
+  const settingsDir = await getSettingsDirectoryPath(context.globalStorageUri.fsPath)
+  const customModesPath = path.join(settingsDir, GlobalFileNames.customModes)
 
-	return `
+  return `
 Custom modes can be configured in two ways:
   1. Globally via '${customModesPath}' (created automatically on startup)
   2. Per-workspace via '.kilocodemodes' in the workspace root directory
@@ -39,7 +39,7 @@ customModes:
     name: Designer  # Required: mode display name
     description: UI/UX design systems expert  # Optional but recommended: short description (5 words)
     roleDefinition: >-
-      You are Kilo Code, a UI/UX expert specializing in design systems and frontend development. Your expertise includes:
+      You are JAC Copilot, a UI/UX expert specializing in design systems and frontend development. Your expertise includes:
       - Creating and maintaining design systems
       - Implementing responsive and accessible web interfaces
       - Working with CSS, HTML, and modern frontend frameworks

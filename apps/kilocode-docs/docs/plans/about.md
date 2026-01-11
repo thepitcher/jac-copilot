@@ -1,24 +1,24 @@
 ---
-sidebar_label: About Kilo Paid Plans
+sidebar_label: About JAC Copilot Paid Plans
 ---
 
-# About Kilo Paid Plans
+# About JAC Copilot Paid Plans
 
-Kilo Code accelerates development with AI-driven code generation and task automation. You can use Kilo Code as an open source extension in VS Code or JetBrains IDEs.
+JAC Copilot accelerates development with AI-driven code generation and task automation. You can use JAC Copilot as an open source extension in VS Code or JetBrains IDEs.
 
 Organizations adopting AI accelerated coding at scale often want a better way to monitor, manage, and collaborate on their AI-drive practices.
 
-Kilo Code's paid plans, Teams and Enterprise, are the solution for these organizations.
+JAC Copilot's paid plans, Teams and Enterprise, are the solution for these organizations.
 
 :::note
 
-Purchases of Kilo Code's paid plans are separate from model provider credits.
+Purchases of JAC Copilot's paid plans are separate from model provider credits.
 
 No credits are included with a Teams or Enterprise plan purchase.
 
 :::
 
-## What You Get from Kilo Teams
+## What You Get from JAC Copilot Teams
 
 - **Zero markup** on AI provider costs - pay exactly what providers charge
 - **No rate limiting** or quality degradation during peak usage
@@ -29,7 +29,7 @@ No credits are included with a Teams or Enterprise plan purchase.
 
 **Cost:** $15 per user per month
 
-## What You Get from Kilo Enterprise
+## What You Get from JAC Copilot Enterprise
 
 **Everything from Teams** plus...
 

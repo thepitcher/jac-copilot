@@ -1,6 +1,6 @@
 # Agent Manager
 
-The Agent Manager is a dedicated control panel for running and supervising Kilo Code agents as interactive CLI processes. It supports:
+The Agent Manager is a dedicated control panel for running and supervising JAC Copilot agents as interactive CLI processes. It supports:
 
 - Local sessions
 - Resuming existing sessions
@@ -11,13 +11,13 @@ This page reflects the actual implementation in the extension.
 
 ## Prerequisites
 
-- Install/update the Kilo Code CLI (latest) — see [CLI setup](/cli)
+- Install/update the JAC Copilot CLI (latest) — see [CLI setup](/cli)
 - Open a project in VS Code (workspace required)
 
 ## Opening the Agent Manager
 
-- Command Palette: “Kilo Code: Open Agent Manager”
-- Or use the title/menu entry if available in your Kilo Code UI
+- Command Palette: “JAC Copilot: Open Agent Manager”
+- Or use the title/menu entry if available in your JAC Copilot UI
 
 The panel opens as a webview and stays active across focus changes.
 

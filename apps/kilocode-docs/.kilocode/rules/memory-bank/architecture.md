@@ -2,7 +2,7 @@
 
 ## System Architecture
 
-The Kilo Code documentation site is built using Docusaurus 3.8.1, a modern static site generator optimized for documentation websites. The architecture follows a standard Docusaurus pattern with custom enhancements for the Kilo Code brand and functionality.
+The JAC Copilot documentation site is built using Docusaurus 3.8.1, a modern static site generator optimized for documentation websites. The architecture follows a standard Docusaurus pattern with custom enhancements for the JAC Copilot brand and functionality.
 
 ## Project Structure
 
@@ -85,7 +85,7 @@ docs/
 1. **Content Creation** - Markdown/MDX files in `/docs`
 2. **Build Process** - Docusaurus compilation and optimization
 3. **Static Generation** - HTML/CSS/JS output for hosting
-4. **Deployment** - Static files served at https://kilo.ai/docs
+4. **Deployment** - Static files served at https://jaccopilot.ai/docs
 
 ## Critical Implementation Paths
 

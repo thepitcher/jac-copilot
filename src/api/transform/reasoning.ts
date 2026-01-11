@@ -1,6 +1,7 @@
 import { BetaThinkingConfigParam } from "@anthropic-ai/sdk/resources/beta"
 import OpenAI from "openai"
 import type { GenerateContentConfig } from "@google/genai"
+import { ThinkingLevel } from "@google/genai"
 
 import type { ModelInfo, ProviderSettings, ReasoningEffortExtended } from "@roo-code/types"
 
@@ -31,8 +32,24 @@ export function isGeminiThinkingLevel(value: unknown): value is GeminiThinkingLe
 	return typeof value === "string" && GEMINI_THINKING_LEVELS.includes(value as GeminiThinkingLevel)
 }
 
-export type GeminiReasoningParams = GenerateContentConfig["thinkingConfig"] & {
-	thinkingLevel?: GeminiThinkingLevel
+export type GeminiReasoningParams = {
+	thinkingBudget?: number
+	thinkingLevel?: ThinkingLevel
+	includeThoughts?: boolean
+}
+
+// Convert lowercase string to ThinkingLevel enum
+function toThinkingLevel(level: GeminiThinkingLevel): ThinkingLevel {
+	switch (level) {
+		case "minimal":
+			return ThinkingLevel.MINIMAL
+		case "low":
+			return ThinkingLevel.LOW
+		case "medium":
+			return ThinkingLevel.MEDIUM
+		case "high":
+			return ThinkingLevel.HIGH
+	}
 }
 
 export type GetModelReasoningOptions = {
@@ -156,5 +173,5 @@ export const getGeminiReasoning = ({
 		return undefined
 	}
 
-	return { thinkingLevel: selectedEffort, includeThoughts: true }
+	return { thinkingLevel: toThinkingLevel(selectedEffort), includeThoughts: true }
 }

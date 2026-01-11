@@ -1,6 +1,6 @@
 # attempt_completion
 
-The `attempt_completion` tool signals that Kilo Code believes a task is complete and presents results to the user. It provides a summary of what was accomplished, optionally includes a command to demonstrate the result, and supports continued refinement through user feedback.
+The `attempt_completion` tool signals that JAC Copilot believes a task is complete and presents results to the user. It provides a summary of what was accomplished, optionally includes a command to demonstrate the result, and supports continued refinement through user feedback.
 
 ## Parameters
 
@@ -15,7 +15,7 @@ This tool marks the end of a task by presenting a final summary of what was acco
 
 ## When is it used?
 
-- When Kilo Code believes the user's task has been completed
+- When JAC Copilot believes the user's task has been completed
 - When summarizing what changes or improvements were made
 - When demonstrating the current result with a command execution
 - When providing a checkpoint for user feedback on the solution
@@ -23,7 +23,7 @@ This tool marks the end of a task by presenting a final summary of what was acco
 
 ## Key Features
 
-- Provides a clear signal that Kilo Code believes the task is complete
+- Provides a clear signal that JAC Copilot believes the task is complete
 - Summarizes accomplishments in a concise message
 - Optionally demonstrates results through command execution
 - Enables user feedback for further refinements
@@ -117,7 +117,7 @@ The `attempt_completion` tool has a unique feedback mechanism:
 
 - Results appear in a special "completion_result" UI format distinct from regular messages
 - The system waits for user feedback after presenting the result
-- Feedback is processed and returned to Kilo Code for further refinements
+- Feedback is processed and returned to JAC Copilot for further refinements
 - This creates an iterative improvement cycle rather than ending the conversation
 - The UI includes special elements for providing feedback
 - Results serve as clear checkpoints in the conversation flow
@@ -131,11 +131,11 @@ When used within subtasks:
 
 ## Examples When Used
 
-- When creating a website, Kilo Code presents the solution and uses `open index.html` to show the result. The user provides feedback, and Kilo Code refines the design.
-- When implementing a feature, Kilo Code summarizes the changes and their impact. The user requests additional test coverage, and Kilo Code continues the task.
-- When fixing bugs, Kilo Code explains what was fixed and how the solution addresses the Kilo Codet cause. The user confirms the fix works.
-- When setting up a development environment, Kilo Code confirms all components are installed. The user requests additional configuration, and Kilo Code continues.
-- When creating a data processing script, Kilo Code summarizes the functionality. The user suggests performance improvements, and Kilo Code optimizes the code.
+- When creating a website, JAC Copilot presents the solution and uses `open index.html` to show the result. The user provides feedback, and JAC Copilot refines the design.
+- When implementing a feature, JAC Copilot summarizes the changes and their impact. The user requests additional test coverage, and JAC Copilot continues the task.
+- When fixing bugs, JAC Copilot explains what was fixed and how the solution addresses the JAC Copilott cause. The user confirms the fix works.
+- When setting up a development environment, JAC Copilot confirms all components are installed. The user requests additional configuration, and JAC Copilot continues.
+- When creating a data processing script, JAC Copilot summarizes the functionality. The user suggests performance improvements, and JAC Copilot optimizes the code.
 
 ## Usage Examples
 

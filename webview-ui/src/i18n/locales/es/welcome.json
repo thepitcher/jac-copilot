@@ -1,6 +1,6 @@
 {
-	"greeting": "¡Hola, soy Kilo Code!",
-	"introduction": "<strong>Kilo Code es el principal agente de codificación autónomo.</strong> Prepárate para arquitectar, codificar, depurar y aumentar tu productividad como nunca antes. Para continuar, Kilo Code requiere una clave API.",
+	"greeting": "¡Hola, soy JAC Copilot!",
+	"introduction": "<strong>JAC Copilot es el principal agente de codificación autónomo.</strong> Prepárate para arquitectar, codificar, depurar y aumentar tu productividad como nunca antes. Para continuar, JAC Copilot requiere una clave API.",
 	"notice": "Para comenzar, esta extensión necesita un proveedor de API.",
 	"start": "¡Vamos!",
 	"routers": {
@@ -16,30 +16,30 @@
 			"incentive": "Prueba Roo gratis"
 		}
 	},
-	"chooseProvider": "Para hacer su magia, Kilo Code necesita una clave API.",
+	"chooseProvider": "Para hacer su magia, JAC Copilot necesita una clave API.",
 	"providerSignup": {
-		"rooCloudProvider": "Proveedor Roo Code Cloud",
+		"rooCloudProvider": "Proveedor JAC Cloud",
 		"rooCloudDescription": "La forma más sencilla de usar Roo. Una mezcla seleccionada de modelos gratuitos y de pago a bajo costo",
 		"learnMore": "más información",
 		"useAnotherProvider": "Usar otro proveedor",
 		"useAnotherProviderDescription": "Introduce una clave API y comienza.",
-		"noApiKeys": "¿No quieres lidiar con claves? Ve con el Proveedor de Roo Code Cloud.",
+		"noApiKeys": "¿No quieres lidiar con claves? Ve con el Proveedor de JAC Cloud.",
 		"getStarted": "Comenzar"
 	},
 	"waitingForCloud": {
-		"heading": "Te llevamos a Roo Code Cloud...",
-		"description": "Te llevaremos a tu navegador para que te registres en Roo Code Cloud. Luego te traeremos aquí para terminar.",
+		"heading": "Te llevamos a JAC Cloud...",
+		"description": "Te llevaremos a tu navegador para que te registres en JAC Cloud. Luego te traeremos aquí para terminar.",
 		"noPrompt": "Si no se te pide que abras una URL, <clickHere>haz clic aquí</clickHere>.",
 		"havingTrouble": "Si completaste el registro pero tienes problemas, <clickHere>haz clic aquí</clickHere>.",
 		"pasteUrl": "Pega la URL de respuesta de tu navegador:",
-		"invalidURL": "Eso no parece ser una URL de respuesta válida. Por favor copia lo que Roo Code Cloud está mostrando en tu navegador.",
+		"invalidURL": "Eso no parece ser una URL de respuesta válida. Por favor copia lo que JAC Cloud está mostrando en tu navegador.",
 		"goBack": "Volver"
 	},
 	"startRouter": "Recomendamos usar un router LLM:",
 	"startCustom": "O puedes traer tu propia clave API:",
 	"telemetry": {
-		"helpImprove": "Ayuda a mejorar Kilo Code",
-		"helpImproveMessage": "Kilo Code recopila datos de errores y uso para ayudarnos a corregir errores y mejorar la extensión. Esta telemetría no recopila código, prompts o información personal. Puedes desactivar esto en la <settingsLink>configuración</settingsLink>."
+		"helpImprove": "Ayuda a mejorar JAC Copilot",
+		"helpImproveMessage": "JAC Copilot recopila datos de errores y uso para ayudarnos a corregir errores y mejorar la extensión. Esta telemetría no recopila código, prompts o información personal. Puedes desactivar esto en la <settingsLink>configuración</settingsLink>."
 	},
 	"importSettings": "Importar configuración"
 }

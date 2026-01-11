@@ -4,24 +4,24 @@ sidebar_label: Overview
 
 # API Providers Overview
 
-**Bottom line**: Kilo Code, like any agentic AI coding tool, needs AI model providers to function. You can use our [built-in provider](/providers/kilocode) (easiest) or connect your own API keys from **30+ providers**.
+**Bottom line**: JAC Copilot, like any agentic AI coding tool, needs AI model providers to function. You can use our [built-in provider](/providers/kilocode) (easiest) or connect your own API keys from **30+ providers**.
 
-## Kilo Code Extension vs. API Provider
+## JAC Copilot Extension vs. API Provider
 
 ### The Extension
 
 - VS Code tool you install from the marketplace
 - Handles UI, file operations, and workflow management
-- [Open source](https://github.com/Kilo-Org/kilocode)
+- [Open source](https://github.com/JAC-Org/jac-copilot)
 - Connects to any AI provider
 
-### Kilo Gateway Provider
+### JAC Copilot Gateway Provider
 
 - **Built-in option** that comes with the extension
 - Google sign-in with free credits included
 - No API key management required
 - Access to frontier coding models
-- [Competitive pricing](https://kilo.ai/pricing)
+- [Competitive pricing](https://jaccopilot.ai/pricing)
 
 **Key point**: The extension works with any provider—our API service is just the "batteries included" option.
 
@@ -31,7 +31,7 @@ sidebar_label: Overview
 
 ✅ **Fastest setup**
 
-- Sign in with Google or GitHub at kilo.ai
+- Sign in with Google or GitHub atJAC Copilot.ai
 - Free credits included for your first top-up
 - Zero API key management
 - Latest models available
@@ -44,7 +44,7 @@ sidebar_label: Overview
 
 1. Choose from 30+ supported providers
 2. Get API key from your provider
-3. Configure in Kilo Code settings
+3. Configure in JAC Copilot settings
 
 ## Why Use Multiple Providers?
 

@@ -1,6 +1,6 @@
 # Skills
 
-Kilo Code implements [Agent Skills](https://agentskills.io/), a lightweight, open format for extending AI agent capabilities with specialized knowledge and workflows.
+JAC Copilot implements [Agent Skills](https://agentskills.io/), a lightweight, open format for extending AI agent capabilities with specialized knowledge and workflows.
 
 ## What Are Agent Skills?
 
@@ -15,7 +15,7 @@ This approach keeps agents fast while giving them access to more context on dema
 - **Extensible**: Skills can range in complexity from simple text instructions to bundled scripts, templates, and reference materials
 - **Shareable**: Skills are portable and can be easily shared between projects and developers
 
-## How Skills Work in Kilo Code
+## How Skills Work in JAC Copilot
 
 Skills can be:
 
@@ -24,7 +24,7 @@ Skills can be:
 
 The workflow is:
 
-1. **Discovery**: Skills are scanned from designated directories when Kilo Code initializes
+1. **Discovery**: Skills are scanned from designated directories when JAC Copilot initializes
 2. **Activation**: When a mode is active, relevant skills are included in the system prompt
 3. **Execution**: The AI agent follows the skill's instructions for applicable tasks
 
@@ -82,7 +82,7 @@ The directory naming pattern is `skills-{mode-slug}` where `{mode-slug}` matches
 
 ## Priority and Overrides
 
-When multiple skills share the same name, Kilo Code uses these priority rules:
+When multiple skills share the same name, JAC Copilot uses these priority rules:
 
 1. **Project skills override global skills** - A project skill with the same name takes precedence
 2. **Mode-specific skills override generic skills** - A skill in `skills-code/` overrides the same skill in `skills/` when in Code mode
@@ -95,12 +95,12 @@ This allows you to:
 
 ## When Skills Are Loaded
 
-Skills are discovered when Kilo Code initializes:
+Skills are discovered when JAC Copilot initializes:
 
 - When VSCode starts
 - When you reload the VSCode window (`Cmd+Shift+P` → "Developer: Reload Window")
 
-Skills directories are monitored for changes to `SKILL.md` files. However, the most reliable way to pick up new skills is to reload VS or the Kilo Code extension.
+Skills directories are monitored for changes to `SKILL.md` files. However, the most reliable way to pick up new skills is to reload VS or the JAC Copilot extension.
 
 **Adding or modifying skills requires reloading VSCode for changes to take effect.**
 
@@ -167,7 +167,7 @@ metadata:
 
 ### Name Matching Rule
 
-In Kilo Code, the `name` field **must match** the parent directory name:
+In JAC Copilot, the `name` field **must match** the parent directory name:
 
 ```
 ✅ Correct:
@@ -253,7 +253,7 @@ There are community efforts to build and share agent skills. Some resources incl
 
 ### Skill Not Loading?
 
-1. **Check the Output panel**: Open `View` → `Output` → Select "Kilo Code" from dropdown. Look for skill-related errors.
+1. **Check the Output panel**: Open `View` → `Output` → Select "JAC Copilot" from dropdown. Look for skill-related errors.
 
 2. **Verify frontmatter**: Ensure `name` exactly matches the directory name and `description` is present.
 

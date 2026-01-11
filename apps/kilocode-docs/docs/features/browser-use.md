@@ -1,18 +1,18 @@
 # Browser Use
 
-Kilo Code provides sophisticated browser automation capabilities that let you interact with websites directly from VS Code. This feature enables testing web applications, automating browser tasks, and capturing screenshots without leaving your development environment.
+JAC Copilot provides sophisticated browser automation capabilities that let you interact with websites directly from VS Code. This feature enables testing web applications, automating browser tasks, and capturing screenshots without leaving your development environment.
 
 :::info Model Support Required
-Browser Use within Kilo Code requires the use and advanced agentic model, and has only been tested with Claude Sonnet 3.5, 3.7, and 4
+Browser Use within JAC Copilot requires the use and advanced agentic model, and has only been tested with Claude Sonnet 3.5, 3.7, and 4
 :::
 
 ## How Browser Use Works
 
-By default, Kilo Code uses a built-in browser that:
+By default, JAC Copilot uses a built-in browser that:
 
-- Launches automatically when you ask Kilo to visit a website
+- Launches automatically when you ask JAC Copilot to visit a website
 - Captures screenshots of web pages
-- Allows Kilo to interact with web elements
+- Allows JAC Copilot to interact with web elements
 - Runs invisibly in the background
 
 All of this happens directly within VS Code, with no setup required.
@@ -21,10 +21,10 @@ All of this happens directly within VS Code, with no setup required.
 
 A typical browser interaction follows this pattern:
 
-1. Ask Kilo to visit a website
-2. Kilo launches the browser and shows you a screenshot
+1. Ask JAC Copilot to visit a website
+2. JAC Copilot launches the browser and shows you a screenshot
 3. Request additional actions (clicking, typing, scrolling)
-4. Kilo closes the browser when finished
+4. JAC Copilot closes the browser when finished
 
 For example:
 
@@ -33,7 +33,7 @@ Open the browser and view our site.
 ```
 
 ```
-Can you check if my website at https://kilo.ai is displaying correctly?
+Can you check if my website at https://jaccopilot.ai is displaying correctly?
 ```
 
 ```
@@ -84,7 +84,7 @@ To change Browser / Computer Use settings in Kilo:
 
 ### Enable/Disable Browser Use
 
-**Purpose**: Master toggle that enables Kilo to interact with websites using a Puppeteer-controlled browser.
+**Purpose**: Master toggle that enables JAC Copilot to interact with websites using a Puppeteer-controlled browser.
 
 To change this setting:
 
@@ -94,7 +94,7 @@ To change this setting:
 
 ### Viewport Size
 
-**Purpose**: Determines the resolution of the browser session Kilo Code uses.
+**Purpose**: Determines the resolution of the browser session JAC Copilot uses.
 
 **Tradeoff**: Higher values provide a larger viewport but increase token usage.
 
@@ -130,7 +130,7 @@ To change this setting:
 
 ### Remote Browser Connection
 
-**Purpose**: Connect Kilo to an existing Chrome browser instead of using the built-in browser.
+**Purpose**: Connect JAC Copilot to an existing Chrome browser instead of using the built-in browser.
 
 **Benefits**:
 

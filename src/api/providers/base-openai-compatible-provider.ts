@@ -1,5 +1,6 @@
 import { Anthropic } from "@anthropic-ai/sdk"
 import OpenAI from "openai"
+import * as vscode from "vscode"
 
 import type { ModelInfo } from "@roo-code/types"
 
@@ -16,6 +17,7 @@ import { handleOpenAIError } from "./utils/openai-error-handler"
 import { fetchWithTimeout } from "./kilocode/fetchWithTimeout" // kilocode_change
 import { calculateApiCostOpenAI } from "../../shared/cost"
 import { getApiRequestTimeout } from "./utils/timeout-config"
+import { Package } from "../../shared/package"
 
 type BaseOpenAiCompatibleProviderOptions<ModelName extends string> = ApiHandlerOptions & {
 	providerName: string
@@ -62,15 +64,32 @@ export abstract class BaseOpenAiCompatibleProvider<ModelName extends string>
 		}
 
 		const timeout = getApiRequestTimeout() // kilocode_change
+		const disableTlsVerification = vscode.workspace
+			.getConfiguration(Package.name)
+			.get<boolean>("apiDisableTlsVerification", false)
+
+		console.log(`[JAC-DEBUG] ${providerName}: Initializing OpenAI client`, {
+			baseURL,
+			hasApiKey: !!this.options.apiKey,
+			apiKeyPrefix: this.options.apiKey?.substring(0, 10) + '...',
+			timeout: timeout ? `${timeout}ms` : 'default',
+			disableTlsVerification,
+			usingCustomFetch: !!(timeout || disableTlsVerification),
+		})
+
 		this.client = new OpenAI({
 			baseURL,
 			apiKey: this.options.apiKey,
 			defaultHeaders: DEFAULT_HEADERS,
 			// kilocode_change start
 			timeout: timeout,
-			fetch: timeout ? fetchWithTimeout(timeout) : undefined,
+			fetch: timeout || disableTlsVerification
+				? fetchWithTimeout(timeout || 600000, undefined, disableTlsVerification)
+				: undefined,
 			// kilocode_change end
 		})
+
+		console.log(`[JAC-DEBUG] ${providerName}: OpenAI client created successfully`)
 	}
 
 	protected createStream(
@@ -111,9 +130,25 @@ export abstract class BaseOpenAiCompatibleProvider<ModelName extends string>
 			;(params as any).thinking = { type: "enabled" }
 		}
 
+		console.log(`[JAC-DEBUG] ${this.providerName}: Creating chat completion stream`, {
+			baseURL: this.baseURL,
+			model,
+			max_tokens,
+			temperature,
+			messageCount: params.messages.length,
+			hasTools: !!metadata?.tools,
+			systemPromptLength: systemPrompt.length,
+		})
+
 		try {
-			return this.client.chat.completions.create(params, requestOptions)
+			const result = this.client.chat.completions.create(params, requestOptions)
+			console.log(`[JAC-DEBUG] ${this.providerName}: Stream creation initiated successfully`)
+			return result
 		} catch (error) {
+			console.error(`[JAC-DEBUG] ${this.providerName}: Stream creation failed`, {
+				error: error instanceof Error ? error.message : String(error),
+				errorType: error instanceof Error ? error.constructor.name : typeof error,
+			})
 			throw handleOpenAIError(error, this.providerName)
 		}
 	}
@@ -123,21 +158,30 @@ export abstract class BaseOpenAiCompatibleProvider<ModelName extends string>
 		messages: Anthropic.Messages.MessageParam[],
 		metadata?: ApiHandlerCreateMessageMetadata,
 	): ApiStream {
-		const stream = await this.createStream(systemPrompt, messages, metadata)
+		console.log(`[JAC-DEBUG] ${this.providerName}: Starting createMessage`)
+		let chunkCount = 0
 
-		const matcher = new XmlMatcher(
-			"think",
-			(chunk) =>
-				({
-					type: chunk.matched ? "reasoning" : "text",
-					text: chunk.data,
-				}) as const,
-		)
+		try {
+			const stream = await this.createStream(systemPrompt, messages, metadata)
+			console.log(`[JAC-DEBUG] ${this.providerName}: Stream obtained, starting to read chunks`)
 
-		let lastUsage: OpenAI.CompletionUsage | undefined
+			const matcher = new XmlMatcher(
+				"think",
+				(chunk) =>
+					({
+						type: chunk.matched ? "reasoning" : "text",
+						text: chunk.data,
+					}) as const,
+			)
 
-		for await (const chunk of stream) {
-			verifyFinishReason(chunk.choices?.[0]) // kilocode_change
+			let lastUsage: OpenAI.CompletionUsage | undefined
+
+			for await (const chunk of stream) {
+				chunkCount++
+				if (chunkCount === 1) {
+					console.log(`[JAC-DEBUG] ${this.providerName}: First chunk received`)
+				}
+				verifyFinishReason(chunk.choices?.[0]) // kilocode_change
 
 			// Check for provider-specific error responses (e.g., MiniMax base_resp)
 			const chunkAny = chunk as any
@@ -192,6 +236,17 @@ export abstract class BaseOpenAiCompatibleProvider<ModelName extends string>
 		// Process any remaining content
 		for (const processedChunk of matcher.final()) {
 			yield processedChunk
+		}
+
+		console.log(`[JAC-DEBUG] ${this.providerName}: Stream completed successfully, total chunks: ${chunkCount}`)
+		} catch (error) {
+			console.error(`[JAC-DEBUG] ${this.providerName}: Error in createMessage`, {
+				error: error instanceof Error ? error.message : String(error),
+				errorType: error instanceof Error ? error.constructor.name : typeof error,
+				errorStack: error instanceof Error ? error.stack?.split('\n').slice(0, 5).join('\n') : undefined,
+				chunksReceived: chunkCount,
+			})
+			throw error
 		}
 	}
 

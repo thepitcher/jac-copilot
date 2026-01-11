@@ -1,6 +1,6 @@
 # list_files
 
-The `list_files` tool displays the files and directories within a specified location. It helps Kilo Code understand your project structure and navigate your codebase effectively.
+The `list_files` tool displays the files and directories within a specified location. It helps JAC Copilot understand your project structure and navigate your codebase effectively.
 
 ## Parameters
 
@@ -15,11 +15,11 @@ This tool lists all files and directories in a specified location, providing a c
 
 ## When is it used?
 
-- When Kilo Code needs to understand your project structure
-- When Kilo Code explores what files are available before reading specific ones
-- When Kilo Code maps a codebase to better understand its organization
+- When JAC Copilot needs to understand your project structure
+- When JAC Copilot explores what files are available before reading specific ones
+- When JAC Copilot maps a codebase to better understand its organization
 - Before using more targeted tools like `read_file` or `search_files`
-- When Kilo Code needs to check for specific file types (like configuration files) across a project
+- When JAC Copilot needs to check for specific file types (like configuration files) across a project
 
 ## Key Features
 
@@ -103,10 +103,10 @@ src/index.ts
 
 ## Examples When Used
 
-- When starting a new task, Kilo Code may list the project files to understand its structure before diving into specific code.
-- When asked to find specific types of files (like all JavaScript files), Kilo Code first lists directories to know where to look.
-- When providing recommendations for code organization, Kilo Code examines the current project structure first.
-- When setting up a new feature, Kilo Code lists related directories to understand the project conventions.
+- When starting a new task, JAC Copilot may list the project files to understand its structure before diving into specific code.
+- When asked to find specific types of files (like all JavaScript files), JAC Copilot first lists directories to know where to look.
+- When providing recommendations for code organization, JAC Copilot examines the current project structure first.
+- When setting up a new feature, JAC Copilot lists related directories to understand the project conventions.
 
 ## Usage Examples
 

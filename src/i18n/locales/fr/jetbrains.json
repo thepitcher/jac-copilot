@@ -13,7 +13,7 @@
 		"cancel": "Annuler"
 	},
 	"ui": {
-		"initializing": "Kilo Code s'initialise...",
+		"initializing": "JAC Copilot s'initialise...",
 		"systemInformation": "Informations système"
 	}
 }

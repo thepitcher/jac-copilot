@@ -2,7 +2,7 @@
 sidebar_label: Moonshot.ai
 ---
 
-# Using Moonshot.ai With Kilo Code
+# Using Moonshot.ai With JAC Copilot
 
 Moonshot.ai is a Chinese AI company known for their **Kimi** models featuring ultra-long context windows (up to 200K tokens) and advanced reasoning capabilities. Their K2-Thinking model delivers extended thinking and problem-solving abilities.
 
@@ -12,12 +12,12 @@ Moonshot.ai is a Chinese AI company known for their **Kimi** models featuring ul
 
 1. **Sign Up/Sign In:** Go to the [Moonshot.ai Platform](https://platform.moonshot.cn/). Create an account or sign in.
 2. **Navigate to API Keys:** Access the API Keys section in your account dashboard.
-3. **Create a Key:** Click to generate a new API key. Give it a descriptive name (e.g., "Kilo Code").
+3. **Create a Key:** Click to generate a new API key. Give it a descriptive name (e.g., "JAC Copilot").
 4. **Copy the Key:** **Important:** Copy the API key _immediately_. Store it securely.
 
 ## Supported Models
 
-Kilo Code supports the following Moonshot.ai models:
+JAC Copilot supports the following Moonshot.ai models:
 
 - `moonshot-v1-8k` – General-purpose model with 8K context
 - `moonshot-v1-32k` – Extended context model with 32K tokens
@@ -26,9 +26,9 @@ Kilo Code supports the following Moonshot.ai models:
 
 Refer to the [Moonshot.ai documentation](https://platform.moonshot.cn/docs) for detailed information on each model's capabilities and pricing.
 
-## Configuration in Kilo Code
+## Configuration in JAC Copilot
 
-1. **Open Kilo Code Settings:** Click the gear icon (<Codicon name="gear" />) in the Kilo Code panel.
+1. **Open JAC Copilot Settings:** Click the gear icon (<Codicon name="gear" />) in the JAC Copilot panel.
 2. **Select Provider:** Choose "Moonshot.ai" from the "API Provider" dropdown.
 3. **Enter API Key:** Paste your Moonshot.ai API key into the "Moonshot.ai API Key" field.
 4. **Select Model:** Choose your desired model from the "Model" dropdown.

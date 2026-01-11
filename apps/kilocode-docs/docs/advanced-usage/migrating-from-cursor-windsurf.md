@@ -4,13 +4,13 @@ sidebar_label: Migrating from Cursor or Windsurf
 
 # Migrating from Cursor or Windsurf
 
-Quickly migrate your custom rules from Cursor or Windsurf to Kilo Code. The process typically takes just a few minutes per project.
+Quickly migrate your custom rules from Cursor or Windsurf to JAC Copilot. The process typically takes just a few minutes per project.
 
 **Last Updated**: November 2025
 
-## Why Kilo Code's Rules System?
+## Why JAC Copilot's Rules System?
 
-Kilo Code simplifies AI configuration while adding powerful new capabilities:
+JAC Copilot simplifies AI configuration while adding powerful new capabilities:
 
 - **Simple format**: Plain Markdown files—no YAML frontmatter or GUI configuration required
 - **Mode-specific rules**: Different rules for different workflows (Code, Debug, Ask, custom modes)
@@ -26,9 +26,9 @@ Choose your current tool:
 
 ## Migrating from Cursor
 
-### What's Different in Kilo Code
+### What's Different in JAC Copilot
 
-| Cursor                                      | Kilo Code                                 | Key Difference                              |
+| Cursor                                      | JAC Copilot                                 | Key Difference                              |
 | ------------------------------------------- | ----------------------------------------- | ------------------------------------------- |
 | `.cursor/rules/*.mdc` with YAML frontmatter | `.kilocode/rules/*.md` plain Markdown     | No YAML metadata required                   |
 | `alwaysApply: true/false` metadata          | File location determines scope            | Scope controlled by directory structure     |
@@ -45,7 +45,7 @@ ls -la .cursor/rules/        # Project rules
 ls -la .cursorrules          # Legacy file (if present)
 ```
 
-**2. Create Kilo Code directory:**
+**2. Create JAC Copilot directory:**
 
 ```bash
 mkdir -p .kilocode/rules
@@ -69,7 +69,7 @@ alwaysApply: false
 - Prefer functional components in React
 ```
 
-**Kilo Code format:**
+**JAC Copilot format:**
 
 ```markdown
 # TypeScript Standards
@@ -104,7 +104,7 @@ cp .cursorrules .kilocode/rules/legacy-rules.md
 
 ### Converting Cursor's `globs` Patterns
 
-Cursor's `globs` field specifies which files a rule applies to. Kilo Code handles this through **mode-specific directories** instead.
+Cursor's `globs` field specifies which files a rule applies to. JAC Copilot handles this through **mode-specific directories** instead.
 
 **Cursor approach:**
 
@@ -115,14 +115,14 @@ globs: ["*.ts", "*.tsx"]
 Rules for TypeScript files...
 ```
 
-**Kilo Code approach (Option 1 - Mode-specific directory):**
+**JAC Copilot approach (Option 1 - Mode-specific directory):**
 
 ```bash
 mkdir -p .kilocode/rules-code
 # Save TypeScript-specific rules here
 ```
 
-**Kilo Code approach (Option 2 - Custom mode):**
+**JAC Copilot approach (Option 2 - Custom mode):**
 
 ```yaml
 # .kilocodemodes (at project root)
@@ -139,18 +139,18 @@ Then place rules in `.kilocode/rules-typescript/`
 
 ### Flattening Nested Cursor Rules
 
-Cursor supports nested `.cursor/rules/` directories. Kilo Code uses flat structure with descriptive names:
+Cursor supports nested `.cursor/rules/` directories. JAC Copilot uses flat structure with descriptive names:
 
 ```bash
 # Cursor: .cursor/rules/backend/server/api-rules.mdc
-# Kilo Code: .kilocode/rules/backend-server-api-rules.md
+# JAC Copilot: .kilocode/rules/backend-server-api-rules.md
 ```
 
 ## Migrating from Windsurf
 
-### What's Different in Kilo Code
+### What's Different in JAC Copilot
 
-| Windsurf                                                       | Kilo Code                      | Key Difference                              |
+| Windsurf                                                       | JAC Copilot                      | Key Difference                              |
 | -------------------------------------------------------------- | ------------------------------ | ------------------------------------------- |
 | `.windsurf/rules/*.md`                                         | `.kilocode/rules/*.md`         | Same Markdown format                        |
 | GUI configuration for activation modes                         | File location determines scope | Scope controlled by directory structure     |
@@ -168,7 +168,7 @@ ls -la .windsurf/rules/      # Project rules
 ls -la .windsurfrules        # Legacy file (if present)
 ```
 
-**2. Create Kilo Code directory:**
+**2. Create JAC Copilot directory:**
 
 ```bash
 mkdir -p .kilocode/rules
@@ -208,9 +208,9 @@ If you had rules approaching the 12,000 character limit, split them:
 
 ### Converting Windsurf's Activation Modes
 
-Windsurf configures activation through the GUI. In Kilo Code, file organization replaces GUI configuration:
+Windsurf configures activation through the GUI. In JAC Copilot, file organization replaces GUI configuration:
 
-| Windsurf GUI Mode        | Kilo Code Equivalent                                        |
+| Windsurf GUI Mode        | JAC Copilot Equivalent                                        |
 | ------------------------ | ----------------------------------------------------------- |
 | **Always On**            | Place in `.kilocode/rules/` (default)                       |
 | **Glob** (file patterns) | Mode-specific directory or custom mode                      |
@@ -236,22 +236,22 @@ Then place the rule in `.kilocode/rules-test/`
 
 ## AGENTS.md Support
 
-All three tools support the `AGENTS.md` standard. If you have one, it works in Kilo Code automatically:
+All three tools support the `AGENTS.md` standard. If you have one, it works in JAC Copilot automatically:
 
 ```bash
 # Verify it exists
 ls -la AGENTS.md
 
-# That's it - Kilo Code loads it automatically (enabled by default)
+# That's it - JAC Copilot loads it automatically (enabled by default)
 ```
 
-**Important:** Use uppercase `AGENTS.md` (not `agents.md`). Kilo Code also accepts `AGENT.md` (singular) as a fallback.
+**Important:** Use uppercase `AGENTS.md` (not `agents.md`). JAC Copilot also accepts `AGENT.md` (singular) as a fallback.
 
-**Note:** Both `AGENTS.md` and `AGENT.md` are write-protected files in Kilo Code and require user approval to modify.
+**Note:** Both `AGENTS.md` and `AGENT.md` are write-protected files in JAC Copilot and require user approval to modify.
 
 ## Understanding Mode-Specific Rules
 
-This is Kilo Code's unique feature that replaces both Cursor's `globs` and Windsurf's activation modes.
+This is JAC Copilot's unique feature that replaces both Cursor's `globs` and Windsurf's activation modes.
 
 ### Directory Structure
 
@@ -277,7 +277,7 @@ globs: ["**/*.test.ts", "**/*.spec.ts"]
 - Maintain >80% coverage
 ```
 
-**To Kilo Code:**
+**To JAC Copilot:**
 
 ```bash
 # 1. Create test mode directory
@@ -302,8 +302,8 @@ EOF
 
 After migration:
 
-- [ ] **Verify rules loaded:** Click law icon (⚖️) in Kilo Code panel
-- [ ] **Test rule application:** Ask Kilo Code to perform tasks following your rules
+- [ ] **Verify rules loaded:** Click law icon (⚖️) in JAC Copilot panel
+- [ ] **Test rule application:** Ask JAC Copilot to perform tasks following your rules
 - [ ] **Organize rules:** Split large files, use clear names
 - [ ] **Set up mode-specific rules:** Create directories for specialized workflows
 - [ ] **Update team docs:** Document new `.kilocode/rules/` location
@@ -345,11 +345,11 @@ Cursor's `globs`, `alwaysApply`, and `description` don't transfer automatically.
 Windsurf's GUI activation modes (Always On/Glob/Model Decision/Manual) aren't stored in files. Solutions:
 
 - **Before migrating:** Document each rule's activation mode
-- **After migrating:** Organize files accordingly in Kilo Code
+- **After migrating:** Organize files accordingly in JAC Copilot
 
 ### Nested Rules Flattened
 
-Cursor's nested directories don't map to Kilo Code. Flatten with descriptive names:
+Cursor's nested directories don't map to JAC Copilot. Flatten with descriptive names:
 
 ```bash
 # Bad: .cursor/rules/backend/api/rules.mdc
@@ -360,7 +360,7 @@ Cursor's nested directories don't map to Kilo Code. Flatten with descriptive nam
 
 - **Verify filename:** Must be `AGENTS.md` or `AGENT.md` (uppercase)
 - **Check location:** Must be at project root
-- **Check setting:** Verify "Use Agent Rules" is enabled in Kilo Code settings (enabled by default)
+- **Check setting:** Verify "Use Agent Rules" is enabled in JAC Copilot settings (enabled by default)
 - **Reload:** Restart VS Code if needed
 
 ## Advanced: Creating Custom Modes
@@ -400,7 +400,7 @@ mkdir -p .kilocode/rules-docs
 - [Learn about Custom Rules](/agent-behavior/custom-rules)
 - [Explore Custom Modes](/agent-behavior/custom-modes)
 - [Set up Custom Instructions](/agent-behavior/custom-instructions)
-- [Join our Discord](https://kilo.ai/discord) for migration support
+- [Join our Discord](https://jaccopilot.ai/discord) for migration support
 
 ## Additional Resources
 

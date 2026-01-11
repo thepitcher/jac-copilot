@@ -51,7 +51,7 @@
 		}
 	},
 	"commitMessage": {
-		"activated": "Генератор повідомлень коммітів Kilo Code активовано",
+		"activated": "Генератор повідомлень коммітів JAC Copilot активовано",
 		"gitNotFound": "⚠️ Репозиторій Git не знайдено або git недоступний",
 		"gitInitError": "⚠️ Помилка ініціалізації Git: {{error}}",
 		"generating": "Kilo: Генерування повідомлення комміту...",
@@ -63,7 +63,7 @@
 		"providerRegistered": "Kilo: Постачальник повідомлень коммітів зареєстровано",
 		"errors": {
 			"noProject": "Проєкти відсутні",
-			"connectionFailed": "Не вдалося підключитися до розширення Kilo Code",
+			"connectionFailed": "Не вдалося підключитися до розширення JAC Copilot",
 			"timeout": "Запит завершився після 30 секунд очікування",
 			"noWorkspacePath": "Не вдалося визначити шлях робочої області для Git-репозиторію",
 			"invalidResponse": "Отримано недійсний формат відповіді від розширення",
@@ -87,7 +87,7 @@
 		},
 		"progress": {
 			"analyzing": "Аналіз змін...",
-			"connecting": "Підключення до Kilo Code...",
+			"connecting": "Підключення до JAC Copilot...",
 			"generating": "Створення повідомлення коміту...",
 			"title": "Генерація Повідомлення Коміту"
 		},
@@ -102,8 +102,8 @@
 			"snoozed": "призупинено",
 			"warning": "$(warning) Autocomplete",
 			"tooltip": {
-				"basic": "Kilo Code Autocomplete",
-				"disabled": "Kilo Code Autocomplete (вимкнено)",
+				"basic": "JAC Copilot Autocomplete",
+				"disabled": "JAC Copilot Autocomplete (вимкнено)",
 				"tokenError": "Для використання Autocomplete потрібно встановити дійсний токен",
 				"sessionTotal": "Загальна вартість сесії:",
 				"provider": "Провайдер:",
@@ -118,36 +118,36 @@
 				"lessThanCent": "<$0.01"
 			}
 		},
-		"toggleMessage": "Kilo Code Autocomplete {{status}}",
+		"toggleMessage": "JAC Copilot Autocomplete {{status}}",
 		"progress": {
-			"title": "Kilo Code",
+			"title": "JAC Copilot",
 			"analyzing": "Аналізую твій код...",
 			"generating": "Генерую запропоновані правки...",
 			"processing": "Обробляю запропоновані правки...",
 			"showing": "Показую запропоновані правки..."
 		},
 		"input": {
-			"title": "Kilo Code: Швидке Завдання",
+			"title": "JAC Copilot: Швидке Завдання",
 			"placeholder": "напр., 'рефактори цю функцію для більшої ефективності'"
 		},
 		"commands": {
-			"generateSuggestions": "Kilo Code: Генерувати Запропоновані Правки",
+			"generateSuggestions": "JAC Copilot: Генерувати Запропоновані Правки",
 			"displaySuggestions": "Показати Запропоновані Правки",
 			"cancelSuggestions": "Скасувати Запропоновані Правки",
 			"applyCurrentSuggestion": "Застосувати Поточну Запропоновану Правку",
 			"applyAllSuggestions": "Застосувати Всі Запропоновані Правки",
-			"category": "Kilo Code"
+			"category": "JAC Copilot"
 		},
 		"codeAction": {
-			"title": "Kilo Code: Запропоновані Правки"
+			"title": "JAC Copilot: Запропоновані Правки"
 		},
 		"chatParticipant": {
-			"fullName": "Kilo Code Agent",
+			"fullName": "JAC Copilot Agent",
 			"name": "Agent",
 			"description": "Я можу допомогти тобі зі швидкими завданнями та запропонованими правками."
 		},
 		"incompatibilityExtensionPopup": {
-			"message": "Kilo Code Autocomplete блокується конфліктом з GitHub Copilot. Щоб виправити це, ти повинен вимкнути вбудовані пропозиції Copilot.",
+			"message": "JAC Copilot Autocomplete блокується конфліктом з GitHub Copilot. Щоб виправити це, ти повинен вимкнути вбудовані пропозиції Copilot.",
 			"disableCopilot": "Вимкнути Copilot",
 			"disableInlineAssist": "Вимкнути Autocomplete"
 		}

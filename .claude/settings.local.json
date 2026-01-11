@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"replace-branding.ps1\")",
+      "Bash(for file in common.json marketplace.json mcp.json agentManager.json prompts.json humanRelay.json cloud.json history.json)",
+      "Bash(do powershell -Command \"\\(Get-Content ''$file'' -Raw\\) -replace ''Kilo Code'',''JAC Copilot'' -replace '' Kilo '','' JAC '' | Set-Content ''$file'' -NoNewline\")",
+      "Bash(echo:*)",
+      "Bash(done)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"update-webview-translations.ps1\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"update-backend-i18n.ps1\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"update-readme.ps1\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File:*)",
+      "Bash(pnpm --filter @roo-code/types check-types)",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm bundle:*)",
+      "Bash(dir \"%USERPROFILE%\\\\Downloads\\\\*.png\" /b)",
+      "Bash(cd:*)",
+      "Bash(cd c:\\\\\\\\Workspace\\\\\\\\Claude\\\\\\\\jac-copilot:*)",
+      "Bash(pnpm add:*)",
+      "Bash(node generate-logos.mjs:*)",
+      "Bash(ls:*)",
+      "Bash(node:*)",
+      "Bash(pnpm remove:*)",
+      "Bash(pnpm --filter @roo-code/extension bundle:*)",
+      "Bash(pnpm --filter kilo-code bundle:*)",
+      "Bash(pnpm vsix:*)"
+    ]
+  }
+}

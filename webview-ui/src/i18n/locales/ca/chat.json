@@ -1,5 +1,5 @@
 {
-	"greeting": "Què pot fer Kilo Code per tu?",
+	"greeting": "Què pot fer JAC Copilot per tu?",
 	"task": {
 		"title": "Tasca",
 		"expand": "Expandir tasca",
@@ -21,11 +21,11 @@
 		"sharePublicly": "Compartir públicament",
 		"sharePubliclyDescription": "Qualsevol amb l'enllaç pot accedir",
 		"connectToCloud": "Connecta al núvol",
-		"connectToCloudDescription": "Inicia sessió a Kilo Code Cloud per compartir tasques",
+		"connectToCloudDescription": "Inicia sessió a JAC Copilot Cloud per compartir tasques",
 		"sharingDisabledByOrganization": "Compartició deshabilitada per l'organització",
 		"shareSuccessOrganization": "Enllaç d'organització copiat al porta-retalls",
 		"shareSuccessPublic": "Enllaç públic copiat al porta-retalls",
-		"openInCloud": "Obrir tasca a Roo Code Cloud",
+		"openInCloud": "Obrir tasca a JAC Cloud",
 		"openInCloudIntro": "Continua monitoritzant o interactuant amb Roo des de qualsevol lloc. Escaneja, fes clic o copia per obrir.",
 		"openApiHistory": "Obrir historial d'API",
 		"openUiHistory": "Obrir historial d'UI"
@@ -95,7 +95,7 @@
 	"scrollToBottom": "Desplaça't al final del xat",
 	"about": "Genera, refactoritza i depura codi amb l'ajuda de la IA. Consulta la nostra <DocsLink>documentació</DocsLink> per a més informació.",
 	"docs": "Consulta els nostres <DocsLink>documents</DocsLink> per a més informació.",
-	"onboarding": "<strong> La vostra llista de tasques en aquest espai de treball està buida. </strong> Comença escrivint una tasca a continuació. \nNo esteu segur per on començar? \nMés informació sobre què pot fer Kilo Code als documents.",
+	"onboarding": "<strong> La vostra llista de tasques en aquest espai de treball està buida. </strong> Comença escrivint una tasca a continuació. \nNo esteu segur per on començar? \nMés informació sobre què pot fer JAC Copilot als documents.",
 	"rooTips": {
 		"customizableModes": {
 			"title": "Modes personalitzables",
@@ -124,7 +124,7 @@
 		"title": "Modes",
 		"marketplace": "Marketplace de Modes",
 		"settings": "Configuració de Modes",
-		"description": "Personalitats especialitzades que adapten el comportament de Kilo Code.",
+		"description": "Personalitats especialitzades que adapten el comportament de JAC Copilot.",
 		"searchPlaceholder": "Cerca modes...",
 		"noResults": "No s'han trobat resultats",
 		"organizationModes": "Modes d'organització"
@@ -139,7 +139,7 @@
 	"diffError": {
 		"title": "Edició fallida"
 	},
-	"troubleMessage": "Kilo Code està tenint problemes...",
+	"troubleMessage": "JAC Copilot està tenint problemes...",
 	"apiRequest": {
 		"title": "Sol·licitud API",
 		"failed": "Sol·licitud API ha fallat",
@@ -179,48 +179,48 @@
 		"current": "Actual"
 	},
 	"instructions": {
-		"wantsToFetch": "Kilo Code vol obtenir instruccions detallades per ajudar amb la tasca actual."
+		"wantsToFetch": "JAC Copilot vol obtenir instruccions detallades per ajudar amb la tasca actual."
 	},
 	"fileOperations": {
-		"wantsToRead": "Kilo Code vol llegir aquest fitxer",
-		"wantsToReadOutsideWorkspace": "Kilo Code vol llegir aquest fitxer fora de l'espai de treball",
-		"didRead": "Kilo Code ha llegit aquest fitxer",
-		"wantsToEdit": "Kilo Code vol editar aquest fitxer",
-		"wantsToEditOutsideWorkspace": "Kilo Code vol editar aquest fitxer fora de l'espai de treball",
-		"wantsToEditProtected": "Kilo Code vol editar un fitxer de configuració protegit",
-		"wantsToCreate": "Kilo Code vol crear un nou fitxer",
-		"wantsToSearchReplace": "Kilo Code vol realitzar cerca i substitució en aquest fitxer",
-		"didSearchReplace": "Kilo Code ha realitzat cerca i substitució en aquest fitxer",
-		"wantsToInsert": "Kilo Code vol inserir contingut en aquest fitxer",
-		"wantsToInsertWithLineNumber": "Kilo Code vol inserir contingut a la línia {{lineNumber}} d'aquest fitxer",
-		"wantsToInsertAtEnd": "Kilo Code vol afegir contingut al final d'aquest fitxer",
-		"wantsToReadAndXMore": "En Kilo Code vol llegir aquest fitxer i {{count}} més",
-		"wantsToReadMultiple": "Kilo Code vol llegir diversos fitxers",
-		"wantsToApplyBatchChanges": "Kilo Code vol aplicar canvis a múltiples fitxers",
-		"wantsToGenerateImage": "Kilo Code vol generar una imatge",
-		"wantsToGenerateImageOutsideWorkspace": "Kilo Code vol generar una imatge fora de l'espai de treball",
-		"wantsToGenerateImageProtected": "Kilo Code vol generar una imatge en una ubicació protegida",
-		"didGenerateImage": "Kilo Code ha generat una imatge",
-		"wantsToDelete": "Kilo Code vol eliminar aquest fitxer",
-		"wantsToDeleteDirectory": "Kilo Code vol eliminar aquest directori"
+		"wantsToRead": "JAC Copilot vol llegir aquest fitxer",
+		"wantsToReadOutsideWorkspace": "JAC Copilot vol llegir aquest fitxer fora de l'espai de treball",
+		"didRead": "JAC Copilot ha llegit aquest fitxer",
+		"wantsToEdit": "JAC Copilot vol editar aquest fitxer",
+		"wantsToEditOutsideWorkspace": "JAC Copilot vol editar aquest fitxer fora de l'espai de treball",
+		"wantsToEditProtected": "JAC Copilot vol editar un fitxer de configuració protegit",
+		"wantsToCreate": "JAC Copilot vol crear un nou fitxer",
+		"wantsToSearchReplace": "JAC Copilot vol realitzar cerca i substitució en aquest fitxer",
+		"didSearchReplace": "JAC Copilot ha realitzat cerca i substitució en aquest fitxer",
+		"wantsToInsert": "JAC Copilot vol inserir contingut en aquest fitxer",
+		"wantsToInsertWithLineNumber": "JAC Copilot vol inserir contingut a la línia {{lineNumber}} d'aquest fitxer",
+		"wantsToInsertAtEnd": "JAC Copilot vol afegir contingut al final d'aquest fitxer",
+		"wantsToReadAndXMore": "En JAC Copilot vol llegir aquest fitxer i {{count}} més",
+		"wantsToReadMultiple": "JAC Copilot vol llegir diversos fitxers",
+		"wantsToApplyBatchChanges": "JAC Copilot vol aplicar canvis a múltiples fitxers",
+		"wantsToGenerateImage": "JAC Copilot vol generar una imatge",
+		"wantsToGenerateImageOutsideWorkspace": "JAC Copilot vol generar una imatge fora de l'espai de treball",
+		"wantsToGenerateImageProtected": "JAC Copilot vol generar una imatge en una ubicació protegida",
+		"didGenerateImage": "JAC Copilot ha generat una imatge",
+		"wantsToDelete": "JAC Copilot vol eliminar aquest fitxer",
+		"wantsToDeleteDirectory": "JAC Copilot vol eliminar aquest directori"
 	},
 	"directoryOperations": {
-		"wantsToViewTopLevel": "Kilo Code vol veure els fitxers de nivell superior en aquest directori",
-		"didViewTopLevel": "Kilo Code ha vist els fitxers de nivell superior en aquest directori",
-		"wantsToViewRecursive": "Kilo Code vol veure recursivament tots els fitxers en aquest directori",
-		"didViewRecursive": "Kilo Code ha vist recursivament tots els fitxers en aquest directori",
-		"wantsToViewDefinitions": "Kilo Code vol veure noms de definicions de codi font utilitzats en aquest directori",
-		"didViewDefinitions": "Kilo Code ha vist noms de definicions de codi font utilitzats en aquest directori",
-		"wantsToSearch": "Kilo Code vol cercar en aquest directori <code>{{regex}}</code>",
-		"didSearch": "Kilo Code ha cercat en aquest directori <code>{{regex}}</code>",
-		"wantsToSearchOutsideWorkspace": "Kilo Code vol cercar en aquest directori (fora de l'espai de treball) <code>{{regex}}</code>",
-		"didSearchOutsideWorkspace": "Kilo Code ha cercat en aquest directori (fora de l'espai de treball) <code>{{regex}}</code>",
-		"wantsToViewTopLevelOutsideWorkspace": "Kilo Code vol veure els fitxers de nivell superior en aquest directori (fora de l'espai de treball)",
-		"didViewTopLevelOutsideWorkspace": "Kilo Code ha vist els fitxers de nivell superior en aquest directori (fora de l'espai de treball)",
-		"wantsToViewRecursiveOutsideWorkspace": "Kilo Code vol veure recursivament tots els fitxers en aquest directori (fora de l'espai de treball)",
-		"didViewRecursiveOutsideWorkspace": "Kilo Code ha vist recursivament tots els fitxers en aquest directori (fora de l'espai de treball)",
-		"wantsToViewDefinitionsOutsideWorkspace": "Kilo Code vol veure noms de definicions de codi font utilitzats en aquest directori (fora de l'espai de treball)",
-		"didViewDefinitionsOutsideWorkspace": "Kilo Code ha vist noms de definicions de codi font utilitzats en aquest directori (fora de l'espai de treball)"
+		"wantsToViewTopLevel": "JAC Copilot vol veure els fitxers de nivell superior en aquest directori",
+		"didViewTopLevel": "JAC Copilot ha vist els fitxers de nivell superior en aquest directori",
+		"wantsToViewRecursive": "JAC Copilot vol veure recursivament tots els fitxers en aquest directori",
+		"didViewRecursive": "JAC Copilot ha vist recursivament tots els fitxers en aquest directori",
+		"wantsToViewDefinitions": "JAC Copilot vol veure noms de definicions de codi font utilitzats en aquest directori",
+		"didViewDefinitions": "JAC Copilot ha vist noms de definicions de codi font utilitzats en aquest directori",
+		"wantsToSearch": "JAC Copilot vol cercar en aquest directori <code>{{regex}}</code>",
+		"didSearch": "JAC Copilot ha cercat en aquest directori <code>{{regex}}</code>",
+		"wantsToSearchOutsideWorkspace": "JAC Copilot vol cercar en aquest directori (fora de l'espai de treball) <code>{{regex}}</code>",
+		"didSearchOutsideWorkspace": "JAC Copilot ha cercat en aquest directori (fora de l'espai de treball) <code>{{regex}}</code>",
+		"wantsToViewTopLevelOutsideWorkspace": "JAC Copilot vol veure els fitxers de nivell superior en aquest directori (fora de l'espai de treball)",
+		"didViewTopLevelOutsideWorkspace": "JAC Copilot ha vist els fitxers de nivell superior en aquest directori (fora de l'espai de treball)",
+		"wantsToViewRecursiveOutsideWorkspace": "JAC Copilot vol veure recursivament tots els fitxers en aquest directori (fora de l'espai de treball)",
+		"didViewRecursiveOutsideWorkspace": "JAC Copilot ha vist recursivament tots els fitxers en aquest directori (fora de l'espai de treball)",
+		"wantsToViewDefinitionsOutsideWorkspace": "JAC Copilot vol veure noms de definicions de codi font utilitzats en aquest directori (fora de l'espai de treball)",
+		"didViewDefinitionsOutsideWorkspace": "JAC Copilot ha vist noms de definicions de codi font utilitzats en aquest directori (fora de l'espai de treball)"
 	},
 	"commandOutput": "Sortida de la comanda",
 	"commandExecution": {
@@ -242,24 +242,24 @@
 	"response": "Resposta",
 	"arguments": "Arguments",
 	"text": {
-		"rooSaid": "En Kilo ha dit"
+		"rooSaid": "En JAC ha dit"
 	},
 	"feedback": {
 		"youSaid": "Has dit"
 	},
 	"mcp": {
-		"wantsToUseTool": "Kilo Code vol utilitzar una eina al servidor MCP {{serverName}}",
-		"wantsToAccessResource": "Kilo Code vol accedir a un recurs al servidor MCP {{serverName}}"
+		"wantsToUseTool": "JAC Copilot vol utilitzar una eina al servidor MCP {{serverName}}",
+		"wantsToAccessResource": "JAC Copilot vol accedir a un recurs al servidor MCP {{serverName}}"
 	},
 	"modes": {
-		"wantsToSwitch": "Kilo Code vol canviar a mode <code>{{mode}}</code>",
-		"wantsToSwitchWithReason": "Kilo Code vol canviar a mode <code>{{mode}}</code> perquè: {{reason}}",
-		"didSwitch": "Kilo Code ha canviat a mode <code>{{mode}}</code>",
-		"didSwitchWithReason": "Kilo Code ha canviat a mode <code>{{mode}}</code> perquè: {{reason}}"
+		"wantsToSwitch": "JAC Copilot vol canviar a mode <code>{{mode}}</code>",
+		"wantsToSwitchWithReason": "JAC Copilot vol canviar a mode <code>{{mode}}</code> perquè: {{reason}}",
+		"didSwitch": "JAC Copilot ha canviat a mode <code>{{mode}}</code>",
+		"didSwitchWithReason": "JAC Copilot ha canviat a mode <code>{{mode}}</code> perquè: {{reason}}"
 	},
 	"subtasks": {
-		"wantsToCreate": "Kilo Code vol crear una nova subtasca en mode <code>{{mode}}</code>",
-		"wantsToFinish": "Kilo Code vol finalitzar aquesta subtasca",
+		"wantsToCreate": "JAC Copilot vol crear una nova subtasca en mode <code>{{mode}}</code>",
+		"wantsToFinish": "JAC Copilot vol finalitzar aquesta subtasca",
 		"newTaskContent": "Instruccions de la subtasca",
 		"completionContent": "Subtasca completada",
 		"resultContent": "Resultats de la subtasca",
@@ -267,7 +267,7 @@
 		"completionInstructions": "Subtasca completada! Pots revisar els resultats i suggerir correccions o següents passos. Si tot sembla correcte, confirma per tornar el resultat a la tasca principal."
 	},
 	"questions": {
-		"hasQuestion": "Kilo Code té una pregunta"
+		"hasQuestion": "JAC Copilot té una pregunta"
 	},
 	"taskCompleted": "Tasca completada",
 	"errorDetails": {
@@ -323,16 +323,16 @@
 		"title": "Roo Code {{version}} Llançat",
 		"support": "Si us plau, dona suport a Roo Code fent una estrella al nostre <githubLink>GitHub</githubLink>.",
 		"stealthModel": {
-			"feature": "<bold>Model stealth GRATUÏT per temps limitat</bold> - Code Supernova: Ara actualitzat amb una <bold>finestra de context d'1M tokens</bold>! Un model de codificació agèntica versàtil que suporta entrades d'imatges, disponible a través de Roo Code Cloud.",
+			"feature": "<bold>Model stealth GRATUÏT per temps limitat</bold> - Code Supernova: Ara actualitzat amb una <bold>finestra de context d'1M tokens</bold>! Un model de codificació agèntica versàtil que suporta entrades d'imatges, disponible a través de JAC Cloud.",
 			"note": "(Nota: els prompts i completacions són registrats pel creador del model i utilitzats per millorar-lo)",
-			"connectButton": "Connectar a Roo Code Cloud",
-			"selectModel": "Selecciona <code>roo/code-supernova</code> del proveïdor Roo Code Cloud a Configuració per començar.",
+			"connectButton": "Connectar a JAC Cloud",
+			"selectModel": "Selecciona <code>roo/code-supernova</code> del proveïdor JAC Cloud a Configuració per començar.",
 			"goToSettingsButton": "Anar a Configuració"
 		},
 		"release": {
 			"heading": "Novetats:",
 			"contextRewind": "La condensació millorada del context et permet restaurar el context anterior complet quan rebobines a un punt de control",
-			"rooProvider": "El proveïdor de Roo Code Cloud ara conserva el contingut del raonament i utilitza per defecte les eines natives per a un millor rendiment"
+			"rooProvider": "El proveïdor de JAC Cloud ara conserva el contingut del raonament i utilitza per defecte les eines natives per a un millor rendiment"
 		},
 		"cloudAgents": {
 			"heading": "Novetats al núvol:",
@@ -345,7 +345,7 @@
 	},
 	"browser": {
 		"session": "Sessió del navegador",
-		"rooWantsToUse": "Kilo Code vol utilitzar el navegador",
+		"rooWantsToUse": "JAC Copilot vol utilitzar el navegador",
 		"consoleLogs": "Registres de consola",
 		"noNewLogs": "(Cap registre nou)",
 		"screenshot": "Captura de pantalla del navegador",
@@ -393,24 +393,24 @@
 	"profileViolationWarning": "El perfil actual no és compatible amb la configuració de la teva organització",
 	"shellIntegration": {
 		"title": "Advertència d'execució d'ordres",
-		"description": "La teva ordre s'està executant sense la integració de shell del terminal VSCode. Per suprimir aquest advertiment, pots desactivar la integració de shell a la secció <strong>Terminal</strong> de la <settingsLink>configuració de Kilo Code</settingsLink> o solucionar problemes d'integració del terminal VSCode utilitzant l'enllaç a continuació.",
+		"description": "La teva ordre s'està executant sense la integració de shell del terminal VSCode. Per suprimir aquest advertiment, pots desactivar la integració de shell a la secció <strong>Terminal</strong> de la <settingsLink>configuració de JAC Copilot</settingsLink> o solucionar problemes d'integració del terminal VSCode utilitzant l'enllaç a continuació.",
 		"troubleshooting": "Fes clic aquí per a la documentació d'integració de shell."
 	},
 	"ask": {
 		"autoApprovedRequestLimitReached": {
 			"title": "S'ha arribat al límit de sol·licituds aprovades automàticament",
-			"description": "Kilo Code ha arribat al límit aprovat automàticament de {{count}} sol·licitud(s) d'API. Vols reiniciar el comptador i continuar amb la tasca?",
+			"description": "JAC Copilot ha arribat al límit aprovat automàticament de {{count}} sol·licitud(s) d'API. Vols reiniciar el comptador i continuar amb la tasca?",
 			"button": "Reiniciar i continuar"
 		},
 		"autoApprovedCostLimitReached": {
 			"title": "S'ha arribat al límit de cost d'aprovació automàtica",
 			"button": "Restableix i continua",
-			"description": "Kilo Code ha arribat al límit de cost aprovat automàticament de ${{count}}. Vols restablir el cost i continuar amb la tasca?"
+			"description": "JAC Copilot ha arribat al límit de cost aprovat automàticament de ${{count}}. Vols restablir el cost i continuar amb la tasca?"
 		}
 	},
 	"codebaseSearch": {
-		"wantsToSearch": "Kilo Code vol cercar a la base de codi <code>{{query}}</code>",
-		"wantsToSearchWithPath": "Kilo Code vol cercar a la base de codi <code>{{query}}</code> a <code>{{path}}</code>",
+		"wantsToSearch": "JAC Copilot vol cercar a la base de codi <code>{{query}}</code>",
+		"wantsToSearchWithPath": "JAC Copilot vol cercar a la base de codi <code>{{query}}</code> a <code>{{path}}</code>",
 		"didSearch_one": "S'ha trobat 1 resultat",
 		"didSearch_other": "S'han trobat {{count}} resultats",
 		"resultTooltip": "Puntuació de similitud: {{score}} (fes clic per obrir el fitxer)"
@@ -434,7 +434,7 @@
 		"ariaLabel": "Versió {{version}} - Feu clic per veure les notes de llançament"
 	},
 	"rooCloudCTA": {
-		"title": "Roo Code Cloud està evolucionant!",
+		"title": "JAC Cloud està evolucionant!",
 		"description": "Executa agents remots al núvol, accedeix a les teves tasques des de qualsevol lloc, col·labora amb altres i molt més.",
 		"joinWaitlist": "Registra't per rebre les últimes actualitzacions."
 	},
@@ -469,8 +469,8 @@
 		"clickToEdit": "Feu clic per editar el missatge"
 	},
 	"slashCommand": {
-		"wantsToRun": "Kilo Code vol executar una comanda slash",
-		"didRun": "Kilo Code ha executat una comanda slash"
+		"wantsToRun": "JAC Copilot vol executar una comanda slash",
+		"didRun": "JAC Copilot ha executat una comanda slash"
 	},
 	"contextMenu": {
 		"noResults": "Sense resultats",

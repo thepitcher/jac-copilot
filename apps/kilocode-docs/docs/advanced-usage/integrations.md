@@ -1,17 +1,17 @@
 ---
-title: Kilo Integrations
-sidebar_label: Kilo Integrations
+title: JAC Copilot Integrations
+sidebar_label: JAC Copilot Integrations
 ---
 
-Kilo Integrations lets you connect your GitHub account (and soon, GitLab and Bitbucket) to enable advanced features inside Kilo Code. Once connected, Kilo can access your repositories securely through the **KiloConnect** GitHub App, enabling features like **Cloud Agents** and **Kilo Deploy**.
+Kilo Integrations lets you connect your GitHub account (and soon, GitLab and Bitbucket) to enable advanced features inside JAC Copilot. Once connected, JAC Copilot can access your repositories securely through the **KiloConnect** GitHub App, enabling features like **Cloud Agents** and **Kilo Deploy**.
 
 ---
 
 ## What You Can Do With Integrations
 
-- **Connect GitHub to Kilo Code** in a few clicks
+- **Connect GitHub to JAC Copilot** in a few clicks
 - **Authorize the KiloConnect App** for repo access
-- **Enable advanced features** like Cloud Agents and Kilo Deploy
+- **Enable advanced features** like Cloud Agents and JAC Copilot Deploy
 
 ---
 
@@ -20,7 +20,7 @@ Kilo Integrations lets you connect your GitHub account (and soon, GitLab and Bit
 Before connecting:
 
 - You must have a **GitHub account**.
-- You need permission to install GitHub Apps for the repositories you want Kilo to access.
+- You need permission to install GitHub Apps for the repositories you want JAC Copilot to access.
 - (Optional) If you're connecting an organization, you must be an **org admin** or have app installation permissions.
 
 ---
@@ -29,7 +29,7 @@ Before connecting:
 
 ### 1. Open the Integrations Page
 
-Go to your **Personal** or **Organization Dashboard**, and navigate to the [Integrations](https://app.kilo.ai/integrations) tab
+Go to your **Personal** or **Organization Dashboard**, and navigate to the [Integrations](https://app.jaccopilot.ai/integrations) tab
 
 ### 2. Start the Connection Flow
 
@@ -39,7 +39,7 @@ Go to your **Personal** or **Organization Dashboard**, and navigate to the [Inte
 
 ### 3. Choose Repository Access
 
-GitHub will ask which repositories you want Kilo to access:
+GitHub will ask which repositories you want JAC Copilot to access:
 
 - **All repositories** (recommended if you plan to use Cloud Agents or Deploy across multiple projects)
 - **Only selected repositories** (choose specific repos)
@@ -50,9 +50,9 @@ Click **Install & Authorize** to continue.
 
 Once approved:
 
-- You’ll return to the Kilo Integrations page.
+- You’ll return to the JAC Copilot Integrations page.
 - Github will show a **Connected** status.
-- Your Kilo workspace can now access GitHub repositories securely.
+- Your JAC Copilot workspace can now access GitHub repositories securely.
 
 ---
 
@@ -62,11 +62,11 @@ Once GitHub is connected, the following features will be enabled in Kilo:
 
 ### Cloud Agents
 
-- Run Kilo Code in the cloud from any device
+- Run JAC Copilot in the cloud from any device
 - Auto-create branches and push work continuously
 - Work from anywhere while keeping your repo in sync
 
-### Kilo Deploy
+### JAC Copilot Deploy
 
 - Deploy Next.js 14 & 15 apps directly from Kilo
 - Trigger rebuilds automatically on push
@@ -84,7 +84,7 @@ Once GitHub is connected, the following features will be enabled in Kilo:
 From the same **Integrations** page, you can click "Manage on Github" to:
 
 - View the GitHub account you connected
-- Update which repositories Kilo has access to
+- Update which repositories JAC Copilot has access to
 - Disconnect GitHub entirely
 - Reauthorize the app if permissions change
 

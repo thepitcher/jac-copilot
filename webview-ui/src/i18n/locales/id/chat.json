@@ -1,5 +1,5 @@
 {
-	"greeting": "Selamat datang di Kilo Code",
+	"greeting": "Selamat datang di JAC Copilot",
 	"task": {
 		"title": "Tugas",
 		"expand": "Perluas tugas",
@@ -21,11 +21,11 @@
 		"sharePublicly": "Bagikan secara publik",
 		"sharePubliclyDescription": "Siapa pun dengan tautan dapat mengakses",
 		"connectToCloud": "Hubungkan ke Cloud",
-		"connectToCloudDescription": "Masuk ke Kilo Code Cloud untuk berbagi tugas",
+		"connectToCloudDescription": "Masuk ke JAC Copilot Cloud untuk berbagi tugas",
 		"sharingDisabledByOrganization": "Berbagi dinonaktifkan oleh organisasi",
 		"shareSuccessOrganization": "Tautan organisasi disalin ke clipboard",
 		"shareSuccessPublic": "Tautan publik disalin ke clipboard",
-		"openInCloud": "Buka tugas di Roo Code Cloud",
+		"openInCloud": "Buka tugas di JAC Cloud",
 		"openInCloudIntro": "Terus pantau atau berinteraksi dengan Roo dari mana saja. Pindai, klik atau salin untuk membuka.",
 		"openApiHistory": "Buka Riwayat API",
 		"openUiHistory": "Buka Riwayat UI"
@@ -123,7 +123,7 @@
 		"title": "Mode",
 		"marketplace": "Marketplace Mode",
 		"settings": "Pengaturan Mode",
-		"description": "Persona khusus yang menyesuaikan perilaku Kilo Code.",
+		"description": "Persona khusus yang menyesuaikan perilaku JAC Copilot.",
 		"searchPlaceholder": "Cari mode...",
 		"noResults": "Tidak ada hasil yang ditemukan",
 		"organizationModes": "Mode Organisasi"
@@ -197,52 +197,52 @@
 		}
 	},
 	"instructions": {
-		"wantsToFetch": "Kilo Code ingin mengambil instruksi detail untuk membantu tugas saat ini"
+		"wantsToFetch": "JAC Copilot ingin mengambil instruksi detail untuk membantu tugas saat ini"
 	},
 	"fileOperations": {
-		"wantsToRead": "Kilo Code ingin membaca file ini",
-		"wantsToReadMultiple": "Kilo Code ingin membaca beberapa file",
-		"wantsToReadAndXMore": "Kilo Code ingin membaca file ini dan {{count}} lainnya",
-		"wantsToReadOutsideWorkspace": "Kilo Code ingin membaca file ini di luar workspace",
-		"didRead": "Kilo Code membaca file ini",
-		"wantsToEdit": "Kilo Code ingin mengedit file ini",
-		"wantsToEditOutsideWorkspace": "Kilo Code ingin mengedit file ini di luar workspace",
-		"wantsToEditProtected": "Kilo Code ingin mengedit file konfigurasi yang dilindungi",
-		"wantsToApplyBatchChanges": "Kilo Code ingin menerapkan perubahan ke beberapa file",
-		"wantsToGenerateImage": "Kilo Code ingin menghasilkan gambar",
-		"wantsToGenerateImageOutsideWorkspace": "Kilo Code ingin menghasilkan gambar di luar workspace",
-		"wantsToGenerateImageProtected": "Kilo Code ingin menghasilkan gambar di lokasi yang dilindungi",
-		"didGenerateImage": "Kilo Code telah menghasilkan gambar",
-		"wantsToCreate": "Kilo Code ingin membuat file baru",
-		"wantsToSearchReplace": "Kilo Code ingin mencari dan mengganti di file ini",
-		"didSearchReplace": "Kilo Code melakukan pencarian dan penggantian pada file ini",
-		"wantsToInsert": "Kilo Code ingin menyisipkan konten ke file ini",
-		"wantsToInsertWithLineNumber": "Kilo Code ingin menyisipkan konten ke file ini di baris {{lineNumber}}",
-		"wantsToInsertAtEnd": "Kilo Code ingin menambahkan konten ke akhir file ini",
-		"wantsToDelete": "Kilo Code ingin menghapus file ini",
-		"wantsToDeleteDirectory": "Kilo Code ingin menghapus direktori ini"
+		"wantsToRead": "JAC Copilot ingin membaca file ini",
+		"wantsToReadMultiple": "JAC Copilot ingin membaca beberapa file",
+		"wantsToReadAndXMore": "JAC Copilot ingin membaca file ini dan {{count}} lainnya",
+		"wantsToReadOutsideWorkspace": "JAC Copilot ingin membaca file ini di luar workspace",
+		"didRead": "JAC Copilot membaca file ini",
+		"wantsToEdit": "JAC Copilot ingin mengedit file ini",
+		"wantsToEditOutsideWorkspace": "JAC Copilot ingin mengedit file ini di luar workspace",
+		"wantsToEditProtected": "JAC Copilot ingin mengedit file konfigurasi yang dilindungi",
+		"wantsToApplyBatchChanges": "JAC Copilot ingin menerapkan perubahan ke beberapa file",
+		"wantsToGenerateImage": "JAC Copilot ingin menghasilkan gambar",
+		"wantsToGenerateImageOutsideWorkspace": "JAC Copilot ingin menghasilkan gambar di luar workspace",
+		"wantsToGenerateImageProtected": "JAC Copilot ingin menghasilkan gambar di lokasi yang dilindungi",
+		"didGenerateImage": "JAC Copilot telah menghasilkan gambar",
+		"wantsToCreate": "JAC Copilot ingin membuat file baru",
+		"wantsToSearchReplace": "JAC Copilot ingin mencari dan mengganti di file ini",
+		"didSearchReplace": "JAC Copilot melakukan pencarian dan penggantian pada file ini",
+		"wantsToInsert": "JAC Copilot ingin menyisipkan konten ke file ini",
+		"wantsToInsertWithLineNumber": "JAC Copilot ingin menyisipkan konten ke file ini di baris {{lineNumber}}",
+		"wantsToInsertAtEnd": "JAC Copilot ingin menambahkan konten ke akhir file ini",
+		"wantsToDelete": "JAC Copilot ingin menghapus file ini",
+		"wantsToDeleteDirectory": "JAC Copilot ingin menghapus direktori ini"
 	},
 	"directoryOperations": {
-		"wantsToViewTopLevel": "Kilo Code ingin melihat file tingkat atas di direktori ini",
-		"didViewTopLevel": "Kilo Code melihat file tingkat atas di direktori ini",
-		"wantsToViewRecursive": "Kilo Code ingin melihat semua file secara rekursif di direktori ini",
-		"didViewRecursive": "Kilo Code melihat semua file secara rekursif di direktori ini",
-		"wantsToViewDefinitions": "Kilo Code ingin melihat nama definisi source code yang digunakan di direktori ini",
-		"didViewDefinitions": "Kilo Code melihat nama definisi source code yang digunakan di direktori ini",
-		"wantsToSearch": "Kilo Code ingin mencari direktori ini untuk <code>{{regex}}</code>",
-		"didSearch": "Kilo Code mencari direktori ini untuk <code>{{regex}}</code>",
-		"wantsToSearchOutsideWorkspace": "Kilo Code ingin mencari direktori ini (di luar workspace) untuk <code>{{regex}}</code>",
-		"didSearchOutsideWorkspace": "Kilo Code mencari direktori ini (di luar workspace) untuk <code>{{regex}}</code>",
-		"wantsToViewTopLevelOutsideWorkspace": "Kilo Code ingin melihat file tingkat atas di direktori ini (di luar workspace)",
-		"didViewTopLevelOutsideWorkspace": "Kilo Code melihat file tingkat atas di direktori ini (di luar workspace)",
-		"wantsToViewRecursiveOutsideWorkspace": "Kilo Code ingin melihat semua file secara rekursif di direktori ini (di luar workspace)",
-		"didViewRecursiveOutsideWorkspace": "Kilo Code melihat semua file secara rekursif di direktori ini (di luar workspace)",
-		"wantsToViewDefinitionsOutsideWorkspace": "Kilo Code ingin melihat nama definisi source code yang digunakan di direktori ini (di luar workspace)",
-		"didViewDefinitionsOutsideWorkspace": "Kilo Code melihat nama definisi source code yang digunakan di direktori ini (di luar workspace)"
+		"wantsToViewTopLevel": "JAC Copilot ingin melihat file tingkat atas di direktori ini",
+		"didViewTopLevel": "JAC Copilot melihat file tingkat atas di direktori ini",
+		"wantsToViewRecursive": "JAC Copilot ingin melihat semua file secara rekursif di direktori ini",
+		"didViewRecursive": "JAC Copilot melihat semua file secara rekursif di direktori ini",
+		"wantsToViewDefinitions": "JAC Copilot ingin melihat nama definisi source code yang digunakan di direktori ini",
+		"didViewDefinitions": "JAC Copilot melihat nama definisi source code yang digunakan di direktori ini",
+		"wantsToSearch": "JAC Copilot ingin mencari direktori ini untuk <code>{{regex}}</code>",
+		"didSearch": "JAC Copilot mencari direktori ini untuk <code>{{regex}}</code>",
+		"wantsToSearchOutsideWorkspace": "JAC Copilot ingin mencari direktori ini (di luar workspace) untuk <code>{{regex}}</code>",
+		"didSearchOutsideWorkspace": "JAC Copilot mencari direktori ini (di luar workspace) untuk <code>{{regex}}</code>",
+		"wantsToViewTopLevelOutsideWorkspace": "JAC Copilot ingin melihat file tingkat atas di direktori ini (di luar workspace)",
+		"didViewTopLevelOutsideWorkspace": "JAC Copilot melihat file tingkat atas di direktori ini (di luar workspace)",
+		"wantsToViewRecursiveOutsideWorkspace": "JAC Copilot ingin melihat semua file secara rekursif di direktori ini (di luar workspace)",
+		"didViewRecursiveOutsideWorkspace": "JAC Copilot melihat semua file secara rekursif di direktori ini (di luar workspace)",
+		"wantsToViewDefinitionsOutsideWorkspace": "JAC Copilot ingin melihat nama definisi source code yang digunakan di direktori ini (di luar workspace)",
+		"didViewDefinitionsOutsideWorkspace": "JAC Copilot melihat nama definisi source code yang digunakan di direktori ini (di luar workspace)"
 	},
 	"codebaseSearch": {
-		"wantsToSearch": "Kilo Code ingin mencari codebase untuk <code>{{query}}</code>",
-		"wantsToSearchWithPath": "Kilo Code ingin mencari codebase untuk <code>{{query}}</code> di <code>{{path}}</code>",
+		"wantsToSearch": "JAC Copilot ingin mencari codebase untuk <code>{{query}}</code>",
+		"wantsToSearchWithPath": "JAC Copilot ingin mencari codebase untuk <code>{{query}}</code> di <code>{{path}}</code>",
 		"didSearch_one": "Ditemukan 1 hasil",
 		"didSearch_other": "Ditemukan {{count}} hasil",
 		"resultTooltip": "Skor kemiripan: {{score}} (klik untuk membuka file)"
@@ -273,18 +273,18 @@
 		"youSaid": "Anda bilang"
 	},
 	"mcp": {
-		"wantsToUseTool": "Kilo Code ingin menggunakan tool di server MCP {{serverName}}",
-		"wantsToAccessResource": "Kilo Code ingin mengakses resource di server MCP {{serverName}}"
+		"wantsToUseTool": "JAC Copilot ingin menggunakan tool di server MCP {{serverName}}",
+		"wantsToAccessResource": "JAC Copilot ingin mengakses resource di server MCP {{serverName}}"
 	},
 	"modes": {
-		"wantsToSwitch": "Kilo Code ingin beralih ke mode {{mode}}",
-		"wantsToSwitchWithReason": "Kilo Code ingin beralih ke mode {{mode}} karena: {{reason}}",
-		"didSwitch": "Kilo Code beralih ke mode {{mode}}",
-		"didSwitchWithReason": "Kilo Code beralih ke mode {{mode}} karena: {{reason}}"
+		"wantsToSwitch": "JAC Copilot ingin beralih ke mode {{mode}}",
+		"wantsToSwitchWithReason": "JAC Copilot ingin beralih ke mode {{mode}} karena: {{reason}}",
+		"didSwitch": "JAC Copilot beralih ke mode {{mode}}",
+		"didSwitchWithReason": "JAC Copilot beralih ke mode {{mode}} karena: {{reason}}"
 	},
 	"subtasks": {
-		"wantsToCreate": "Kilo Code ingin membuat subtugas baru dalam mode {{mode}}",
-		"wantsToFinish": "Kilo Code ingin menyelesaikan subtugas ini",
+		"wantsToCreate": "JAC Copilot ingin membuat subtugas baru dalam mode {{mode}}",
+		"wantsToFinish": "JAC Copilot ingin menyelesaikan subtugas ini",
 		"newTaskContent": "Instruksi Subtugas",
 		"completionContent": "Subtugas Selesai",
 		"resultContent": "Hasil Subtugas",
@@ -292,14 +292,14 @@
 		"completionInstructions": "Subtugas selesai! Kamu bisa meninjau hasilnya dan menyarankan koreksi atau langkah selanjutnya. Jika semuanya terlihat baik, konfirmasi untuk mengembalikan hasil ke tugas induk."
 	},
 	"questions": {
-		"hasQuestion": "Kilo Code punya pertanyaan"
+		"hasQuestion": "JAC Copilot punya pertanyaan"
 	},
 	"taskCompleted": "Tugas Selesai",
 	"error": "Error",
 	"diffError": {
 		"title": "Edit Tidak Berhasil"
 	},
-	"troubleMessage": "Kilo Code mengalami masalah...",
+	"troubleMessage": "JAC Copilot mengalami masalah...",
 	"errorDetails": {
 		"title": "Detail Kesalahan",
 		"copyToClipboard": "Salin ke Clipboard",
@@ -330,16 +330,16 @@
 		"title": "Roo Code {{version}} Dirilis",
 		"support": "Dukung Roo Code dengan memberi kami bintang di <githubLink>GitHub</githubLink>.",
 		"stealthModel": {
-			"feature": "<bold>Model stealth GRATIS waktu terbatas</bold> - Code Supernova: Sekarang diupgrade dengan <bold>jendela konteks 1M token</bold>! Model coding agentik serbaguna yang mendukung input gambar, tersedia melalui Roo Code Cloud.",
+			"feature": "<bold>Model stealth GRATIS waktu terbatas</bold> - Code Supernova: Sekarang diupgrade dengan <bold>jendela konteks 1M token</bold>! Model coding agentik serbaguna yang mendukung input gambar, tersedia melalui JAC Cloud.",
 			"note": "(Catatan: prompt dan completion dicatat oleh pembuat model dan digunakan untuk meningkatkan model)",
-			"connectButton": "Hubungkan ke Roo Code Cloud",
-			"selectModel": "Pilih <code>roo/code-supernova</code> dari penyedia Roo Code Cloud di Pengaturan untuk memulai.",
+			"connectButton": "Hubungkan ke JAC Cloud",
+			"selectModel": "Pilih <code>roo/code-supernova</code> dari penyedia JAC Cloud di Pengaturan untuk memulai.",
 			"goToSettingsButton": "Pergi ke Pengaturan"
 		},
 		"release": {
 			"heading": "Terbaru:",
 			"contextRewind": "Kondensasi konteks yang ditingkatkan sekarang memungkinkan Anda mengembalikan konteks sebelumnya secara penuh saat memutar ulang ke checkpoint",
-			"rooProvider": "Penyedia Roo Code Cloud sekarang mempertahankan konten penalaran dan menggunakan alat asli secara default untuk kinerja yang lebih baik"
+			"rooProvider": "Penyedia JAC Cloud sekarang mempertahankan konten penalaran dan menggunakan alat asli secara default untuk kinerja yang lebih baik"
 		},
 		"cloudAgents": {
 			"heading": "Baru di Cloud:",
@@ -360,7 +360,7 @@
 	},
 	"browser": {
 		"session": "Sesi Browser",
-		"rooWantsToUse": "Kilo Code ingin menggunakan browser",
+		"rooWantsToUse": "JAC Copilot ingin menggunakan browser",
 		"consoleLogs": "Log Konsol",
 		"noNewLogs": "(Tidak ada log baru)",
 		"screenshot": "Screenshot browser",
@@ -408,18 +408,18 @@
 	"profileViolationWarning": "Profil saat ini tidak kompatibel dengan pengaturan organisasi kamu",
 	"shellIntegration": {
 		"title": "Peringatan Eksekusi Perintah",
-		"description": "Perintah kamu dijalankan tanpa integrasi shell terminal VSCode. Untuk menekan peringatan ini kamu bisa menonaktifkan integrasi shell di bagian <strong>Terminal</strong> dari <settingsLink>pengaturan Kilo Code</settingsLink> atau troubleshoot integrasi terminal VSCode menggunakan link di bawah.",
+		"description": "Perintah kamu dijalankan tanpa integrasi shell terminal VSCode. Untuk menekan peringatan ini kamu bisa menonaktifkan integrasi shell di bagian <strong>Terminal</strong> dari <settingsLink>pengaturan JAC Copilot</settingsLink> atau troubleshoot integrasi terminal VSCode menggunakan link di bawah.",
 		"troubleshooting": "Klik di sini untuk dokumentasi integrasi shell."
 	},
 	"ask": {
 		"autoApprovedRequestLimitReached": {
 			"title": "Batas Permintaan yang Disetujui Otomatis Tercapai",
-			"description": "Kilo Code telah mencapai batas {{count}} permintaan API yang disetujui otomatis. Apakah Anda ingin mengatur ulang hitungan dan melanjutkan tugas?",
+			"description": "JAC Copilot telah mencapai batas {{count}} permintaan API yang disetujui otomatis. Apakah Anda ingin mengatur ulang hitungan dan melanjutkan tugas?",
 			"button": "Setel Ulang dan Lanjutkan"
 		},
 		"autoApprovedCostLimitReached": {
 			"title": "Batas Biaya yang Disetujui Otomatis Tercapai",
-			"description": "Kilo Code telah mencapai batas biaya yang disetujui otomatis sebesar ${{count}}. Apakah Anda ingin mengatur ulang biaya dan melanjutkan tugas?",
+			"description": "JAC Copilot telah mencapai batas biaya yang disetujui otomatis sebesar ${{count}}. Apakah Anda ingin mengatur ulang biaya dan melanjutkan tugas?",
 			"button": "Setel Ulang dan Lanjutkan"
 		}
 	},
@@ -434,7 +434,7 @@
 		"ariaLabel": "Versi {{version}} - Klik untuk melihat catatan rilis"
 	},
 	"rooCloudCTA": {
-		"title": "Roo Code Cloud sedang berkembang!",
+		"title": "JAC Cloud sedang berkembang!",
 		"description": "Jalankan agen jarak jauh di cloud, akses tugas Anda dari mana saja, berkolaborasi dengan orang lain, dan banyak lagi.",
 		"joinWaitlist": "Daftar untuk mendapatkan pembaruan terbaru."
 	},
@@ -475,8 +475,8 @@
 		"clickToEdit": "Klik untuk mengedit pesan"
 	},
 	"slashCommand": {
-		"wantsToRun": "Kilo Code ingin menjalankan perintah slash",
-		"didRun": "Kilo Code telah menjalankan perintah slash"
+		"wantsToRun": "JAC Copilot ingin menjalankan perintah slash",
+		"didRun": "JAC Copilot telah menjalankan perintah slash"
 	},
 	"todo": {
 		"partial": "{{completed}} dari {{total}} to-do selesai",

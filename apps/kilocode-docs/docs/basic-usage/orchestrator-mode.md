@@ -6,7 +6,7 @@ import YouTubeEmbed from '@site/src/components/YouTubeEmbed';
 
 # Orchestrator Mode: Coordinate Complex Workflows
 
-Orchestrator Mode (formerly known as Boomerang Tasks) allows you to break down complex projects into smaller, manageable pieces. Think of it like delegating parts of your work to specialized assistants. Each subtask runs in its own context, often using a different Kilo Code mode tailored for that specific job (like [`code`](/basic-usage/using-modes#code-mode-default), [`architect`](/basic-usage/using-modes#architect-mode), or [`debug`](/basic-usage/using-modes#debug-mode)).
+Orchestrator Mode (formerly known as Boomerang Tasks) allows you to break down complex projects into smaller, manageable pieces. Think of it like delegating parts of your work to specialized assistants. Each subtask runs in its own context, often using a different JAC Copilot mode tailored for that specific job (like [`code`](/basic-usage/using-modes#code-mode-default), [`architect`](/basic-usage/using-modes#architect-mode), or [`debug`](/basic-usage/using-modes#debug-mode)).
 
 <YouTubeEmbed
   url="https://www.youtube.com/watch?v=20MmJNeOODo"
@@ -22,9 +22,9 @@ Orchestrator Mode (formerly known as Boomerang Tasks) allows you to break down c
 
 ## How It Works
 
-1.  Using Orchestrator Mode, Kilo can analyze a complex task and suggest breaking it down into a subtask[^1].
+1.  Using Orchestrator Mode, JAC Copilot can analyze a complex task and suggest breaking it down into a subtask[^1].
 2.  The parent task pauses, and the new subtask begins in a different mode[^2].
-3.  When the subtask's goal is achieved, Kilo signals completion.
+3.  When the subtask's goal is achieved, JAC Copilot signals completion.
 4.  The parent task resumes with only the summary[^3] of the subtask. The parent uses this summary to continue the main workflow.
 
 ## Key Considerations
@@ -35,7 +35,7 @@ Orchestrator Mode (formerly known as Boomerang Tasks) allows you to break down c
     - **Up:** Via the final summary provided when the subtask finishes. Be mindful that only this summary returns to the parent.
 - **Navigation:** Kilo's interface helps you see the hierarchy of tasks (which task is the parent, which are children). You can typically navigate between active and paused tasks.
 
-Orchestrator Mode provides a powerful way to manage complex development workflows directly within Kilo Code, leveraging specialized modes for maximum efficiency.
+Orchestrator Mode provides a powerful way to manage complex development workflows directly within JAC Copilot, leveraging specialized modes for maximum efficiency.
 
 :::tip Keep Tasks Focused
 Use subtasks to maintain clarity. If a request significantly shifts focus or requires a different expertise (mode), consider creating a subtask rather than overloading the current one.

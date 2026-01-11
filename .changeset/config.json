@@ -1,6 +1,6 @@
 {
 	"$schema": "https://unpkg.com/@changesets/config@3.0.4/schema.json",
-	"changelog": ["@changesets/changelog-github", { "repo": "Kilo-Org/kilocode" }],
+	"changelog": ["@changesets/changelog-github", { "repo": "JAC-Org/jac-copilot" }],
 	"commit": false,
 	"fixed": [["kilo-code"]],
 	"linked": [],

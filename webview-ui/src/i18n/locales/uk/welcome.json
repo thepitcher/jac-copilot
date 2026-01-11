@@ -1,6 +1,6 @@
 {
-	"greeting": "Привіт, я Kilo Code!",
-	"introduction": "<strong>Kilo Code - це провідний автономний агент кодування.</strong> Готуйся проектувати, кодувати, налагоджувати та підвищувати свою продуктивність, як ніколи раніше. Для продовження Kilo Code потребує API ключ.",
+	"greeting": "Привіт, я JAC Copilot!",
+	"introduction": "<strong>JAC Copilot - це провідний автономний агент кодування.</strong> Готуйся проектувати, кодувати, налагоджувати та підвищувати свою продуктивність, як ніколи раніше. Для продовження JAC Copilot потребує API ключ.",
 	"notice": "Для початку роботи цьому розширенню потрібен постачальник API.",
 	"start": "Поїхали!",
 	"routers": {
@@ -16,30 +16,30 @@
 			"incentive": "Спробуй Roo безкоштовно"
 		}
 	},
-	"chooseProvider": "Щоб творити магію, Kilo Code потребує API ключ.",
+	"chooseProvider": "Щоб творити магію, JAC Copilot потребує API ключ.",
 	"providerSignup": {
-		"rooCloudProvider": "Провайдер Roo Code Cloud",
+		"rooCloudProvider": "Провайдер JAC Cloud",
 		"rooCloudDescription": "Найпростіший спосіб використовувати Roo. Кураторська суміш безкоштовних та платних моделей за низьку ціну",
 		"learnMore": "дізнатися більше",
 		"useAnotherProvider": "Використати іншого провайдера",
 		"useAnotherProviderDescription": "Введи API ключ і почни.",
-		"noApiKeys": "Не хочеш мати справу з ключами? Обери Провайдер Roo Code Cloud.",
+		"noApiKeys": "Не хочеш мати справу з ключами? Обери Провайдер JAC Cloud.",
 		"getStarted": "Почати"
 	},
 	"waitingForCloud": {
-		"heading": "Переходимо до Roo Code Cloud...",
+		"heading": "Переходимо до JAC Cloud...",
 		"description": "Заверши реєстрацію в браузері, потім ти автоматично повернешся сюди.",
 		"noPrompt": "Якщо не з'явилась пропозиція відкрити URL, <clickHere>клікни тут</clickHere>.",
 		"havingTrouble": "Якщо ти завершив реєстрацію, але є проблеми, <clickHere>клікни тут</clickHere>.",
 		"pasteUrl": "Вклей callback URL з браузера:",
-		"invalidURL": "Це не схоже на валідний callback URL. Будь ласка, скопіюй те, що показує Roo Code Cloud у твоєму браузері.",
+		"invalidURL": "Це не схоже на валідний callback URL. Будь ласка, скопіюй те, що показує JAC Cloud у твоєму браузері.",
 		"goBack": "Повернутися"
 	},
 	"startRouter": "Ми рекомендуємо використовувати LLM Router:",
 	"startCustom": "Або ти можеш використати свій власний API ключ постачальника:",
 	"telemetry": {
-		"helpImprove": "Допоможи покращити Kilo Code",
-		"helpImproveMessage": "Kilo Code збирає дані про помилки та використання, щоб допомогти нам виправляти баги та покращувати розширення. Ця телеметрія не збирає код, prompts або особисту інформацію. Ти можеш вимкнути це в <settingsLink>налаштуваннях</settingsLink>."
+		"helpImprove": "Допоможи покращити JAC Copilot",
+		"helpImproveMessage": "JAC Copilot збирає дані про помилки та використання, щоб допомогти нам виправляти баги та покращувати розширення. Ця телеметрія не збирає код, prompts або особисту інформацію. Ти можеш вимкнути це в <settingsLink>налаштуваннях</settingsLink>."
 	},
 	"importSettings": "Імпортувати Налаштування"
 }

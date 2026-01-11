@@ -1,11 +1,11 @@
 ---
-title: Kilo Slackbot
-sidebar_label: Kilo Slackbot
+title: JAC Copilot Slackbot
+sidebar_label: JAC Copilot Slackbot
 ---
 
-# Kilo Slackbot
+# JAC Copilot Slackbot
 
-The Kilo Slackbot brings the power of Kilo Code directly into your Slack workspace. Ask questions about your repositories, request code implementations, or get help with issues—all without leaving Slack.
+The JAC Copilot Slackbot brings the power of JAC Copilot directly into your Slack workspace. Ask questions about your repositories, request code implementations, or get help with issues—all without leaving Slack.
 
 ---
 
@@ -20,12 +20,12 @@ The Kilo Slackbot brings the power of Kilo Code directly into your Slack workspa
 
 ## Prerequisites
 
-Before using the Kilo Slackbot:
+Before using the JAC Copilot Slackbot:
 
-- You must have a **Kilo Code account** with available credits
-- Your **GitHub Integration must be configured** via the [Integrations tab](https://app.kilo.ai/integrations) so the Slackbot can access your repositories 
+- You must have a **JAC Copilot account** with available credits
+- Your **GitHub Integration must be configured** via the [Integrations tab](https://app.jaccopilot.ai/integrations) so the Slackbot can access your repositories 
 
-To install the Kilo Slackbot, simply go to the integrations menu in the sidebar on https://app.kilo.ai and set up the Slack integration.
+To install the JAC Copilot Slackbot, simply go to the integrations menu in the sidebar on https://app.jaccopilot.ai and set up the Slack integration.
 
 ---
 
@@ -33,7 +33,7 @@ To install the Kilo Slackbot, simply go to the integrations menu in the sidebar 
 
 ### Direct Messages
 
-You can message the Kilo Slackbot directly through Slack DMs for private conversations:
+You can message the JAC Copilot Slackbot directly through Slack DMs for private conversations:
 
 1. Find **Kilo** in your Slack workspace's app list
 2. Start a direct message conversation
@@ -103,15 +103,15 @@ Can you help me understand what's causing it?
 
 1. **Message the bot** — Either through DMs or by mentioning it in a channel
 2. **Bot processes your request** — The Slackbot uses your connected GitHub repositories to understand context
-3. **AI generates a response** — Kilo Code's AI analyzes your request and provides helpful responses
+3. **AI generates a response** — JAC Copilot's AI analyzes your request and provides helpful responses
 4. **Code changes (if requested)** — For implementation requests, the bot can create pull requests
 
 ---
 
 ## Cost
 
-- **Kilo Code credits are used** when the Slackbot performs work (model usage, operations, etc.)
-- Credit usage is similar to using Kilo Code through other interfaces
+- **JAC Copilot credits are used** when the Slackbot performs work (model usage, operations, etc.)
+- Credit usage is similar to using JAC Copilot through other interfaces
 
 ---
 
@@ -126,7 +126,7 @@ Can you help me understand what's causing it?
 
 ## Limitations
 
-- The Slackbot can only access repositories you've connected through the [Integrations](https://app.kilo.ai/integrations) page
+- The Slackbot can only access repositories you've connected through the [Integrations](https://app.jaccopilot.ai/integrations) page
 - Complex multi-step implementations may require follow-up messages
 - Response times may vary based on the complexity of your request
 
@@ -135,10 +135,10 @@ Can you help me understand what's causing it?
 ## Troubleshooting
 
 **"The bot isn't responding."**  
-Ensure the Kilo Slackbot is installed in your workspace and has been added to the channel you're using.
+Ensure the JAC Copilot Slackbot is installed in your workspace and has been added to the channel you're using.
 
 **"The bot can't access my repository."**  
-Verify your GitHub integration is configured correctly in the [Integrations tab](https://app.kilo.ai/integrations).
+Verify your GitHub integration is configured correctly in the [Integrations tab](https://app.jaccopilot.ai/integrations).
 
 **"I'm getting incomplete responses."**  
 Try breaking your request into smaller, more specific questions.

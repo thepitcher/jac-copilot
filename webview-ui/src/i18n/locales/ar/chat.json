@@ -1,5 +1,5 @@
 {
-	"greeting": "وش يقدر Kilo Code يسوّي لك؟",
+	"greeting": "وش يقدر JAC Copilot يسوّي لك؟",
 	"task": {
 		"title": "المهمة",
 		"seeMore": "عرض المزيد",
@@ -19,7 +19,7 @@
 		"sharePublicly": "مشاركة للجميع",
 		"sharePubliclyDescription": "أي أحد عنده الرابط يقدر يشوف",
 		"connectToCloud": "اتصل بالسحابة",
-		"connectToCloudDescription": "سجّل دخولك لـ Kilo Code Cloud لمشاركة المهام",
+		"connectToCloudDescription": "سجّل دخولك لـ JAC Copilot Cloud لمشاركة المهام",
 		"sharingDisabledByOrganization": "المشاركة معطّلة من قِبَل المنظمة",
 		"shareSuccessOrganization": "تم نسخ رابط المنظمة للحافظة",
 		"shareSuccessPublic": "تم نسخ الرابط العام للحافظة",
@@ -126,7 +126,7 @@
 		},
 		"modelAgnostic": {
 			"title": "استخدم نموذجك الخاص، بدون رسوم أو قيود",
-			"description": "استخدم مفتاح موفّرك الخاص أو حتى شغّل الاستنتاج محلياً — Kilo Code ما يفرض رسوم عليه"
+			"description": "استخدم مفتاح موفّرك الخاص أو حتى شغّل الاستنتاج محلياً — JAC Copilot ما يفرض رسوم عليه"
 		}
 	},
 	"selectMode": "اختر نمط التفاعل",
@@ -137,7 +137,7 @@
 		"title": "الأنماط",
 		"marketplace": "سوق الأنماط",
 		"settings": "إعدادات الأنماط",
-		"description": "شخصيات متخصصة تضبط سلوك Kilo Code.",
+		"description": "شخصيات متخصصة تضبط سلوك JAC Copilot.",
 		"searchPlaceholder": "ابحث في الأنماط...",
 		"noResults": "لا توجد نتائج",
 		"organizationModes": "أنماط المنظمة"
@@ -219,52 +219,52 @@
 		"tokens": "توكينات"
 	},
 	"instructions": {
-		"wantsToFetch": "Kilo Code يريد جلب تعليمات تفصيلية للمهمة الحالية"
+		"wantsToFetch": "JAC Copilot يريد جلب تعليمات تفصيلية للمهمة الحالية"
 	},
 	"fileOperations": {
-		"wantsToRead": "Kilo Code يريد قراءة هذا الملف:",
-		"wantsToReadMultiple": "Kilo Code يريد قراءة عدة ملفات:",
-		"wantsToReadAndXMore": "Kilo Code يريد قراءة هذا الملف و{{count}} غيره:",
-		"wantsToReadOutsideWorkspace": "Kilo Code يريد قراءة ملف خارج مساحة العمل:",
-		"didRead": "Kilo Code قرأ هذا الملف:",
-		"wantsToEdit": "Kilo Code يريد تعديل هذا الملف:",
-		"wantsToEditOutsideWorkspace": "Kilo Code يريد تعديل ملف خارج مساحة العمل:",
-		"wantsToEditProtected": "Kilo Code يريد تعديل ملف إعدادات محمي:",
-		"wantsToApplyBatchChanges": "Kilo Code يريد تطبيق تغييرات على عدة ملفات:",
-		"wantsToGenerateImage": "Kilo Code يريد إنشاء صورة:",
-		"wantsToGenerateImageOutsideWorkspace": "Kilo Code يريد إنشاء صورة خارج مساحة العمل:",
-		"wantsToGenerateImageProtected": "Kilo Code يريد إنشاء صورة في موقع محمي:",
-		"didGenerateImage": "Kilo Code أنشأ صورة:",
-		"wantsToCreate": "Kilo Code يريد إنشاء ملف جديد:",
-		"wantsToSearchReplace": "Kilo Code يريد البحث والاستبدال في هذا الملف:",
-		"didSearchReplace": "Kilo Code أجرى بحثًا واستبدالًا في هذا الملف:",
-		"wantsToInsert": "Kilo Code يريد إدراج محتوى في هذا الملف:",
-		"wantsToInsertWithLineNumber": "Kilo Code يريد إدراج محتوى في هذا الملف عند السطر {{lineNumber}}:",
-		"wantsToInsertAtEnd": "Kilo Code يريد إضافة محتوى في نهاية هذا الملف:",
-		"wantsToDelete": "Kilo Code يريد حذف هذا الملف",
-		"wantsToDeleteDirectory": "Kilo Code يريد حذف هذا المجلد"
+		"wantsToRead": "JAC Copilot يريد قراءة هذا الملف:",
+		"wantsToReadMultiple": "JAC Copilot يريد قراءة عدة ملفات:",
+		"wantsToReadAndXMore": "JAC Copilot يريد قراءة هذا الملف و{{count}} غيره:",
+		"wantsToReadOutsideWorkspace": "JAC Copilot يريد قراءة ملف خارج مساحة العمل:",
+		"didRead": "JAC Copilot قرأ هذا الملف:",
+		"wantsToEdit": "JAC Copilot يريد تعديل هذا الملف:",
+		"wantsToEditOutsideWorkspace": "JAC Copilot يريد تعديل ملف خارج مساحة العمل:",
+		"wantsToEditProtected": "JAC Copilot يريد تعديل ملف إعدادات محمي:",
+		"wantsToApplyBatchChanges": "JAC Copilot يريد تطبيق تغييرات على عدة ملفات:",
+		"wantsToGenerateImage": "JAC Copilot يريد إنشاء صورة:",
+		"wantsToGenerateImageOutsideWorkspace": "JAC Copilot يريد إنشاء صورة خارج مساحة العمل:",
+		"wantsToGenerateImageProtected": "JAC Copilot يريد إنشاء صورة في موقع محمي:",
+		"didGenerateImage": "JAC Copilot أنشأ صورة:",
+		"wantsToCreate": "JAC Copilot يريد إنشاء ملف جديد:",
+		"wantsToSearchReplace": "JAC Copilot يريد البحث والاستبدال في هذا الملف:",
+		"didSearchReplace": "JAC Copilot أجرى بحثًا واستبدالًا في هذا الملف:",
+		"wantsToInsert": "JAC Copilot يريد إدراج محتوى في هذا الملف:",
+		"wantsToInsertWithLineNumber": "JAC Copilot يريد إدراج محتوى في هذا الملف عند السطر {{lineNumber}}:",
+		"wantsToInsertAtEnd": "JAC Copilot يريد إضافة محتوى في نهاية هذا الملف:",
+		"wantsToDelete": "JAC Copilot يريد حذف هذا الملف",
+		"wantsToDeleteDirectory": "JAC Copilot يريد حذف هذا المجلد"
 	},
 	"directoryOperations": {
-		"wantsToViewTopLevel": "Kilo Code يريد عرض الملفات العلوية في هذا المجلد:",
-		"didViewTopLevel": "Kilo Code عرض الملفات العلوية في هذا المجلد:",
-		"wantsToViewTopLevelOutsideWorkspace": "Kilo Code يريد عرض الملفات العلوية في هذا المجلد (خارج مساحة العمل):",
-		"didViewTopLevelOutsideWorkspace": "Kilo Code عرض الملفات العلوية في هذا المجلد (خارج مساحة العمل):",
-		"wantsToViewRecursive": "Kilo Code يريد استعراض كل الملفات في هذا المجلد بشكل متعمق:",
-		"didViewRecursive": "Kilo Code استعرض كل الملفات في هذا المجلد:",
-		"wantsToViewRecursiveOutsideWorkspace": "Kilo Code يريد استعراض كل الملفات في هذا المجلد (خارج مساحة العمل):",
-		"didViewRecursiveOutsideWorkspace": "Kilo Code استعرض كل الملفات في هذا المجلد (خارج مساحة العمل):",
-		"wantsToViewDefinitions": "Kilo Code يريد عرض أسماء التعريفات البرمجية المستخدمة في هذا المجلد:",
-		"didViewDefinitions": "Kilo Code عرض أسماء التعريفات البرمجية المستخدمة في هذا المجلد:",
-		"wantsToViewDefinitionsOutsideWorkspace": "Kilo Code يريد عرض أسماء التعريفات في هذا المجلد (خارج مساحة العمل):",
-		"didViewDefinitionsOutsideWorkspace": "Kilo Code عرض أسماء التعريفات في هذا المجلد (خارج مساحة العمل):",
-		"wantsToSearch": "Kilo Code يريد البحث في هذا المجلد عن <code>{{regex}}</code>:",
-		"didSearch": "Kilo Code بحث في هذا المجلد عن <code>{{regex}}</code>:",
-		"wantsToSearchOutsideWorkspace": "Kilo Code يريد البحث في هذا المجلد (خارج مساحة العمل) عن <code>{{regex}}</code>:",
-		"didSearchOutsideWorkspace": "Kilo Code بحث في هذا المجلد (خارج مساحة العمل) عن <code>{{regex}}</code>:"
+		"wantsToViewTopLevel": "JAC Copilot يريد عرض الملفات العلوية في هذا المجلد:",
+		"didViewTopLevel": "JAC Copilot عرض الملفات العلوية في هذا المجلد:",
+		"wantsToViewTopLevelOutsideWorkspace": "JAC Copilot يريد عرض الملفات العلوية في هذا المجلد (خارج مساحة العمل):",
+		"didViewTopLevelOutsideWorkspace": "JAC Copilot عرض الملفات العلوية في هذا المجلد (خارج مساحة العمل):",
+		"wantsToViewRecursive": "JAC Copilot يريد استعراض كل الملفات في هذا المجلد بشكل متعمق:",
+		"didViewRecursive": "JAC Copilot استعرض كل الملفات في هذا المجلد:",
+		"wantsToViewRecursiveOutsideWorkspace": "JAC Copilot يريد استعراض كل الملفات في هذا المجلد (خارج مساحة العمل):",
+		"didViewRecursiveOutsideWorkspace": "JAC Copilot استعرض كل الملفات في هذا المجلد (خارج مساحة العمل):",
+		"wantsToViewDefinitions": "JAC Copilot يريد عرض أسماء التعريفات البرمجية المستخدمة في هذا المجلد:",
+		"didViewDefinitions": "JAC Copilot عرض أسماء التعريفات البرمجية المستخدمة في هذا المجلد:",
+		"wantsToViewDefinitionsOutsideWorkspace": "JAC Copilot يريد عرض أسماء التعريفات في هذا المجلد (خارج مساحة العمل):",
+		"didViewDefinitionsOutsideWorkspace": "JAC Copilot عرض أسماء التعريفات في هذا المجلد (خارج مساحة العمل):",
+		"wantsToSearch": "JAC Copilot يريد البحث في هذا المجلد عن <code>{{regex}}</code>:",
+		"didSearch": "JAC Copilot بحث في هذا المجلد عن <code>{{regex}}</code>:",
+		"wantsToSearchOutsideWorkspace": "JAC Copilot يريد البحث في هذا المجلد (خارج مساحة العمل) عن <code>{{regex}}</code>:",
+		"didSearchOutsideWorkspace": "JAC Copilot بحث في هذا المجلد (خارج مساحة العمل) عن <code>{{regex}}</code>:"
 	},
 	"codebaseSearch": {
-		"wantsToSearch": "Kilo Code يريد البحث في الكود عن <code>{{query}}</code>:",
-		"wantsToSearchWithPath": "Kilo Code يريد البحث في الكود عن <code>{{query}}</code> في <code>{{path}}</code>:",
+		"wantsToSearch": "JAC Copilot يريد البحث في الكود عن <code>{{query}}</code>:",
+		"wantsToSearchWithPath": "JAC Copilot يريد البحث في الكود عن <code>{{query}}</code> في <code>{{path}}</code>:",
 		"didSearch_one": "تم العثور على نتيجة واحدة",
 		"didSearch_other": "تم العثور على {{count}} نتيجة",
 		"resultTooltip": "درجة التشابه: {{score}} (انقر لفتح الملف)"
@@ -295,18 +295,18 @@
 	"response": "الاستجابة",
 	"arguments": "المعطيات",
 	"mcp": {
-		"wantsToUseTool": "Kilo Code يريد استخدام أداة على خادم MCP {{serverName}}:",
-		"wantsToAccessResource": "Kilo Code يريد الوصول إلى مورد على خادم MCP {{serverName}}:"
+		"wantsToUseTool": "JAC Copilot يريد استخدام أداة على خادم MCP {{serverName}}:",
+		"wantsToAccessResource": "JAC Copilot يريد الوصول إلى مورد على خادم MCP {{serverName}}:"
 	},
 	"modes": {
-		"wantsToSwitch": "Kilo Code يريد التبديل إلى النمط {{mode}}",
-		"wantsToSwitchWithReason": "Kilo Code يريد التبديل إلى النمط {{mode}} لأن: {{reason}}",
-		"didSwitch": "Kilo Code انتقل إلى النمط {{mode}}",
-		"didSwitchWithReason": "Kilo Code انتقل إلى النمط {{mode}} لأن: {{reason}}"
+		"wantsToSwitch": "JAC Copilot يريد التبديل إلى النمط {{mode}}",
+		"wantsToSwitchWithReason": "JAC Copilot يريد التبديل إلى النمط {{mode}} لأن: {{reason}}",
+		"didSwitch": "JAC Copilot انتقل إلى النمط {{mode}}",
+		"didSwitchWithReason": "JAC Copilot انتقل إلى النمط {{mode}} لأن: {{reason}}"
 	},
 	"subtasks": {
-		"wantsToCreate": "Kilo Code يريد إنشاء مهمة فرعية جديدة في النمط {{mode}}:",
-		"wantsToFinish": "Kilo Code يريد إنهاء هذه المهمة الفرعية",
+		"wantsToCreate": "JAC Copilot يريد إنشاء مهمة فرعية جديدة في النمط {{mode}}:",
+		"wantsToFinish": "JAC Copilot يريد إنهاء هذه المهمة الفرعية",
 		"newTaskContent": "تعليمات المهمة الفرعية",
 		"completionContent": "المهمة الفرعية انتهت",
 		"resultContent": "نتائج المهمة الفرعية",
@@ -314,7 +314,7 @@
 		"completionInstructions": "تمت المهمة الفرعية! راجع النتائج واقترح تصحيحات أو خطوات لاحقة. إذا كل شي تمام، أكّد للرجوع للمهمة الأم."
 	},
 	"questions": {
-		"hasQuestion": "Kilo Code عنده سؤال:"
+		"hasQuestion": "JAC Copilot عنده سؤال:"
 	},
 	"taskCompleted": "المهمة انتهت",
 	"error": "خطأ",
@@ -326,7 +326,7 @@
 	"diffError": {
 		"title": "التعديل لم ينجح"
 	},
-	"troubleMessage": "Kilo Code يواجه مشكلة...",
+	"troubleMessage": "JAC Copilot يواجه مشكلة...",
 	"powershell": {
 		"issues": "يبدو أنك تواجه مشاكل مع Windows PowerShell، اطلع هنا"
 	},
@@ -336,7 +336,7 @@
 		"triggerLabelOff": "الموافقة التلقائية مغلقة",
 		"title": "الموافقة التلقائية:",
 		"none": "لا شيء",
-		"description": "الموافقة التلقائية تسمح لـ Kilo Code بتنفيذ إجراءات دون طلب إذن. فعّلها فقط للإجراءات اللي تثق فيها تماماً. إعدادات تفصيلية أكثر متوفرة في <settingsLink>الإعدادات</settingsLink>.",
+		"description": "الموافقة التلقائية تسمح لـ JAC Copilot بتنفيذ إجراءات دون طلب إذن. فعّلها فقط للإجراءات اللي تثق فيها تماماً. إعدادات تفصيلية أكثر متوفرة في <settingsLink>الإعدادات</settingsLink>.",
 		"selectOptionsFirst": "اختر خيار واحد على الأقل أدناه لتفعيل الموافقة التلقائية",
 		"toggleAriaLabel": "تبديل الموافقة التلقائية",
 		"disabledAriaLabel": "الموافقة التلقائية معطّلة - اختر الخيارات أولاً",
@@ -353,14 +353,14 @@
 		"approveAllTooltip": "وافق على كل الإجراءات تلقائياً"
 	},
 	"announcement": {
-		"title": "🎉 Kilo Code {{version}} تم إطلاقه",
+		"title": "🎉 JAC Copilot {{version}} تم إطلاقه",
 		"support": "من فضلك ادعم Roo Code بإضافة نجمة لنا على <githubLink>GitHub</githubLink>.",
 		"stealthModel": {
-			"feature": "<bold>نموذج سري مجاني لفترة محدودة</bold> - نموذج تفكير سريع جداً يتفوق في البرمجة الذكية مع نافذة سياق 262k، متاح عبر Roo Code Cloud.",
+			"feature": "<bold>نموذج سري مجاني لفترة محدودة</bold> - نموذج تفكير سريع جداً يتفوق في البرمجة الذكية مع نافذة سياق 262k، متاح عبر JAC Cloud.",
 			"goToSettingsButton": "اذهب للإعدادات",
 			"note": "(ملاحظة: يتم تسجيل المحادثات والاستجابات من قِبل منشئ النموذج لتحسينه)",
-			"connectButton": "اتصل بـ Roo Code Cloud",
-			"selectModel": "اختر <code>roo/sonic</code> من موفر Roo Code Cloud في<br/><settingsLink>الإعدادات</settingsLink> لتبدأ"
+			"connectButton": "اتصل بـ JAC Cloud",
+			"selectModel": "اختر <code>roo/sonic</code> من موفر JAC Cloud في<br/><settingsLink>الإعدادات</settingsLink> لتبدأ"
 		},
 		"release": {
 			"heading": "الجديد في الإضافة:",
@@ -368,9 +368,9 @@
 			"chutesDynamic": "Chutes الآن يحمّل أحدث النماذج ديناميكياً",
 			"queuedMessagesFix": "إصلاحات لمشكلة فقدان الرسائل في الطابور",
 			"browserUse": "Browser Use 2.0 يطوّر تجربة التصفح في الدردشة بجلسات دائمة وتغذية راجعة أوضح ولوحة متصفح مخصصة ووصف أوضح للإجراءات",
-			"cloudPaid": "موفر Roo Code Cloud الآن يقدّم نماذج مدفوعة: اشترِ رصيداً واستخدمه للوكلاء السحابيين والاستنتاج",
+			"cloudPaid": "موفر JAC Cloud الآن يقدّم نماذج مدفوعة: اشترِ رصيداً واستخدمه للوكلاء السحابيين والاستنتاج",
 			"contextRewind": "تحسين تلخيص السياق يخليك تسترجع السياق الكامل السابق عند الرجوع لنقطة حفظ",
-			"rooProvider": "موفر Roo Code Cloud الآن يحفظ محتوى التفكير ويستخدم الأدوات الأصلية افتراضياً للأداء الأفضل"
+			"rooProvider": "موفر JAC Cloud الآن يحفظ محتوى التفكير ويستخدم الأدوات الأصلية افتراضياً للأداء الأفضل"
 		},
 		"cloudAgents": {
 			"heading": "الجديد في السحابة:",
@@ -382,15 +382,15 @@
 			"tryButton": "جرّب الوكلاء السحابيين"
 		},
 		"careers": "أيضاً، <careersLink>نحن نوظّف!</careersLink>",
-		"description": "Kilo Code {{version}} يجلب ميزات وتحسينات كبيرة بناءً على ملاحظاتكم.",
+		"description": "JAC Copilot {{version}} يجلب ميزات وتحسينات كبيرة بناءً على ملاحظاتكم.",
 		"whatsNew": "الجديد",
-		"feature1": "<bold>إطلاق سوق Kilo Code</bold>: السوق صار متاح! اكتشف وثبّت الأنماط و MCPs بسهولة.",
+		"feature1": "<bold>إطلاق سوق JAC Copilot</bold>: السوق صار متاح! اكتشف وثبّت الأنماط و MCPs بسهولة.",
 		"feature2": "<bold>نماذج Gemini 2.5</bold>: دعم نماذج Gemini 2.5 Pro و Flash و Flash Lite.",
 		"feature3": "<bold>دعم ملفات Excel والمزيد</bold>: دعم ملفات .xlsx بالإضافة لكثير من الإصلاحات والتحسينات!",
 		"hideButton": "إخفاء الإعلان",
 		"detailsDiscussLinks": "للتفاصيل والنقاش زرونا في <discordLink>ديسكورد</discordLink> و <redditLink>ريديت</redditLink> 🚀",
 		"learnMore": "اعرف أكثر",
-		"visitCloudButton": "زر Roo Code Cloud",
+		"visitCloudButton": "زر JAC Cloud",
 		"socialLinks": "تابعنا"
 	},
 	"reasoning": {
@@ -410,10 +410,10 @@
 	"browserActionPressDesc": "ضغط مفتاح معين في لوحة المفاتيح",
 	"browserActionHover": "التمرير فوق",
 	"browserActionHoverDesc": "تحريك الماوس فوق عنصر",
-	"rooCloudAnnouncement": "موفر Roo Code Cloud الآن يقدم نماذج مدفوعة: اشترِ رصيداً واستخدمه للوكلاء السحابيين والاستنتاج",
+	"rooCloudAnnouncement": "موفر JAC Cloud الآن يقدم نماذج مدفوعة: اشترِ رصيداً واستخدمه للوكلاء السحابيين والاستنتاج",
 	"browser": {
 		"session": "جلسة المتصفح",
-		"rooWantsToUse": "Kilo Code يريد استخدام المتصفح:",
+		"rooWantsToUse": "JAC Copilot يريد استخدام المتصفح:",
 		"consoleLogs": "سجلات الكونسول",
 		"noNewLogs": "(لا توجد سجلات جديدة)",
 		"screenshot": "لقطة شاشة للمتصفح",
@@ -461,18 +461,18 @@
 	"profileViolationWarning": "الملف الحالي يخالف إعدادات منظمتك",
 	"shellIntegration": {
 		"title": "تحذير تنفيذ الأوامر",
-		"description": "يتم تنفيذ الأمر خارج تكامل الشل في VS Code. لإيقاف هذا التحذير عطّل تكامل الشل من قسم <strong>Terminal</strong> في <settingsLink>إعدادات Kilo Code</settingsLink> أو اطّلع على الدليل أدناه.",
+		"description": "يتم تنفيذ الأمر خارج تكامل الشل في VS Code. لإيقاف هذا التحذير عطّل تكامل الشل من قسم <strong>Terminal</strong> في <settingsLink>إعدادات JAC Copilot</settingsLink> أو اطّلع على الدليل أدناه.",
 		"troubleshooting": "اضغط هنا لدليل تكامل الشل."
 	},
 	"ask": {
 		"autoApprovedRequestLimitReached": {
 			"title": "تم بلوغ حد الطلبات الموافق عليها تلقائياً",
-			"description": "Kilo Code وصل لحد {{count}} طلب API موافَق عليه تلقائيًا. تبي تعيد العداد وتكمل المهمة؟",
+			"description": "JAC Copilot وصل لحد {{count}} طلب API موافَق عليه تلقائيًا. تبي تعيد العداد وتكمل المهمة؟",
 			"button": "إعادة الضبط والمتابعة"
 		},
 		"autoApprovedCostLimitReached": {
 			"title": "تم الوصول لحد التكلفة المعتمدة تلقائياً",
-			"description": "Kilo Code وصل لحد التكلفة المعتمدة تلقائياً ${{count}}. تبي تعيد التكلفة وتكمل المهمة؟",
+			"description": "JAC Copilot وصل لحد التكلفة المعتمدة تلقائياً ${{count}}. تبي تعيد التكلفة وتكمل المهمة؟",
 			"button": "أعد التعيين وكمّل"
 		}
 	},
@@ -487,7 +487,7 @@
 		"ariaLabel": "الإصدار {{version}} - انقر لعرض ملاحظات الإصدار"
 	},
 	"rooCloudCTA": {
-		"title": "Roo Code Cloud قريباً!",
+		"title": "JAC Cloud قريباً!",
 		"description": "شغّل وكلاء Roomote في السحابة، اوصل لمهامك من أي مكان، تعاون مع الآخرين، والمزيد.",
 		"joinWaitlist": "انضم لقائمة الانتظار للحصول على وصول مبكر."
 	},
@@ -515,8 +515,8 @@
 		}
 	},
 	"slashCommand": {
-		"wantsToRun": "Kilo Code يريد تشغيل أمر شرطة مائلة:",
-		"didRun": "Kilo Code شغّل أمر شرطة مائلة:"
+		"wantsToRun": "JAC Copilot يريد تشغيل أمر شرطة مائلة:",
+		"didRun": "JAC Copilot شغّل أمر شرطة مائلة:"
 	},
 	"queuedMessages": {
 		"title": "الرسائل في الطابور:",

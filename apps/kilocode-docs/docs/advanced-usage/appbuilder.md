@@ -3,7 +3,7 @@ title: App Builder
 sidebar_label: App Builder
 ---
 
-Kilo's **App Builder** lets you create end-to-end applications through natural language conversation. Describe what you want to build, watch it come to life in a real-time preview, and deploy directly from your Kilo dashboard. No local environment setup required.
+Kilo's **App Builder** lets you create end-to-end applications through natural language conversation. Describe what you want to build, watch it come to life in a real-time preview, and deploy directly from your JAC Copilot dashboard. No local environment setup required.
 
 ---
 
@@ -21,14 +21,14 @@ Kilo's **App Builder** lets you create end-to-end applications through natural l
 
 Before using App Builder:
 
-- **Active Kilo Code account**  
-  Sign up or log in at [app.kilo.ai](https://app.kilo.ai)
+- **Active JAC Copilot account**  
+  Sign up or log in at [app.jaccopilot.ai](https://app.jaccopilot.ai)
 
 ---
 
 ## Cost
 
-- You pay only for the AI model usage via Kilo Code credits
+- You pay only for the AI model usage via JAC Copilot credits
 - Credit consumption varies based on app complexity and number of iterations
 - Deployment hosting is included during limited launch period
 
@@ -36,7 +36,7 @@ Before using App Builder:
 
 ## How to Use
 
-1. Navigate to **[App Builder](https://app.kilo.ai/app-builder)** from your Kilo dashboard.
+1. Navigate to **[App Builder](https://app.jaccopilot.ai/app-builder)** from your JAC Copilot dashboard.
 2. Choose an **AI Model** for development (e.g., Grok Code Fast 1, Claude Sonnet 4.5, GPT-5.2).
 3. Describe your application in plain language:
     - What it should do

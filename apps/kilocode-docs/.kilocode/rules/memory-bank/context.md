@@ -2,7 +2,7 @@
 
 ## Project Status
 
-The Kilo Code documentation site is a mature, production-ready Docusaurus project that serves as the comprehensive documentation hub for the Kilo Code VS Code extension. The site is hosted at https://kilo.ai/docs and provides extensive documentation covering installation, usage, features, and extension capabilities.
+The JAC Copilot documentation site is a mature, production-ready Docusaurus project that serves as the comprehensive documentation hub for the JAC Copilot VS Code extension. The site is hosted at https://jaccopilot.ai/docs and provides extensive documentation covering installation, usage, features, and extension capabilities.
 
 ## Current Work Focus
 
@@ -21,14 +21,14 @@ The documentation is organized into several major sections:
 ### Core User Journey
 
 - **Getting Started**: Installation, setup, and first task completion
-- **Using Kilo Code**: Chat interface, modes, context mentions, and basic features
+- **Using JAC Copilot**: Chat interface, modes, context mentions, and basic features
 - **Core Concepts**: Auto-approving actions, suggested responses, tool usage, and checkpoints
 
 ### Advanced Features
 
 - **Advanced Usage**: Prompt engineering, customization options, memory bank, and large project handling
 - **Customization**: Settings management, custom modes, API configuration profiles
-- **Extending Kilo Code**: Model providers (18+ supported), local models, MCP integration, shell integration
+- **Extending JAC Copilot**: Model providers (18+ supported), local models, MCP integration, shell integration
 
 ### Reference Materials
 

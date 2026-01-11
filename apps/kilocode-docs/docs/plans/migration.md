@@ -36,7 +36,7 @@ Switch to **Kilo Teams** or **Kilo Enterprise** from other AI coding tools and e
 - **Vendor lock-in** with proprietary systems
 - **Hidden model switching** that degrades quality
 
-### What You Gain with Kilo Teams or Kilo Enterprise
+### What You Gain with JAC Copilot Teams or JAC Copilot Enterprise
 
 - **Transparent AI costs** - See exactly what providers charge
 - **No rate limiting** - Use AI when you need it most
@@ -51,10 +51,10 @@ Switch to **Kilo Teams** or **Kilo Enterprise** from other AI coding tools and e
 
 1. **Audit current Cursor usage** across your team
 2. **Identify active users** and their usage patterns
-3. **Calculate current costs** (if visible) vs. Kilo pricing
+3. **Calculate current costs** (if visible) vs. JAC Copilot pricing
 4. **Plan migration timeline** to minimize disruption
 
-**Step 2: Kilo Setup**
+**Step 2: JAC Copilot Setup**
 
 1. **Create organization** at [app.kilocode.com](https://app.kilocode.com)
 2. **Subscribe to Teams ($15/month)** or **Enterprise ($150/month)**
@@ -64,20 +64,20 @@ Switch to **Kilo Teams** or **Kilo Enterprise** from other AI coding tools and e
 **Step 3: Team Migration**
 
 1. **Invite team members** to Kilo
-2. **Install Kilo Code extension** alongside Cursor initially
+2. **Install JAC Copilot extension** alongside Cursor initially
 3. **Migrate projects gradually** starting with non-critical work
-4. **Train team** on Kilo Code features and workflows
+4. **Train team** on JAC Copilot features and workflows
 
 **Step 4: Full Transition**
 
-1. **Monitor usage patterns** in Kilo dashboard
+1. **Monitor usage patterns** in JAC Copilot dashboard
 2. **Optimize settings** based on team feedback
 3. **Cancel Cursor subscriptions** once fully migrated
 4. **Uninstall Cursor** from team machines
 
 ### Cursor Feature Mapping
 
-| Cursor Feature         | Kilo Equivalent                                                |
+| Cursor Feature         | JAC Copilot Equivalent                                                |
 | ---------------------- | -------------------------------------------------------------- |
 | AI Chat                | Chat interface with multiple modes                             |
 | Code Generation        | Code mode with advanced tools                                  |
@@ -96,7 +96,7 @@ Switch to **Kilo Teams** or **Kilo Enterprise** from other AI coding tools and e
 - **Microsoft ecosystem lock-in** - Tied to Microsoft services
 - **Limited customization** - Few options for team-specific needs
 
-### Kilo Advantages
+### JAC Copilot Advantages
 
 - **Multiple AI providers** - Choose from 18+ model providers
 - **Advanced team management** - Roles, permissions, and analytics
@@ -110,13 +110,13 @@ Switch to **Kilo Teams** or **Kilo Enterprise** from other AI coding tools and e
 **Phase 1: Parallel Usage (Week 1-2)**
 
 1. **Keep GitHub Copilot** active during transition
-2. **Install Kilo Code** extension for team members
-3. **Start with simple tasks** in Kilo Code
+2. **Install JAC Copilot** extension for team members
+3. **Start with simple tasks** in JAC Copilot
 4. **Compare results** and team satisfaction
 
 **Phase 2: Gradual Transition (Week 3-4)**
 
-1. **Use Kilo Code** for new projects
+1. **Use JAC Copilot** for new projects
 2. **Migrate existing projects** one at a time
 3. **Train team** on advanced features
 4. **Optimize usage patterns** based on analytics
@@ -125,12 +125,12 @@ Switch to **Kilo Teams** or **Kilo Enterprise** from other AI coding tools and e
 
 1. **Disable GitHub Copilot** for most team members
 2. **Cancel GitHub Copilot** subscriptions
-3. **Optimize Kilo Plan** settings
+3. **Optimize JAC Copilot Plan** settings
 4. **Document new workflows** and best practices
 
 ### GitHub Copilot Feature Comparison
 
-| GitHub Copilot   | Kilo                             | Advantage                     |
+| GitHub Copilot   | JAC Copilot                             | Advantage                     |
 | ---------------- | -------------------------------- | ----------------------------- |
 | Code suggestions | AI-powered code generation       | ✅ More model choices         |
 | Chat interface   | Multi-mode chat system           | ✅ Specialized modes          |
@@ -166,16 +166,16 @@ Switch to **Kilo Teams** or **Kilo Enterprise** from other AI coding tools and e
 
 - [ ] Audit current AI coding tool usage
 - [ ] Identify team members and their roles
-- [ ] Calculate current costs vs. Kilo pricing
+- [ ] Calculate current costs vs. JAC Copilot pricing
 - [ ] Plan migration timeline and milestones
 - [ ] Prepare team communication and training
 
 **Migration Execution**
 
-- [ ] Set up Kilo Organization
+- [ ] Set up JAC Copilot Organization
 - [ ] Configure team settings and policies
 - [ ] Invite team members and assign roles
-- [ ] Install Kilo Code extension across team
+- [ ] Install JAC Copilot extension across team
 - [ ] Start with pilot projects or non-critical work
 
 **Post-Migration Optimization**
@@ -188,16 +188,16 @@ Switch to **Kilo Teams** or **Kilo Enterprise** from other AI coding tools and e
 
 ## Technical Migration: Rules and Configurations
 
-Kilo Code uses a compatible rules system that supports Cursor and Windsurf patterns. Migrating your custom rules and configurations is straightforward and typically takes 5-10 minutes per project.
+JAC Copilot uses a compatible rules system that supports Cursor and Windsurf patterns. Migrating your custom rules and configurations is straightforward and typically takes 5-10 minutes per project.
 
 **Quick Overview:**
 
 - **Project rules**: `.cursor/rules/*.mdc` → `.kilocode/rules/*.md` (remove YAML frontmatter, keep Markdown content)
 - **Legacy rules**: `.cursorrules` → `.kilocode/rules/legacy-rules.md`
-- **AGENTS.md**: Works identically in Kilo Code (no conversion needed)
+- **AGENTS.md**: Works identically in JAC Copilot (no conversion needed)
 - **Global rules**: Recreate in `~/.kilocode/rules/*.md` directory
 
-Kilo Code also supports mode-specific rules (`.kilocode/rules-{mode}/`), which Cursor and Windsurf don't have. This allows different rules for different workflows (e.g., Code mode vs Debug mode).
+JAC Copilot also supports mode-specific rules (`.kilocode/rules-{mode}/`), which Cursor and Windsurf don't have. This allows different rules for different workflows (e.g., Code mode vs Debug mode).
 
 **👉 For detailed step-by-step instructions, format conversion examples, troubleshooting, and advanced migration scenarios, see our [Technical Migration Guide](/advanced-usage/migrating-from-cursor-windsurf).**
 
@@ -241,7 +241,7 @@ Kilo Code also supports mode-specific rules (`.kilocode/rules-{mode}/`), which C
 
 **Week 1: Basics**
 
-- Kilo Code extension installation and setup
+- JAC Copilot extension installation and setup
 - Basic chat interface and mode usage
 - Understanding transparent pricing model
 - Team dashboard overview
@@ -350,7 +350,7 @@ Kilo Code also supports mode-specific rules (`.kilocode/rules-{mode}/`), which C
 
 ### Getting Migration Help
 
-- **Email:** migrations@kilo.ai
+- **Email:** migrations@jaccopilot.ai
 - **Discord:** Join our migration support channel
 - **Consultation:** Schedule free migration planning call
 - **Documentation:**
@@ -387,4 +387,4 @@ Kilo Code also supports mode-specific rules (`.kilocode/rules-{mode}/`), which C
 - [Understand billing and pricing](/plans/billing)
 - [Migrate your rules and configurations](/advanced-usage/migrating-from-cursor-windsurf) (technical guide)
 
-Ready to make the switch? Contact our migration team at migrations@kilo.ai to plan your transition to transparent AI coding.
+Ready to make the switch? Contact our migration team at migrations@jaccopilot.ai to plan your transition to transparent AI coding.

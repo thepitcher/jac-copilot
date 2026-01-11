@@ -7,6 +7,7 @@ import {
 	type GroundingMetadata,
 	FinishReason, // kilocode_change
 	FunctionCallingConfigMode,
+	ThinkingLevel,
 } from "@google/genai"
 import type { JWTInput } from "google-auth-library"
 

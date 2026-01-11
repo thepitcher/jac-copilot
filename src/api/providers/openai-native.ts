@@ -1,5 +1,6 @@
 import { Anthropic } from "@anthropic-ai/sdk"
 import OpenAI from "openai"
+import * as vscode from "vscode"
 
 import {
 	type ModelInfo,
@@ -23,6 +24,9 @@ import { getModelParams } from "../transform/model-params"
 import { BaseProvider } from "./base-provider"
 import type { SingleCompletionHandler, ApiHandlerCreateMessageMetadata } from "../index"
 import { normalizeObjectAdditionalPropertiesFalse } from "./kilocode/openai-strict-schema" // kilocode_change
+import { fetchWithTimeout } from "./kilocode/fetchWithTimeout" // kilocode_change
+import { getApiRequestTimeout } from "./utils/timeout-config"
+import { Package } from "../../shared/package"
 
 export type OpenAiNativeModel = ReturnType<OpenAiNativeHandler["getModel"]>
 
@@ -65,7 +69,20 @@ export class OpenAiNativeHandler extends BaseProvider implements SingleCompletio
 			this.options.enableResponsesReasoningSummary = true
 		}
 		const apiKey = this.options.openAiNativeApiKey ?? "not-provided"
-		this.client = new OpenAI({ baseURL: this.options.openAiNativeBaseUrl, apiKey })
+
+		const timeout = getApiRequestTimeout()
+		const disableTlsVerification = vscode.workspace
+			.getConfiguration(Package.name)
+			.get<boolean>("apiDisableTlsVerification", false)
+
+		this.client = new OpenAI({
+			baseURL: this.options.openAiNativeBaseUrl,
+			apiKey,
+			timeout: timeout,
+			fetch: timeout || disableTlsVerification
+				? fetchWithTimeout(timeout || 600000, undefined, disableTlsVerification)
+				: undefined,
+		})
 	}
 
 	private normalizeUsage(usage: any, model: OpenAiNativeModel): ApiStreamUsageChunk | undefined {

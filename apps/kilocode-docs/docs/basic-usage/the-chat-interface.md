@@ -1,24 +1,24 @@
 import Image from '@site/src/components/Image';
 
-# Chatting with Kilo Code
+# Chatting with JAC Copilot
 
 :::tip
 
-**Bottom line:** Kilo Code is an AI coding assistant that lives in VS Code. You chat with it in plain English, and it writes, edits, and explains code for you.
+**Bottom line:** JAC Copilot is an AI coding assistant that lives in VS Code. You chat with it in plain English, and it writes, edits, and explains code for you.
 
 :::
 
 ## Quick Setup
 
-Find the Kilo Code icon (<img src="/docs/img/kilo-v1.svg" width="12" />) in VS Code's Primary Side Bar. Click it to open the chat panel.
+Find the JAC Copilot icon (<img src="/docs/img/kilo-v1.svg" width="12" />) in VS Code's Primary Side Bar. Click it to open the chat panel.
 
-**Lost the panel?** Go to View > Open View... and search for "Kilo Code"
+**Lost the panel?** Go to View > Open View... and search for "JAC Copilot"
 
-## How to Talk to Kilo Code
+## How to Talk to JAC Copilot
 
 **The key insight:** Just type what you want in normal English. No special commands needed.
 
-<Image src="/docs/img/typing-your-requests/typing-your-requests.png" alt="Example of typing a request in Kilo Code" width="600" />
+<Image src="/docs/img/typing-your-requests/typing-your-requests.png" alt="Example of typing a request in JAC Copilot" width="600" />
 
 **Good requests:**
 
@@ -55,7 +55,7 @@ find all instances of the variable oldValue in @/src/App.js and replace them wit
 - **Input field** - Type your requests here (press Enter to send)
 - **Action buttons** - Approve or reject Kilo's proposed changes
 - **Plus button** - Start a new task session
-- **Mode selector** - Choose how Kilo should approach your task
+- **Mode selector** - Choose how JAC Copilot should approach your task
 
 ## Quick Interactions
 
@@ -68,7 +68,7 @@ find all instances of the variable oldValue in @/src/App.js and replace them wit
 
 **Status signals:**
 
-- Spinning → Kilo is working
+- Spinning → JAC Copilot is working
 - Red → Error occurred
 - Green → Success
 
@@ -77,10 +77,10 @@ find all instances of the variable oldValue in @/src/App.js and replace them wit
 | Instead of this...          | Try this                                                         |
 | --------------------------- | ---------------------------------------------------------------- |
 | "Fix the code"              | "Fix the bug in `calculateTotal` that returns incorrect results" |
-| Assuming Kilo knows context | Use `@` to reference specific files                              |
+| Assuming JAC Copilot knows context | Use `@` to reference specific files                              |
 | Multiple unrelated tasks    | Submit one focused request at a time                             |
 | Technical jargon overload   | Clear, straightforward language works best                       |
 
-**Why it matters:** Kilo Code works best when you communicate like you're talking to a smart teammate who needs clear direction.
+**Why it matters:** JAC Copilot works best when you communicate like you're talking to a smart teammate who needs clear direction.
 
 Ready to start coding? Open the chat panel and describe what you want to build!

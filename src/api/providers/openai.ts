@@ -25,6 +25,9 @@ import { BaseProvider } from "./base-provider"
 import type { SingleCompletionHandler, ApiHandlerCreateMessageMetadata } from "../index"
 import { getApiRequestTimeout } from "./utils/timeout-config"
 import { handleOpenAIError } from "./utils/openai-error-handler"
+import { fetchWithTimeout } from "./kilocode/fetchWithTimeout"
+import { Package } from "../../shared/package"
+import * as vscode from "vscode"
 
 // TODO: Rename this to OpenAICompatibleHandler. Also, I think the
 // `OpenAINativeHandler` can subclass from this, since it's obviously
@@ -50,6 +53,22 @@ export class OpenAiHandler extends BaseProvider implements SingleCompletionHandl
 		}
 
 		const timeout = getApiRequestTimeout()
+		const disableTlsVerification = vscode.workspace
+			.getConfiguration(Package.name)
+			.get<boolean>("apiDisableTlsVerification", false)
+
+		console.log('[JAC-DEBUG] OpenAiHandler: Initializing', {
+			baseURL,
+			hasApiKey: !!apiKey && apiKey !== "not-provided",
+			apiKeyPrefix: apiKey.substring(0, 10) + '...',
+			timeout: timeout ? `${timeout}ms` : 'default',
+			disableTlsVerification,
+			isAzureOpenAi,
+			isAzureAiInference,
+			urlHost,
+			hasCustomHeaders: Object.keys(this.options.openAiHeaders || {}).length > 0,
+			usingCustomFetch: !!(timeout || disableTlsVerification),
+		})
 
 		if (isAzureAiInference) {
 			// Azure AI Inference Service (e.g., for DeepSeek) uses a different path structure
@@ -59,6 +78,9 @@ export class OpenAiHandler extends BaseProvider implements SingleCompletionHandl
 				defaultHeaders: headers,
 				defaultQuery: { "api-version": this.options.azureApiVersion || "2024-05-01-preview" },
 				timeout,
+				fetch: timeout || disableTlsVerification
+					? fetchWithTimeout(timeout || 600000, undefined, disableTlsVerification)
+					: undefined,
 			})
 		} else if (isAzureOpenAi) {
 			// Azure API shape slightly differs from the core API shape:
@@ -69,6 +91,9 @@ export class OpenAiHandler extends BaseProvider implements SingleCompletionHandl
 				apiVersion: this.options.azureApiVersion || azureOpenAiDefaultApiVersion,
 				defaultHeaders: headers,
 				timeout,
+				fetch: timeout || disableTlsVerification
+					? fetchWithTimeout(timeout || 600000, undefined, disableTlsVerification)
+					: undefined,
 			})
 		} else {
 			this.client = new OpenAI({
@@ -76,6 +101,9 @@ export class OpenAiHandler extends BaseProvider implements SingleCompletionHandl
 				apiKey,
 				defaultHeaders: headers,
 				timeout,
+				fetch: timeout || disableTlsVerification
+					? fetchWithTimeout(timeout || 600000, undefined, disableTlsVerification)
+					: undefined,
 			})
 		}
 	}
@@ -85,6 +113,12 @@ export class OpenAiHandler extends BaseProvider implements SingleCompletionHandl
 		messages: Anthropic.Messages.MessageParam[],
 		metadata?: ApiHandlerCreateMessageMetadata,
 	): ApiStream {
+		console.log('[JAC-DEBUG] OpenAiHandler: createMessage called', {
+			systemPromptLength: systemPrompt.length,
+			messageCount: messages.length,
+			hasMetadata: !!metadata,
+		})
+
 		const { info: modelInfo, reasoning } = this.getModel()
 		const modelUrl = this.options.openAiBaseUrl ?? ""
 		const modelId = this.options.openAiModelId ?? ""
@@ -174,13 +208,27 @@ export class OpenAiHandler extends BaseProvider implements SingleCompletionHandl
 			// Add max_tokens if needed
 			this.addMaxTokensIfNeeded(requestOptions, modelInfo)
 
+			console.log('[JAC-DEBUG] OpenAiHandler: Creating chat completion stream', {
+				model: requestOptions.model,
+				messageCount: requestOptions.messages.length,
+				temperature: requestOptions.temperature,
+				stream: requestOptions.stream,
+				hasTools: !!requestOptions.tools,
+			})
+
 			let stream
 			try {
+				console.log('[JAC-DEBUG] OpenAiHandler: Calling client.chat.completions.create...')
 				stream = await this.client.chat.completions.create(
 					requestOptions,
 					isAzureAiInference ? { path: OPENAI_AZURE_AI_INFERENCE_PATH } : {},
 				)
+				console.log('[JAC-DEBUG] OpenAiHandler: Stream created successfully')
 			} catch (error) {
+				console.error('[JAC-DEBUG] OpenAiHandler: Error creating stream', {
+					error: error instanceof Error ? error.message : String(error),
+					errorType: error instanceof Error ? error.constructor.name : typeof error,
+				})
 				throw handleOpenAIError(error, this.providerName)
 			}
 
@@ -194,11 +242,26 @@ export class OpenAiHandler extends BaseProvider implements SingleCompletionHandl
 			)
 
 			let lastUsage
+			let chunkCount = 0
+			let totalContentLength = 0
+			const firstChunksContent: string[] = []
 
 			for await (const chunk of stream) {
+				chunkCount++
 				const delta = chunk.choices?.[0]?.delta ?? {}
 
 				if (delta.content) {
+					totalContentLength += delta.content.length
+
+					// Log first 3 chunks of content
+					if (firstChunksContent.length < 3) {
+						firstChunksContent.push(delta.content)
+						console.log(`[JAC-DEBUG] OpenAiHandler: Chunk #${chunkCount} content`, {
+							content: delta.content,
+							contentLength: delta.content.length,
+						})
+					}
+
 					for (const chunk of matcher.update(delta.content)) {
 						yield chunk
 					}
@@ -240,6 +303,13 @@ export class OpenAiHandler extends BaseProvider implements SingleCompletionHandl
 				yield chunk
 			}
 
+			console.log('[JAC-DEBUG] OpenAiHandler: Stream completed', {
+				totalChunks: chunkCount,
+				totalContentLength,
+				firstChunksPreview: firstChunksContent.join(''),
+				hasUsageData: !!lastUsage,
+			})
+
 			if (lastUsage) {
 				yield this.processUsageMetrics(lastUsage, modelInfo)
 			}
@@ -263,16 +333,31 @@ export class OpenAiHandler extends BaseProvider implements SingleCompletionHandl
 
 			let response
 			try {
+				console.log('[JAC-DEBUG] OpenAiHandler: Creating non-streaming completion')
 				response = await this.client.chat.completions.create(
 					requestOptions,
 					this._isAzureAiInference(modelUrl) ? { path: OPENAI_AZURE_AI_INFERENCE_PATH } : {},
 				)
+				console.log('[JAC-DEBUG] OpenAiHandler: Non-streaming response received')
 			} catch (error) {
+				console.error('[JAC-DEBUG] OpenAiHandler: Error in non-streaming completion', {
+					error: error instanceof Error ? error.message : String(error),
+				})
 				throw handleOpenAIError(error, this.providerName)
 			}
 
 			// kilocode_change start: reasoning
 			const message = response.choices[0]?.message
+
+			console.log('[JAC-DEBUG] OpenAiHandler: Non-streaming message', {
+				hasMessage: !!message,
+				hasContent: !!message?.content,
+				content: message?.content || '(no content)',
+				contentLength: message?.content?.length || 0,
+				hasReasoning: !!(message && "reasoning" in message),
+				hasToolCalls: !!message?.tool_calls,
+			})
+
 			if (message) {
 				if ("reasoning" in message && typeof message.reasoning === "string") {
 					yield {

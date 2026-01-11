@@ -491,4 +491,4 @@ customModes:
 
 ## 社区画廊
 
-准备好探索更多了吗？查看 [Show and Tell](https://github.com/Kilo-Org/kilocode/discussions/categories/show-and-tell) 来发现和分享社区创建的自定义模式！
+准备好探索更多了吗？查看 [Show and Tell](https://github.com/JAC-Org/jac-copilot/discussions/categories/show-and-tell) 来发现和分享社区创建的自定义模式！

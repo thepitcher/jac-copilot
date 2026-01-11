@@ -12,7 +12,7 @@ sidebar_label: Overview
 
 - 您从市场安装的 VS Code 工具
 - 处理 UI、文件操作和工作流管理
-- [开源](https://github.com/Kilo-Org/kilocode)
+- [开源](https://github.com/JAC-Org/jac-copilot)
 - 连接到任何 AI 提供商
 
 ### Kilo Code API 提供商
@@ -21,7 +21,7 @@ sidebar_label: Overview
 - 包含免费积分的 Google 登录
 - 无需 API 密钥管理
 - 访问前沿编码模型
-- [有竞争力的定价](https://kilo.ai/pricing)
+- [有竞争力的定价](https://jaccopilot.ai/pricing)
 
 **关键点**：该扩展适用于任何提供商——我们的 API 服务只是“包含电池”的选项。
 
@@ -31,7 +31,7 @@ sidebar_label: Overview
 
 ✅ **快速设置**
 
-- 在 kilo.ai 使用 Google 或 GitHub 登录
+- 在 jaccopilot.ai 使用 Google 或 GitHub 登录
 - 首次充值包含免费积分
 - 无需 API 密钥管理
 - 可使用最新模型

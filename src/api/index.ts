@@ -143,6 +143,13 @@ export interface ApiHandler {
 export function buildApiHandler(configuration: ProviderSettings): ApiHandler {
 	const { apiProvider, ...options } = configuration
 
+	console.log('[JAC-DEBUG] buildApiHandler: Creating API handler', {
+		apiProvider,
+		hasApiKey: !!(options as any).apiKey,
+		baseURL: (options as any).openAiBaseUrl || (options as any).ollamaBaseUrl || '(not set)',
+		modelId: (options as any).apiModelId,
+	})
+
 	switch (apiProvider) {
 		// kilocode_change start
 		case "kilocode":
@@ -169,6 +176,7 @@ export function buildApiHandler(configuration: ProviderSettings): ApiHandler {
 				? new AnthropicVertexHandler(options)
 				: new VertexHandler(options)
 		case "openai":
+			console.log('[JAC-DEBUG] buildApiHandler: Creating OpenAiHandler (OpenAI-compatible provider)')
 			return new OpenAiHandler(options)
 		case "ollama":
 			return new NativeOllamaHandler(options)

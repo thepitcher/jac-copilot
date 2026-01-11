@@ -20,12 +20,12 @@ import {
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-	title: "Kilo Code Docs",
-	tagline: "Kilo Code Documentation",
+	title: "JAC Copilot Docs",
+	tagline: "JAC Copilot Documentation",
 	favicon: "img/favicon.ico",
 
 	// Set the production url of your site here
-	url: "https://kilo.ai",
+	url: "https://jaccopilot.ai",
 	// Set the /<baseUrl>/ pathname under which your site is served
 	// For GitHub pages deployment, it is often '/<projectName>/'
 	baseUrl: "/docs",
@@ -256,9 +256,9 @@ const config: Config = {
 	themeConfig: {
 		image: "img/kilo-v1.svg",
 		navbar: {
-			title: "Kilo Code",
+			title: "JAC Copilot",
 			logo: {
-				alt: "Kilo Code Logo",
+				alt: "JAC Copilot Logo",
 				src: "img/kilo-v1.svg",
 				srcDark: "img/kilo-v1-white.svg",
 				href: "/",

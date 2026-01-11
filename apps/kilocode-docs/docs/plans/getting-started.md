@@ -2,9 +2,9 @@
 sidebar_label: Getting Started
 ---
 
-# Get Started with Kilo Seats in 10 Minutes
+# Get Started with JAC Copilot Seats in 10 Minutes
 
-seats for Kilo in the Teams or Enterprise subscription brings transparent AI coding to your entire engineering organization. No markup on AI costs, no vendor lock-in, complete usage visibility.
+seats for JAC Copilot in the Teams or Enterprise subscription brings transparent AI coding to your entire engineering organization. No markup on AI costs, no vendor lock-in, complete usage visibility.
 
 ## Before You Begin
 
@@ -17,7 +17,7 @@ seats for Kilo in the Teams or Enterprise subscription brings transparent AI cod
 
 ### Step 1: Create Your Organization
 
-1. Visit [app.kilo.ai](https://app.kilo.ai)
+1. Visit [app.jaccopilot.ai](https://app.jaccopilot.ai)
 2. Sign up using your company Google Workspaces or GitHub account
     - Note: We recommend starting with your GitHub account rather than a personal Google account, but we can change it later.
 3. Click **Organizations** in the left sidebar and then **Create New Organization**
@@ -49,7 +49,7 @@ seats for Kilo in the Teams or Enterprise subscription brings transparent AI cod
 Team members receive invitation emails with these steps:
 
 1. Accept the team invitation
-2. Install Kilo Code from [VS Code Marketplace](vscode:extension/kilocode.kilo-code)
+2. Install JAC Copilot from [VS Code Marketplace](vscode:extension/kilocode.kilo-code)
 3. Sign in with their invited email
 4. Start coding with AI assistance
 

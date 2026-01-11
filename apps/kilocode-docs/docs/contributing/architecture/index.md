@@ -5,11 +5,11 @@ title: "Architecture Overview"
 
 # Architecture Overview
 
-This document provides a high-level overview of Kilo Code's architecture to help contributors understand how the different components fit together.
+This document provides a high-level overview of JAC Copilot's architecture to help contributors understand how the different components fit together.
 
 ## System Architecture
 
-Kilo Code is a VS Code extension built with TypeScript that connects to various AI providers to deliver intelligent coding assistance. The architecture follows a layered approach:
+JAC Copilot is a VS Code extension built with TypeScript that connects to various AI providers to deliver intelligent coding assistance. The architecture follows a layered approach:
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
@@ -35,7 +35,7 @@ Kilo Code is a VS Code extension built with TypeScript that connects to various 
 │  ┌──────────────────────────────────────────────────────────────┐   │
 │  │                   API Provider Layer                         │   │
 │  ├────────────┬────────────┬────────────┬───────────────────────┤   │
-│  │  Anthropic │   OpenAI   │   Kilo     │     OpenRouter        │   │
+│  │  Anthropic │   OpenAI   │   JAC Copilot     │     OpenRouter        │   │
 │  │    API     │    API     │ Provider   │        API            │   │
 │  └────────────┴────────────┴────────────┴───────────────────────┘   │
 │                                                                     │
@@ -63,7 +63,7 @@ To propose a new feature design, consider using the [feature template](./feature
 
 ### Modes
 
-Modes are configurable presets that customize Kilo Code's behavior:
+Modes are configurable presets that customize JAC Copilot's behavior:
 
 - Define which tools are available
 - Set custom system prompts
@@ -72,7 +72,7 @@ Modes are configurable presets that customize Kilo Code's behavior:
 
 ### Model Context Protocol (MCP)
 
-MCP enables extending Kilo Code with external tools:
+MCP enables extending JAC Copilot with external tools:
 
 - Servers provide additional capabilities
 - Standardized protocol for tool communication

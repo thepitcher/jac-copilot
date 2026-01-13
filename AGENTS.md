@@ -1,6 +1,6 @@
 # AGENTS.md
 
-JAC Copilot is an open source AI coding agent for VS Code that generates code from natural language, automates tasks, and supports 500+ AI models.
+MAI Copilot is an open source AI coding agent for VS Code that generates code from natural language, automates tasks, and supports 500+ AI models.
 
 ## Skills
 
@@ -42,11 +42,13 @@ Kilo Code is a fork of [Roo Code](https://github.com/RooVetGit/Roo-Code). We per
 To minimize merge conflicts when syncing with upstream, mark Kilo Code-specific changes in shared code with `kilocode_change` comments.
 
 **Single line:**
+
 ```typescript
 const value = 42 // kilocode_change
 ```
 
 **Multi-line:**
+
 ```typescript
 // kilocode_change start
 const foo = 1
@@ -55,6 +57,7 @@ const bar = 2
 ```
 
 **New files:**
+
 ```typescript
 // kilocode_change - new file
 ```
@@ -81,7 +84,6 @@ Keep changes to core extension code minimal to reduce merge conflicts during ups
 ## Code Quality Rules
 
 1. Test Coverage:
-
     - Before attempting completion, always make sure that any code changes have test coverage
     - Ensure all tests pass before submitting changes
     - The vitest framework is used for testing; the `vi`, `describe`, `test`, `it`, etc functions are defined by default in `tsconfig.json` and therefore don't need to be imported from `vitest`
@@ -97,11 +99,9 @@ Keep changes to core extension code minimal to reduce merge conflicts during ups
         - CLI package exception: `.test.ts` / `.test.tsx` (match existing CLI convention)
 
 2. Lint Rules:
-
     - Never disable any lint rules without explicit user approval
 
 3. Styling Guidelines:
-
     - Use Tailwind CSS classes instead of inline style objects for new markup
     - VSCode CSS variables must be added to webview-ui/src/index.css before using them in Tailwind classes
     - Example: `<div className="text-md text-vscode-descriptionForeground mb-2" />` instead of style objects

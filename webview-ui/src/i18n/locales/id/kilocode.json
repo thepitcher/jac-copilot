@@ -1,7 +1,7 @@
 {
 	"welcome": {
-		"greeting": "Selamat datang di JAC Copilot!",
-		"introText1": "JAC Copilot adalah agen coding AI gratis dan open source.",
+		"greeting": "Selamat datang di MAI Copilot!",
+		"introText1": "MAI Copilot adalah agen coding AI gratis dan open source.",
 		"introText2": "Bekerja dengan model AI terbaru seperti Claude Sonnet 4.5, Gemini 2.5 Pro, GPT-5, dan lebih dari 450 model lainnya.",
 		"introText3": "Buat akun gratis dan dapatkan $20 kredit bonus saat top-up pertama kali.",
 		"ctaButton": "Mulai",
@@ -11,7 +11,7 @@
 	},
 	"lowCreditWarning": {
 		"addCredit": "Tambah Kredit",
-		"lowBalance": "Saldo JAC Copilot kamu rendah",
+		"lowBalance": "Saldo MAI Copilot kamu rendah",
 		"newOrganization": "Menggunakan JAC untuk pekerjaan?"
 	},
 	"pagination": {
@@ -34,16 +34,16 @@
 			"mcp": "Server MCP"
 		},
 		"provider": {
-			"account": "Akun JAC Copilot",
-			"apiKey": "API Key JAC Copilot",
-			"login": "Masuk ke JAC Copilot",
-			"logout": "Keluar dari JAC Copilot",
-			"automaticFetch": "Model terbaru tersedia secara otomatis di JAC Copilot. Jika Anda tidak yakin model mana yang harus dipilih, JAC Copilot bekerja paling baik dengan model yang direkomendasikan yang tercantum di bagian atas dengan <strong>huruf tebal</strong>.",
+			"account": "Akun MAI Copilot",
+			"apiKey": "API Key MAI Copilot",
+			"login": "Masuk ke MAI Copilot",
+			"logout": "Keluar dari MAI Copilot",
+			"automaticFetch": "Model terbaru tersedia secara otomatis di MAI Copilot. Jika Anda tidak yakin model mana yang harus dipilih, MAI Copilot bekerja paling baik dengan model yang direkomendasikan yang tercantum di bagian atas dengan <strong>huruf tebal</strong>.",
 			"providerRouting": {
 				"title": "Perutean Penyedia",
 				"managedByOrganization": "Kelola Perutean Penyedia Tingkat Organisasi",
 				"createOrganization": "Buat Organisasi untuk Mengelola Perutean Penyedia",
-				"description": "JAC Copilot merutekan permintaan ke penyedia terbaik yang tersedia untuk model Anda. Secara default, permintaan diseimbangkan bebannya di seluruh penyedia teratas untuk memaksimalkan waktu aktif. Namun, Anda dapat memilih penyedia tertentu untuk digunakan untuk model ini.",
+				"description": "MAI Copilot merutekan permintaan ke penyedia terbaik yang tersedia untuk model Anda. Secara default, permintaan diseimbangkan bebannya di seluruh penyedia teratas untuk memaksimalkan waktu aktif. Namun, Anda dapat memilih penyedia tertentu untuk digunakan untuk model ini.",
 				"sorting": {
 					"default": "Pengurutan penyedia default",
 					"price": "Utamakan penyedia dengan harga lebih rendah",
@@ -62,7 +62,7 @@
 		"modelInfo": {
 			"contextWindow": "Jendela konteks",
 			"providerBreakdown": "Rincian Harga dan Kemampuan Penyedia",
-			"averageKiloCodeCost": "Ini adalah rata-rata biaya aktual yang dihabiskan JAC Copilot menggunakan model ini selama seminggu terakhir. Biaya ini mungkin lebih rendah dari harga yang tercantum karena pemanfaatan cache prompt.",
+			"averageKiloCodeCost": "Ini adalah rata-rata biaya aktual yang dihabiskan MAI Copilot menggunakan model ini selama seminggu terakhir. Biaya ini mungkin lebih rendah dari harga yang tercantum karena pemanfaatan cache prompt.",
 			"table": {
 				"provider": "Penyedia",
 				"context": "Endpoint dapat memproses jumlah token ini (input + output).",
@@ -75,15 +75,15 @@
 		"contextManagement": {
 			"allowVeryLargeReads": {
 				"label": "Izinkan pembacaan file yang sangat besar",
-				"description": "Saat diaktifkan, JAC Copilot akan melakukan pembacaan file atau output MCP yang sangat besar meskipun ada kemungkinan tinggi meluapnya jendela konteks (ukuran konten >80% dari jendela konteks)."
+				"description": "Saat diaktifkan, MAI Copilot akan melakukan pembacaan file atau output MCP yang sangat besar meskipun ada kemungkinan tinggi meluapnya jendela konteks (ukuran konten >80% dari jendela konteks)."
 			}
 		},
 		"systemNotifications": {
 			"label": "Aktifkan Notifikasi Sistem",
-			"description": "Saat diaktifkan, JAC Copilot akan mengirim notifikasi sistem untuk kejadian penting seperti penyelesaian tugas atau kesalahan.",
+			"description": "Saat diaktifkan, MAI Copilot akan mengirim notifikasi sistem untuk kejadian penting seperti penyelesaian tugas atau kesalahan.",
 			"testButton": "Uji Notifikasi",
-			"testTitle": "JAC Copilot",
-			"testMessage": "Ini adalah notifikasi uji dari JAC Copilot."
+			"testTitle": "MAI Copilot",
+			"testMessage": "Ini adalah notifikasi uji dari MAI Copilot."
 		},
 		"terminal": {
 			"commandGenerator": {
@@ -104,7 +104,7 @@
 	},
 	"chat": {
 		"condense": {
-			"wantsToCondense": "JAC Copilot ingin mengondensasi percakapan kamu",
+			"wantsToCondense": "MAI Copilot ingin mengondensasi percakapan kamu",
 			"condenseConversation": "Kondensasi Percakapan"
 		},
 		"seeNewChanges": "Tampilkan Perubahan Baru",
@@ -135,15 +135,15 @@
 	},
 	"docs": "Dokumentasi",
 	"rules": {
-		"tooltip": "Kelola Aturan & Alur Kerja JAC Copilot",
-		"ariaLabel": "Aturan JAC Copilot",
+		"tooltip": "Kelola Aturan & Alur Kerja MAI Copilot",
+		"ariaLabel": "Aturan MAI Copilot",
 		"tabs": {
 			"rules": "Aturan",
 			"workflows": "Alur Kerja"
 		},
 		"description": {
-			"rules": "Aturan memungkinkan kamu memberikan instruksi kepada JAC Copilot yang harus diikuti di semua mode dan untuk semua prompt. Mereka adalah cara persisten untuk menyertakan konteks dan preferensi untuk semua percakapan di workspace kamu atau secara global.",
-			"workflows": "Alur kerja adalah template yang disiapkan untuk percakapan. Alur kerja memungkinkan kamu menentukan prompt yang sering kamu gunakan, dan dapat mencakup serangkaian langkah untuk memandu JAC Copilot melalui tugas-tugas berulang, seperti menerapkan layanan atau mengirim PR. Untuk memanggil alur kerja, ketik",
+			"rules": "Aturan memungkinkan kamu memberikan instruksi kepada MAI Copilot yang harus diikuti di semua mode dan untuk semua prompt. Mereka adalah cara persisten untuk menyertakan konteks dan preferensi untuk semua percakapan di workspace kamu atau secara global.",
+			"workflows": "Alur kerja adalah template yang disiapkan untuk percakapan. Alur kerja memungkinkan kamu menentukan prompt yang sering kamu gunakan, dan dapat mencakup serangkaian langkah untuk memandu MAI Copilot melalui tugas-tugas berulang, seperti menerapkan layanan atau mengirim PR. Untuk memanggil alur kerja, ketik",
 			"workflowsInChat": "di chat."
 		},
 		"sections": {
@@ -250,7 +250,7 @@
 			},
 			"noCredits": {
 				"title": "Tidak ada kredit di akun Anda",
-				"description": "Akun JAC Copilot Anda tidak memiliki kredit. Untuk menggunakan autocomplete, silakan tambahkan kredit ke akun Anda.",
+				"description": "Akun MAI Copilot Anda tidak memiliki kredit. Untuk menggunakan autocomplete, silakan tambahkan kredit ke akun Anda.",
 				"buyCredits": "Beli kredit →"
 			},
 			"codeEditorSuggestions": "Code Editor Suggestions",
@@ -313,7 +313,7 @@
 		"shareModesNewBanner": "Baru: Bagikan mode dengan membuat organisasi"
 	},
 	"deviceAuth": {
-		"title": "Masuk ke JAC Copilot",
+		"title": "Masuk ke MAI Copilot",
 		"step1": "Buka URL berikut di browser kamu",
 		"step2": "Verifikasi kode dan otorisasi perangkat ini di browser kamu",
 		"scanQr": "Atau pindai kode QR ini dengan ponsel kamu",

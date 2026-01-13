@@ -20,12 +20,12 @@ import {
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-	title: "JAC Copilot Docs",
-	tagline: "JAC Copilot Documentation",
+	title: "MAI Copilot Docs",
+	tagline: "MAI Copilot Documentation",
 	favicon: "img/favicon.ico",
 
 	// Set the production url of your site here
-	url: "https://jaccopilot.ai",
+	url: "https://maicopilot.ai",
 	// Set the /<baseUrl>/ pathname under which your site is served
 	// For GitHub pages deployment, it is often '/<projectName>/'
 	baseUrl: "/docs",
@@ -120,7 +120,11 @@ const config: Config = {
 					},
 					{
 						to: "/agent-behavior/custom-instructions",
-						from: ["/advanced-usage/custom-instructions", "/features/custom-instructions", "/customization/custom-instructions"],
+						from: [
+							"/advanced-usage/custom-instructions",
+							"/features/custom-instructions",
+							"/customization/custom-instructions",
+						],
 					},
 					{
 						to: "/agent-behavior/custom-modes",
@@ -256,9 +260,9 @@ const config: Config = {
 	themeConfig: {
 		image: "img/kilo-v1.svg",
 		navbar: {
-			title: "JAC Copilot",
+			title: "MAI Copilot",
 			logo: {
-				alt: "JAC Copilot Logo",
+				alt: "MAI Copilot Logo",
 				src: "img/kilo-v1.svg",
 				srcDark: "img/kilo-v1-white.svg",
 				href: "/",

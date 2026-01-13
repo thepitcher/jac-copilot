@@ -1,14 +1,14 @@
 blank_issues_enabled: false
 contact_links:
     - name: Feature Request / Idea
-      url: https://github.com/JAC-Org/jac-copilot/discussions/new?category=1-feature-requests
+      url: https://github.com/MAI-Org/mai-copilot/discussions/new?category=1-feature-requests
       about: Submit a feature request (check Discussions first to prevent duplicates).
     - name: Design Improvement
-      url: https://github.com/JAC-Org/jac-copilot/discussions/categories/2-design-improvements
+      url: https://github.com/MAI-Org/mai-copilot/discussions/categories/2-design-improvements
       about: Suggestions for better design (where the current UI/UX is not clear).
     - name: Leave a Review
       url: https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code&ssr=false#review-details
-      about: Enjoying JAC Copilot? Leave a review here!
+      about: Enjoying MAI Copilot? Leave a review here!
     - name: Join our Discord
       url: https://jaccopilot.ai/discord
       about: Join the community.

@@ -4,43 +4,45 @@ This guide helps you debug connection issues with your local LLM in air-gapped e
 
 ## Installation
 
-1. **Uninstall existing JAC Copilot extension**
-   - In VS Code: Extensions → JAC Copilot → Uninstall
-   - Reload VS Code
+1. **Uninstall existing MAI Copilot extension**
+    - In VS Code: Extensions → MAI Copilot → Uninstall
+    - Reload VS Code
 
 2. **Install the debug-enabled VSIX**
-   ```
-   bin\kilo-code-4.143.2.vsix
-   ```
-   - Extensions → "..." menu → Install from VSIX
-   - Select the VSIX file above
-   - Reload VS Code
+
+    ```
+    bin\kilo-code-4.143.2.vsix
+    ```
+
+    - Extensions → "..." menu → Install from VSIX
+    - Select the VSIX file above
+    - Reload VS Code
 
 ## Viewing Debug Logs
 
 ### Method 1: VS Code Developer Tools (Recommended)
 
 1. **Open Developer Tools**
-   - Help → Toggle Developer Tools
-   - Or press: `Ctrl+Shift+I` (Windows/Linux) / `Cmd+Option+I` (Mac)
+    - Help → Toggle Developer Tools
+    - Or press: `Ctrl+Shift+I` (Windows/Linux) / `Cmd+Option+I` (Mac)
 
 2. **View Console**
-   - Click the "Console" tab
-   - Filter by typing `JAC-DEBUG` in the filter box
+    - Click the "Console" tab
+    - Filter by typing `JAC-DEBUG` in the filter box
 
 3. **View Network Requests**
-   - Click the "Network" tab
-   - Try to use JAC Copilot (send a message)
-   - Look for requests to your LLM server: `http://jacllm.mycompanyinternaldomain.ae/api`
+    - Click the "Network" tab
+    - Try to use MAI Copilot (send a message)
+    - Look for requests to your LLM server: `http://jacllm.mycompanyinternaldomain.ae/api`
 
 ### Method 2: VS Code Output Panel
 
 1. **Open Output Panel**
-   - View → Output
-   - Or press: `Ctrl+Shift+U`
+    - View → Output
+    - Or press: `Ctrl+Shift+U`
 
 2. **Select "Extension Host"**
-   - In the dropdown at the top right
+    - In the dropdown at the top right
 
 ## What to Look For
 
@@ -61,6 +63,7 @@ When you start VS Code or reload, you should see:
 ```
 
 **What this tells you:**
+
 - ✅ Extension loaded your configuration
 - ✅ API key is present
 - ✅ Base URL is correct
@@ -83,6 +86,7 @@ When the HTTP agent is created:
 ```
 
 **What this tells you:**
+
 - ✅ Timeout configured (600000ms = 10 minutes)
 - ⚠️ Check proxy environment variables
 - ⚠️ If `HTTP_PROXY` is set but shouldn't be, requests may fail
@@ -117,6 +121,7 @@ When you send a message to the LLM:
 ```
 
 **What this tells you:**
+
 - ✅ Request is being sent to the correct URL
 - ✅ Method is POST
 - ✅ Headers include authorization
@@ -141,6 +146,7 @@ When you send a message to the LLM:
 ```
 
 **What this tells you:**
+
 - ✅ Server responded successfully
 - ✅ Response is streaming (event-stream)
 - ✅ Chunks are being received
@@ -161,6 +167,7 @@ When you send a message to the LLM:
 ```
 
 **What this tells you:**
+
 - ❌ Request timed out waiting for response headers
 - ❌ Server might not be reachable
 - ❌ DNS resolution might have failed
@@ -171,14 +178,17 @@ When you send a message to the LLM:
 ### Issue 1: No Request Being Sent
 
 **Symptoms:**
+
 - No `[JAC-DEBUG] fetchWithTimeout: Sending request` log appears
 - Extension seems to hang
 
 **Possible Causes:**
+
 - Extension initialization failed
 - VS Code extension host has no network access
 
 **Solutions:**
+
 1. Check Windows Firewall settings for `Code.exe`
 2. Try restarting VS Code
 3. Check for errors in the Console tab
@@ -186,12 +196,14 @@ When you send a message to the LLM:
 ### Issue 2: HeadersTimeoutError
 
 **Symptoms:**
+
 ```
 errorName: 'HeadersTimeoutError'
 errorCode: 'UND_ERR_HEADERS_TIMEOUT'
 ```
 
 **Possible Causes:**
+
 - DNS resolution fails (cannot resolve `jacllm.mycompanyinternaldomain.ae`)
 - Network routing issue
 - Wrong proxy configuration
@@ -202,23 +214,26 @@ errorCode: 'UND_ERR_HEADERS_TIMEOUT'
 #### A. Check DNS Resolution
 
 Run in PowerShell:
+
 ```powershell
 nslookup jacllm.mycompanyinternaldomain.ae
 ```
 
 If it fails:
+
 1. Add to `C:\Windows\System32\drivers\etc\hosts`:
-   ```
-   [IP_ADDRESS]  jacllm.mycompanyinternaldomain.ae
-   ```
+    ```
+    [IP_ADDRESS]  jacllm.mycompanyinternaldomain.ae
+    ```
 2. Or use IP address directly in settings:
-   - Change base URL to `http://[IP_ADDRESS]/api`
+    - Change base URL to `http://[IP_ADDRESS]/api`
 
 #### B. Check Proxy Environment Variables
 
 Look at the `proxyEnv` in the logs. If `HTTP_PROXY` or `HTTPS_PROXY` is set:
 
 **Option 1: Add NO_PROXY (Windows):**
+
 ```powershell
 # Temporary (current session only)
 $env:NO_PROXY = "*.ae,jacllm.mycompanyinternaldomain.ae,localhost,127.0.0.1"
@@ -227,14 +242,16 @@ $env:NO_PROXY = "*.ae,jacllm.mycompanyinternaldomain.ae,localhost,127.0.0.1"
 ```
 
 **Option 2: Permanent NO_PROXY:**
+
 1. Windows Search → "Environment Variables"
 2. Under "User variables" → New
-   - Name: `NO_PROXY`
-   - Value: `*.ae,jacllm.mycompanyinternaldomain.ae,localhost,127.0.0.1`
+    - Name: `NO_PROXY`
+    - Value: `*.ae,jacllm.mycompanyinternaldomain.ae,localhost,127.0.0.1`
 3. Click OK
 4. **Fully restart VS Code** (close all windows)
 
 **Option 3: Clear all proxy variables (if not needed):**
+
 ```powershell
 Remove-Item Env:HTTP_PROXY -ErrorAction SilentlyContinue
 Remove-Item Env:HTTPS_PROXY -ErrorAction SilentlyContinue
@@ -256,6 +273,7 @@ Remove-Item Env:https_proxy -ErrorAction SilentlyContinue
 Test if the LLM server is actually reachable:
 
 **PowerShell:**
+
 ```powershell
 # Test HTTP connection
 Invoke-WebRequest -Uri "http://jacllm.mycompanyinternaldomain.ae/api/models" -Headers @{"Authorization"="Bearer YOUR_API_KEY"} -Method GET
@@ -269,17 +287,20 @@ If this fails, the issue is network-level, not the extension.
 ### Issue 3: Connection Refused / ECONNREFUSED
 
 **Symptoms:**
+
 ```
 errorCode: 'ECONNREFUSED'
 errorMessage: 'connect ECONNREFUSED'
 ```
 
 **Possible Causes:**
+
 - Server is not running
 - Wrong IP address or port
 - Firewall blocking connection
 
 **Solutions:**
+
 1. Verify server is running: `curl http://jacllm.mycompanyinternaldomain.ae/api/models`
 2. Check if port is open: `Test-NetConnection jacllm.mycompanyinternaldomain.ae -Port 80`
 3. Try with IP address instead of domain name
@@ -287,6 +308,7 @@ errorMessage: 'connect ECONNREFUSED'
 ### Issue 4: SSL/TLS Errors (Even for HTTP)
 
 **Symptoms:**
+
 ```
 errorMessage: 'self signed certificate'
 errorMessage: 'unable to verify the first certificate'
@@ -306,19 +328,22 @@ Enable TLS verification bypass (⚠️ **ONLY for development/testing**):
 ### Issue 5: Wrong Base URL
 
 **Symptoms:**
+
 - 404 Not Found
 - Endpoint doesn't exist
 
 **Check:**
+
 - OpenAI-compatible API should have these endpoints:
-  - `POST /chat/completions` (for chat)
-  - `GET /models` (for listing models)
+    - `POST /chat/completions` (for chat)
+    - `GET /models` (for listing models)
 
 **Verify your base URL:**
+
 - If your LLM server's chat endpoint is:
-  - `http://server.com/api/chat/completions` → Base URL: `http://server.com/api`
-  - `http://server.com/v1/chat/completions` → Base URL: `http://server.com/v1`
-  - `http://server.com/chat/completions` → Base URL: `http://server.com`
+    - `http://server.com/api/chat/completions` → Base URL: `http://server.com/api`
+    - `http://server.com/v1/chat/completions` → Base URL: `http://server.com/v1`
+    - `http://server.com/chat/completions` → Base URL: `http://server.com`
 
 ## Debugging Checklist
 
@@ -344,9 +369,9 @@ If the problem persists, collect this information:
 3. **Extension version**: 4.143.2
 4. **Network tab** screenshot (if requests appear there)
 5. **Your configuration**:
-   - Base URL (sanitized)
-   - Timeout setting
-   - Proxy environment variables
+    - Base URL (sanitized)
+    - Timeout setting
+    - Proxy environment variables
 6. **Direct curl test results**
 
 ## Removing Debug Logs
@@ -355,10 +380,10 @@ Once you've resolved the issue, you can:
 
 1. Continue using this debug version (logs have minimal performance impact)
 2. Or build a production version without logs:
-   - Remove the `console.log` statements from:
-     - `src/api/providers/kilocode/fetchWithTimeout.ts`
-     - `src/api/providers/base-openai-compatible-provider.ts`
-   - Rebuild: `cd src && pnpm vsix`
+    - Remove the `console.log` statements from:
+        - `src/api/providers/kilocode/fetchWithTimeout.ts`
+        - `src/api/providers/base-openai-compatible-provider.ts`
+    - Rebuild: `cd src && pnpm vsix`
 
 ---
 

@@ -2,7 +2,7 @@
 	"name": "kilo-code",
 	"displayName": "%extension.displayName%",
 	"description": "%extension.description%",
-	"publisher": "jaccopilot",
+	"publisher": "maicopilot",
 	"version": "4.143.2",
 	"icon": "assets/icons/logo-outline-black.png",
 	"galleryBanner": {
@@ -17,13 +17,13 @@
 		"workspace"
 	],
 	"author": {
-		"name": "JAC Copilot"
+		"name": "MAI Copilot"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/JAC-Org/jac-copilot"
+		"url": "https://github.com/MAI-Org/mai-copilot"
 	},
-	"homepage": "https://jaccopilot.ai",
+	"homepage": "https://maicopilot.ai",
 	"categories": [
 		"AI",
 		"Chat",
@@ -33,7 +33,7 @@
 		"Testing"
 	],
 	"keywords": [
-		"jac",
+		"mai",
 		"claude",
 		"dev",
 		"mcp",
@@ -45,8 +45,8 @@
 		"sonnet",
 		"ai",
 		"llama",
-		"JAC Copilot",
-		"jaccopilot"
+		"MAI Copilot",
+		"maicopilot"
 	],
 	"activationEvents": [
 		"onLanguage",

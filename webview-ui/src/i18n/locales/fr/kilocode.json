@@ -1,7 +1,7 @@
 {
 	"welcome": {
-		"greeting": "Bienvenue dans JAC Copilot !",
-		"introText1": "JAC Copilot est un agent de codage IA gratuit et open source.",
+		"greeting": "Bienvenue dans MAI Copilot !",
+		"introText1": "MAI Copilot est un agent de codage IA gratuit et open source.",
 		"introText2": "Il fonctionne avec les derniers modèles d'IA comme Claude Sonnet 4.5, Gemini 2.5 Pro, GPT-5, et plus de 450 autres.",
 		"introText3": "Créez un compte gratuit et obtenez 20 $ de crédits bonus lors de votre première recharge.",
 		"ctaButton": "Commencer",
@@ -11,7 +11,7 @@
 	},
 	"lowCreditWarning": {
 		"addCredit": "Ajouter du crédit",
-		"lowBalance": "Votre solde JAC Copilot est bas",
+		"lowBalance": "Votre solde MAI Copilot est bas",
 		"newOrganization": "Vous utilisez JAC pour le travail ?"
 	},
 	"pagination": {
@@ -41,16 +41,16 @@
 			"mcp": "Serveurs MCP"
 		},
 		"provider": {
-			"account": "Compte JAC Copilot",
-			"apiKey": "Clé API JAC Copilot",
-			"login": "Se connecter à JAC Copilot",
-			"logout": "Se déconnecter de JAC Copilot",
-			"automaticFetch": "Les derniers modèles sont automatiquement disponibles dans JAC Copilot. Si vous ne savez pas quel modèle choisir, JAC Copilot fonctionne mieux avec les modèles recommandés listés en haut en <strong>gras</strong>.",
+			"account": "Compte MAI Copilot",
+			"apiKey": "Clé API MAI Copilot",
+			"login": "Se connecter à MAI Copilot",
+			"logout": "Se déconnecter de MAI Copilot",
+			"automaticFetch": "Les derniers modèles sont automatiquement disponibles dans MAI Copilot. Si vous ne savez pas quel modèle choisir, MAI Copilot fonctionne mieux avec les modèles recommandés listés en haut en <strong>gras</strong>.",
 			"providerRouting": {
 				"title": "Routage des fournisseurs",
 				"managedByOrganization": "Gérer le routage des fournisseurs au niveau de l'organisation",
 				"createOrganization": "Créer une organisation pour gérer le routage des fournisseurs",
-				"description": "JAC Copilot achemine les demandes vers les meilleurs fournisseurs disponibles pour votre modèle. Par défaut, les demandes sont réparties entre les principaux fournisseurs afin de maximiser le temps de disponibilité. Cependant, vous pouvez choisir un fournisseur spécifique à utiliser pour ce modèle.",
+				"description": "MAI Copilot achemine les demandes vers les meilleurs fournisseurs disponibles pour votre modèle. Par défaut, les demandes sont réparties entre les principaux fournisseurs afin de maximiser le temps de disponibilité. Cependant, vous pouvez choisir un fournisseur spécifique à utiliser pour ce modèle.",
 				"sorting": {
 					"default": "Tri des fournisseurs par défaut",
 					"price": "Préférer les fournisseurs avec un prix plus bas",
@@ -69,7 +69,7 @@
 		"modelInfo": {
 			"contextWindow": "Fenêtre de contexte",
 			"providerBreakdown": "Répartition des prix et capacités par fournisseur",
-			"averageKiloCodeCost": "Il s'agit de la dépense réelle moyenne pour JAC Copilot utilisant ce modèle au cours de la semaine dernière. Elle peut être inférieure au prix affiché en raison de l'utilisation du cache de prompts.",
+			"averageKiloCodeCost": "Il s'agit de la dépense réelle moyenne pour MAI Copilot utilisant ce modèle au cours de la semaine dernière. Elle peut être inférieure au prix affiché en raison de l'utilisation du cache de prompts.",
 			"table": {
 				"provider": "Fournisseur",
 				"context": "Le point de terminaison peut traiter ce nombre de tokens (entrée + sortie).",
@@ -82,15 +82,15 @@
 		"contextManagement": {
 			"allowVeryLargeReads": {
 				"label": "Autoriser les lectures de fichiers très volumineux",
-				"description": "Lorsque cette option est activée, JAC Copilot effectuera des lectures de fichiers ou de sorties MCP très volumineuses même s'il existe une forte probabilité de dépasser la fenêtre de contexte (taille du contenu >80% de la fenêtre de contexte)."
+				"description": "Lorsque cette option est activée, MAI Copilot effectuera des lectures de fichiers ou de sorties MCP très volumineuses même s'il existe une forte probabilité de dépasser la fenêtre de contexte (taille du contenu >80% de la fenêtre de contexte)."
 			}
 		},
 		"systemNotifications": {
 			"label": "Activer les notifications système",
-			"description": "Lorsque cette option est activée, JAC Copilot enverra des notifications système pour les événements importants comme la fin des tâches ou les erreurs.",
+			"description": "Lorsque cette option est activée, MAI Copilot enverra des notifications système pour les événements importants comme la fin des tâches ou les erreurs.",
 			"testButton": "Tester la notification",
-			"testTitle": "JAC Copilot",
-			"testMessage": "Ceci est une notification de test de JAC Copilot."
+			"testTitle": "MAI Copilot",
+			"testMessage": "Ceci est une notification de test de MAI Copilot."
 		},
 		"terminal": {
 			"commandGenerator": {
@@ -118,7 +118,7 @@
 	},
 	"chat": {
 		"condense": {
-			"wantsToCondense": "JAC Copilot souhaite condenser votre conversation",
+			"wantsToCondense": "MAI Copilot souhaite condenser votre conversation",
 			"condenseConversation": "Condenser la Conversation"
 		},
 		"seeNewChanges": "Afficher les nouvelles modifications",
@@ -149,15 +149,15 @@
 	},
 	"docs": "Documentation",
 	"rules": {
-		"tooltip": "Gérer les Règles et Flux de Travail JAC Copilot",
-		"ariaLabel": "Règles JAC Copilot",
+		"tooltip": "Gérer les Règles et Flux de Travail MAI Copilot",
+		"ariaLabel": "Règles MAI Copilot",
 		"tabs": {
 			"rules": "Règles",
 			"workflows": "Flux de Travail"
 		},
 		"description": {
-			"rules": "Les règles vous permettent de fournir à JAC Copilot des instructions qu'il doit suivre dans tous les modes et pour tous les prompts. Elles sont un moyen persistant d'inclure du contexte et des préférences pour toutes les conversations dans votre espace de travail ou globalement.",
-			"workflows": "Les flux de travail sont un modèle préparé pour une conversation. Les flux de travail vous permettent de définir des prompts que vous utilisez fréquemment, et peuvent inclure une série d'étapes pour guider JAC Copilot à travers des tâches répétitives, comme déployer un service ou soumettre une PR. Pour invoquer un flux de travail, tapez",
+			"rules": "Les règles vous permettent de fournir à MAI Copilot des instructions qu'il doit suivre dans tous les modes et pour tous les prompts. Elles sont un moyen persistant d'inclure du contexte et des préférences pour toutes les conversations dans votre espace de travail ou globalement.",
+			"workflows": "Les flux de travail sont un modèle préparé pour une conversation. Les flux de travail vous permettent de définir des prompts que vous utilisez fréquemment, et peuvent inclure une série d'étapes pour guider MAI Copilot à travers des tâches répétitives, comme déployer un service ou soumettre une PR. Pour invoquer un flux de travail, tapez",
 			"workflowsInChat": "dans le chat."
 		},
 		"sections": {
@@ -264,7 +264,7 @@
 			},
 			"noCredits": {
 				"title": "Aucun crédit sur votre compte",
-				"description": "Votre compte JAC Copilot n'a pas de crédits. Pour utiliser l'autocomplétion, veuillez ajouter des crédits à votre compte.",
+				"description": "Votre compte MAI Copilot n'a pas de crédits. Pour utiliser l'autocomplétion, veuillez ajouter des crédits à votre compte.",
 				"buyCredits": "Acheter des crédits →"
 			},
 			"codeEditorSuggestions": "Code Editor Suggestions",
@@ -313,7 +313,7 @@
 		"shareModesNewBanner": "Nouveau : Partagez des modes en créant une organisation"
 	},
 	"deviceAuth": {
-		"title": "Se connecter à JAC Copilot",
+		"title": "Se connecter à MAI Copilot",
 		"step1": "Ouvre l'URL suivante dans ton navigateur",
 		"step2": "Vérifie le code et autorise cet appareil dans ton navigateur",
 		"scanQr": "Ou scanne ce code QR avec ton téléphone",
